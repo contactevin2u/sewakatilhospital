@@ -17,25 +17,25 @@ STATES = {
     "selangor": {
         "name": "Selangor",
         "state": "Selangor",
-        "tier": 1,  # 1=4jam, 2=same-day/24jam, 3=1-2 hari
-        "delivery_time": "4 jam",
+        "tier": 1,  # 1=Lembah Klang, 2=Semenanjung, 3=Sabah/Sarawak/Labuan
+        "delivery_time": "ikut slot bertulis",
         "delivery_cost": "RM50",
         "distance": "~15 km (Shah Alam)",
         "lat": "3.0738",
         "lng": "101.5183",
         "population": "6.5 juta",
         "meta_title": "Sewa Katil Hospital Selangor | Penghantaran Seluruh Selangor (2026)",
-        "meta_desc": "Sewa katil hospital di Selangor dari RM150/bulan. Penghantaran 4 jam ke Shah Alam, PJ, Subang Jaya, Klang. Tanpa deposit, pemasangan percuma. ☎ 011-2879 9609",
-        "hero_subtitle": "Penghantaran Express 4 Jam. Lebih 500+ keluarga di Selangor pilih kami. Tanpa Deposit.",
+        "meta_desc": "Sewa katil hospital di Selangor dari RM150/bulan. Penghantaran ke Shah Alam, PJ, Subang Jaya, Klang. Tanpa deposit, pemasangan ikut sebut harga. ☎ 011-2879 9609",
+        "hero_subtitle": "Penghantaran ke seluruh Selangor. Slot disahkan secara bertulis. Tanpa Deposit.",
         "intro_paragraphs": [
-            "Selangor merupakan negeri terpadat di Malaysia dengan lebih 6.5 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Gudang kami di Batu Caves terletak strategik di sempadan KL-Selangor, van penghantaran sentiasa standby dan boleh sampai ke Shah Alam, PJ, Subang Jaya, Klang, Kajang dan seluruh Selangor dalam masa 4 jam."
+            "Selangor merupakan negeri terpadat di Malaysia dengan lebih 6.5 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Gudang kami di Batu Caves terletak strategik di sempadan KL-Selangor, kami hantar ke Shah Alam, PJ, Subang Jaya, Klang, Kajang dan seluruh Selangor, dengan slot penghantaran disahkan secara bertulis."
         ],
         "hospitals": [
-            ("Hospital Shah Alam", "Persiaran Kayangan, Seksyen 7, Shah Alam", "30 minit"),
-            ("Hospital Tengku Ampuan Rahimah Klang", "Jalan Langat, Klang", "40 minit"),
-            ("Sunway Medical Centre", "Jalan Lagoon Selatan, Subang Jaya", "35 minit"),
-            ("Columbia Asia Hospital PJ", "Jalan 13/6, Seksyen 13, PJ", "30 minit"),
-            ("KPJ Selangor Specialist Hospital", "Lot 1, Seksyen 16, Shah Alam", "35 minit"),
+            ("Hospital Shah Alam", "Persiaran Kayangan, Seksyen 7, Shah Alam", "ikut slot bertulis"),
+            ("Hospital Tengku Ampuan Rahimah Klang", "Jalan Langat, Klang", "ikut slot bertulis"),
+            ("Sunway Medical Centre", "Jalan Lagoon Selatan, Subang Jaya", "ikut slot bertulis"),
+            ("Columbia Asia Hospital PJ", "Jalan 13/6, Seksyen 13, PJ", "ikut slot bertulis"),
+            ("KPJ Selangor Specialist Hospital", "Lot 1, Seksyen 16, Shah Alam", "ikut slot bertulis"),
         ],
         "testimonials": [
             ("Puan Aishah", "A", "Kota Kemuning, Shah Alam", "Ayah saya baru discharge dari Hospital Shah Alam, perlukan katil hospital segera. Hubungi pagi, petang dah sampai. Sangat cepat dan profesional!"),
@@ -52,26 +52,26 @@ STATES = {
             ("Selayang", "selayang"), ("Damansara", "damansara"), ("Banting", "banting"),
         ],
         "nearby_states": [
-            ("Kuala Lumpur", "kuala-lumpur", "Penghantaran 4 Jam"),
-            ("Putrajaya", "putrajaya", "Penghantaran 4 Jam"),
-            ("Negeri Sembilan", "negeri-sembilan", "Penghantaran 24 Jam"),
-            ("Perak", "perak", "Penghantaran 1-2 Hari"),
-            ("Pahang", "pahang", "Penghantaran 1-2 Hari"),
+            ("Kuala Lumpur", "kuala-lumpur", "Penghantaran ikut slot"),
+            ("Putrajaya", "putrajaya", "Penghantaran ikut slot"),
+            ("Negeri Sembilan", "negeri-sembilan", "Penghantaran ikut slot"),
+            ("Perak", "perak", "Penghantaran ikut slot"),
+            ("Pahang", "pahang", "Penghantaran ikut slot"),
         ],
         "why_us_descriptions": [
-            "Gudang di Batu Caves - katil sampai ke Shah Alam, PJ, Klang dalam 4 jam",
+            "Gudang di Batu Caves - hantar ke Shah Alam, PJ, Klang ikut slot bertulis",
             "Penduduk Selangor tak perlu bayar deposit. Terus sewa dari RM150/bulan sahaja",
-            "Pasukan kami pasang di rumah, kondo atau apartment di Selangor tanpa caj tambahan",
-            "Sewa bulanan. Pulangkan bila-bila masa tanpa penalti",
+            "Pasukan kami pasang di rumah, kondo atau apartment di Selangor, jika disenaraikan dalam sebut harga",
+            "Boleh sewa sebulan sahaja. Pemulangan ikut terma sewa bertulis",
             "Hotline kecemasan 24 jam untuk semua pelanggan di Selangor",
-            "Technician datang ke rumah anda di Selangor untuk repair percuma sepanjang sewa",
+            "Technician datang ke rumah anda di Selangor untuk repair, ikut terma sewa bertulis",
         ],
         "faq": [
             ("Berapa harga sewa katil hospital di Selangor?", "Harga sewa katil hospital di Selangor bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi manual dari RM250/bulan. Tiada deposit diperlukan."),
-            ("Berapa lama penghantaran katil hospital ke Selangor?", "Penghantaran ke kebanyakan kawasan Selangor dalam masa <strong>4 jam</strong> selepas pengesahan order. Gudang kami di Batu Caves memudahkan akses ke Shah Alam (30 min), PJ (25 min), Klang (40 min) dan Kajang (45 min). Order sebelum 2pm untuk penghantaran hari yang sama."),
+            ("Berapa lama penghantaran katil hospital ke Selangor?", "Gudang kami di Batu Caves memudahkan akses ke Shah Alam, PJ, Klang dan Kajang. Penghantaran hari yang sama mungkin boleh untuk sesetengah pesanan, selepas stok, poskod, akses, bayaran dan slot disahkan secara bertulis."),
             ("Kawasan mana di Selangor yang anda cover?", "Kami cover <strong>seluruh Selangor</strong> termasuk Shah Alam, Petaling Jaya, Subang Jaya, Klang, Kajang, Bangi, Puchong, Rawang, Cyberjaya, Sepang, Kuala Selangor dan Sabak Bernam. Untuk kawasan luar bandar Selangor, sila hubungi untuk pengesahan masa penghantaran."),
-            ("Hospital mana di Selangor yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Hospital Shah Alam</strong>, Hospital Tengku Ampuan Rahimah Klang, Sunway Medical Centre, Columbia Asia PJ dan KPJ Selangor. Kami boleh coordinate penghantaran pada hari yang sama pesakit discharge."),
-            ("Boleh hantar ke kawasan baru macam Cyberjaya dan Puchong?", "Ya, kami cover <strong>semua kawasan baru di Selangor</strong> termasuk Cyberjaya, Puchong, Setia Alam, Kota Kemuning, Rawang dan Bangi. Kawasan-kawasan ini mudah diakses dari gudang kami dan penghantaran biasanya dalam masa 4 jam."),
+            ("Hospital mana di Selangor yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Hospital Shah Alam</strong>, Hospital Tengku Ampuan Rahimah Klang, Sunway Medical Centre, Columbia Asia PJ dan KPJ Selangor. Penghantaran hari yang sama mungkin boleh untuk sesetengah pesanan, selepas stok, poskod, akses, bayaran dan slot disahkan secara bertulis."),
+            ("Boleh hantar ke kawasan baru macam Cyberjaya dan Puchong?", "Ya, kami cover <strong>semua kawasan baru di Selangor</strong> termasuk Cyberjaya, Puchong, Setia Alam, Kota Kemuning, Rawang dan Bangi. Kawasan-kawasan ini mudah diakses dari gudang kami, dan slot penghantaran disahkan secara bertulis."),
         ],
         "gallery_alts": [
             "Katil hospital 2 fungsi dipasang di rumah pelanggan di Shah Alam",
@@ -79,39 +79,39 @@ STATES = {
             "Setup katil hospital untuk warga emas di Subang Jaya",
             "Pemasangan katil hospital 3 fungsi di kondo Klang",
             "Katil hospital untuk pesakit stroke di Kajang",
-            "Penghantaran express katil hospital ke Bangi",
+            "Penghantaran katil hospital ke Bangi",
             "Katil hospital dengan side rails untuk keselamatan pesakit di Puchong",
-            "Pemasangan percuma katil hospital di rumah teres Rawang",
+            "Pemasangan katil hospital di rumah teres Rawang",
             "Katil hospital manual 2 fungsi siap dipasang di Cyberjaya",
             "Penghantaran katil hospital untuk pesakit post-surgery di Sepang",
             "Sewa katil hospital untuk home care di Gombak, Selangor",
             "Katil hospital dengan tilam ripple untuk cegah bedsore di Ampang",
         ],
-        "condo_q": ("Boleh hantar ke kawasan baru macam Cyberjaya dan Puchong?", "Ya, kami cover <strong>semua kawasan baru di Selangor</strong> termasuk Cyberjaya, Puchong, Setia Alam, Kota Kemuning, Rawang dan Bangi. Kawasan-kawasan ini mudah diakses dari gudang kami dan penghantaran biasanya dalam masa 4 jam."),
+        "condo_q": ("Boleh hantar ke kawasan baru macam Cyberjaya dan Puchong?", "Ya, kami cover <strong>semua kawasan baru di Selangor</strong> termasuk Cyberjaya, Puchong, Setia Alam, Kota Kemuning, Rawang dan Bangi. Kawasan-kawasan ini mudah diakses dari gudang kami, dan slot penghantaran disahkan secara bertulis."),
     },
 
     "johor": {
         "name": "Johor",
         "state": "Johor",
         "tier": 2,
-        "delivery_time": "24 jam",
+        "delivery_time": "ikut slot bertulis",
         "delivery_cost": "RM80-120",
         "distance": "Partner logistik tempatan",
         "lat": "1.4927",
         "lng": "103.7414",
         "population": "4 juta",
         "meta_title": "Sewa Katil Hospital Johor | Penghantaran Seluruh Johor (2026)",
-        "meta_desc": "Sewa katil hospital di Johor dari RM150/bulan. Penghantaran same-day ke JB, Batu Pahat, Muar, Kluang. Tanpa deposit, pemasangan percuma. ☎ 011-2879 9609",
-        "hero_subtitle": "Penghantaran Same-Day ke seluruh Johor. Dipercayai sejak 2016. Tanpa Deposit.",
+        "meta_desc": "Sewa katil hospital di Johor dari RM150/bulan. Penghantaran ke JB, Batu Pahat, Muar, Kluang. Tanpa deposit, pemasangan ikut sebut harga. ☎ 011-2879 9609",
+        "hero_subtitle": "Penghantaran ke seluruh Johor. Dipercayai sejak 2016. Tanpa Deposit.",
         "intro_paragraphs": [
-            "Johor merupakan negeri kedua terpadat di Malaysia dengan lebih 4 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Partner logistik kami di JB sentiasa standby untuk penghantaran same-day ke Johor Bahru, Iskandar Puteri, Batu Pahat, Muar, Kluang dan seluruh Johor."
+            "Johor merupakan negeri kedua terpadat di Malaysia dengan lebih 4 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Johor Bahru, Iskandar Puteri, Batu Pahat, Muar, Kluang dan seluruh Johor, dengan slot penghantaran disahkan secara bertulis."
         ],
         "hospitals": [
-            ("Hospital Sultanah Aminah", "Jalan Persiaran Abu Bakar Sultan, JB", "Same day"),
-            ("KPJ Johor Specialist Hospital", "Jalan Abdul Samad, JB", "Same day"),
-            ("Gleneagles Hospital Medini", "Iskandar Puteri, Johor", "Same day"),
-            ("Columbia Asia Hospital JB", "Jalan Masai, JB", "Same day"),
-            ("Hospital Enche' Besar Hajjah Khalsom", "Kluang, Johor", "Same day"),
+            ("Hospital Sultanah Aminah", "Jalan Persiaran Abu Bakar Sultan, JB", "ikut slot bertulis"),
+            ("KPJ Johor Specialist Hospital", "Jalan Abdul Samad, JB", "ikut slot bertulis"),
+            ("Gleneagles Hospital Medini", "Iskandar Puteri, Johor", "ikut slot bertulis"),
+            ("Columbia Asia Hospital JB", "Jalan Masai, JB", "ikut slot bertulis"),
+            ("Hospital Enche' Besar Hajjah Khalsom", "Kluang, Johor", "ikut slot bertulis"),
         ],
         "testimonials": [
             ("En. Ahmad", "A", "Skudai, Johor Bahru", "First time sewa katil hospital. Proses mudah, harga berpatutan. Katil sampai on time dan staff sangat professional."),
@@ -127,25 +127,25 @@ STATES = {
             ("Tangkak", "tangkak"), ("Senai", "senai"),
         ],
         "nearby_states": [
-            ("Melaka", "melaka", "Penghantaran 24 Jam"),
-            ("Negeri Sembilan", "negeri-sembilan", "Penghantaran 1-2 Hari"),
-            ("Pahang", "pahang", "Penghantaran 1-2 Hari"),
-            ("Selangor", "selangor", "Penghantaran 1-2 Hari"),
+            ("Melaka", "melaka", "Penghantaran ikut slot"),
+            ("Negeri Sembilan", "negeri-sembilan", "Penghantaran ikut slot"),
+            ("Pahang", "pahang", "Penghantaran ikut slot"),
+            ("Selangor", "selangor", "Penghantaran ikut slot"),
         ],
         "why_us_descriptions": [
-            "Partner logistik tempatan di JB - penghantaran same-day ke seluruh Johor",
+            "Penghantaran ke JB dan seluruh Johor - slot disahkan secara bertulis",
             "Penduduk Johor tak perlu bayar deposit. Terus sewa dari RM150/bulan sahaja",
-            "Pasukan kami pasang di rumah anda di Johor tanpa caj tambahan",
-            "Sewa bulanan. Pulangkan bila-bila masa tanpa penalti",
+            "Pasukan kami pasang di rumah anda di Johor, jika disenaraikan dalam sebut harga",
+            "Boleh sewa sebulan sahaja. Pemulangan ikut terma sewa bertulis",
             "Hotline kecemasan 24 jam untuk semua pelanggan di Johor",
-            "Technician datang ke rumah anda di Johor untuk repair percuma sepanjang sewa",
+            "Technician datang ke rumah anda di Johor untuk repair, ikut terma sewa bertulis",
         ],
         "faq": [
             ("Berapa harga sewa katil hospital di Johor?", "Harga sewa katil hospital di Johor bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi manual dari RM250/bulan. Tiada deposit diperlukan."),
-            ("Berapa lama penghantaran katil hospital ke Johor?", "Penghantaran ke kawasan Johor Bahru dan sekitar biasanya <strong>same-day</strong> (hari yang sama). Untuk kawasan lain di Johor seperti Batu Pahat, Muar dan Kluang, penghantaran dalam masa <strong>24 jam</strong>."),
+            ("Berapa lama penghantaran katil hospital ke Johor?", "Kami hantar ke Johor Bahru dan sekitar, serta kawasan lain di Johor seperti Batu Pahat, Muar dan Kluang. Penghantaran hari yang sama mungkin boleh untuk sesetengah pesanan, selepas stok, poskod, akses, bayaran dan slot disahkan secara bertulis."),
             ("Kawasan mana di Johor yang anda cover?", "Kami cover <strong>seluruh Johor</strong> termasuk Johor Bahru, Iskandar Puteri, Skudai, Pasir Gudang, Kulai, Batu Pahat, Muar, Kluang, Pontian, Segamat, Mersing dan Kota Tinggi."),
-            ("Hospital mana di Johor yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Hospital Sultanah Aminah</strong>, KPJ Johor Specialist, Gleneagles Medini dan Columbia Asia JB. Kami boleh coordinate penghantaran pada hari yang sama."),
-            ("Ada cawangan di Johor?", "Kami mempunyai <strong>partner logistik tempatan di Johor Bahru</strong> yang membolehkan penghantaran same-day. Untuk kawasan lain di Johor, penghantaran diuruskan dari gudang utama kami dengan masa 24 jam."),
+            ("Hospital mana di Johor yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Hospital Sultanah Aminah</strong>, KPJ Johor Specialist, Gleneagles Medini dan Columbia Asia JB. Penghantaran hari yang sama mungkin boleh untuk sesetengah pesanan, selepas stok, poskod, akses, bayaran dan slot disahkan secara bertulis."),
+            ("Ada cawangan di Johor?", "Cawangan kami di Batu Caves, Kota Kinabalu dan Kuching. Penghantaran ke Johor diuruskan dari gudang utama kami, dan slot dan caj penghantaran disahkan secara bertulis untuk setiap pesanan."),
         ],
         "gallery_alts": [
             "Katil hospital 2 fungsi dipasang di rumah pelanggan di Johor Bahru",
@@ -155,7 +155,7 @@ STATES = {
             "Katil hospital untuk pesakit stroke di Muar, Johor",
             "Penghantaran katil hospital ke Kluang, Johor",
             "Katil hospital dengan side rails di rumah pelanggan Pasir Gudang",
-            "Pemasangan percuma katil hospital di Kulai, Johor",
+            "Pemasangan katil hospital di Kulai, Johor",
             "Katil hospital manual 2 fungsi siap dipasang di Pontian",
             "Penghantaran katil hospital untuk pesakit post-surgery di Segamat",
             "Sewa katil hospital untuk home care di Kota Tinggi, Johor",
@@ -167,24 +167,24 @@ STATES = {
         "name": "Pulau Pinang",
         "state": "Pulau Pinang",
         "tier": 2,
-        "delivery_time": "24 jam",
+        "delivery_time": "ikut slot bertulis",
         "delivery_cost": "RM100-150",
         "distance": "Partner delivery",
         "lat": "5.4164",
         "lng": "100.3327",
         "population": "1.8 juta",
         "meta_title": "Sewa Katil Hospital Pulau Pinang | Penghantaran Seluruh Penang (2026)",
-        "meta_desc": "Sewa katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran ke George Town, Bayan Lepas, Butterworth. Tanpa deposit, pemasangan percuma. ☎ 011-2879 9609",
-        "hero_subtitle": "Penghantaran Same-Day ke seluruh Pulau Pinang. Dipercayai sejak 2016. Tanpa Deposit.",
+        "meta_desc": "Sewa katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran ke George Town, Bayan Lepas, Butterworth. Tanpa deposit, pemasangan ikut sebut harga. ☎ 011-2879 9609",
+        "hero_subtitle": "Penghantaran ke seluruh Pulau Pinang. Dipercayai sejak 2016. Tanpa Deposit.",
         "intro_paragraphs": [
-            "Pulau Pinang dengan 1.8 juta penduduk mempunyai permintaan tinggi untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami meliputi pulau dan Seberang Perai, van penghantaran sentiasa standby dan boleh sampai ke George Town, Bayan Lepas, Butterworth dan seluruh Penang dalam masa 24 jam."
+            "Pulau Pinang dengan 1.8 juta penduduk mempunyai permintaan tinggi untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami meliputi pulau dan Seberang Perai, termasuk George Town, Bayan Lepas, Butterworth dan seluruh Penang, dengan slot penghantaran disahkan secara bertulis."
         ],
         "hospitals": [
-            ("Hospital Pulau Pinang (Penang GH)", "Jalan Residensi, George Town", "24 jam"),
-            ("Gleneagles Hospital Penang", "Jalan Pangkor, George Town", "24 jam"),
-            ("Island Hospital", "Jalan Macalister, George Town", "24 jam"),
-            ("Lam Wah Ee Hospital", "Jalan Tan Sri Teh Ewe Lim, Jelutong", "24 jam"),
-            ("Hospital Seberang Jaya", "Jalan Tun Hussein Onn, Seberang Jaya", "24 jam"),
+            ("Hospital Pulau Pinang (Penang GH)", "Jalan Residensi, George Town", "ikut slot bertulis"),
+            ("Gleneagles Hospital Penang", "Jalan Pangkor, George Town", "ikut slot bertulis"),
+            ("Island Hospital", "Jalan Macalister, George Town", "ikut slot bertulis"),
+            ("Lam Wah Ee Hospital", "Jalan Tan Sri Teh Ewe Lim, Jelutong", "ikut slot bertulis"),
+            ("Hospital Seberang Jaya", "Jalan Tun Hussein Onn, Seberang Jaya", "ikut slot bertulis"),
         ],
         "testimonials": [
             ("Mr. Tan", "T", "George Town, Pulau Pinang", "Very good service. Delivery was on time and staff was very professional. Katil berkualiti tinggi dan harga berpatutan."),
@@ -199,24 +199,24 @@ STATES = {
             ("Seberang Perai", "seberang-perai"), ("Kepala Batas", "kepala-batas"), ("Tasek Gelugor", "tasek-gelugor"),
         ],
         "nearby_states": [
-            ("Kedah", "kedah", "Penghantaran 24 Jam"),
-            ("Perak", "perak", "Penghantaran 1-2 Hari"),
-            ("Perlis", "perlis", "Penghantaran 1-2 Hari"),
+            ("Kedah", "kedah", "Penghantaran ikut slot"),
+            ("Perak", "perak", "Penghantaran ikut slot"),
+            ("Perlis", "perlis", "Penghantaran ikut slot"),
         ],
         "why_us_descriptions": [
-            "Rangkaian delivery ke seluruh Penang - pulau dan Seberang Perai dalam 24 jam",
+            "Rangkaian delivery ke seluruh Penang - pulau dan Seberang Perai, ikut slot bertulis",
             "Penduduk Penang tak perlu bayar deposit. Terus sewa dari RM150/bulan sahaja",
-            "Pasukan kami pasang di rumah, kondo atau landed di Penang tanpa caj tambahan",
-            "Sewa bulanan. Pulangkan bila-bila masa tanpa penalti",
+            "Pasukan kami pasang di rumah, kondo atau landed di Penang, jika disenaraikan dalam sebut harga",
+            "Boleh sewa sebulan sahaja. Pemulangan ikut terma sewa bertulis",
             "Hotline kecemasan 24 jam untuk semua pelanggan di Pulau Pinang",
-            "Technician datang ke rumah anda di Penang untuk repair percuma sepanjang sewa",
+            "Technician datang ke rumah anda di Penang untuk repair, ikut terma sewa bertulis",
         ],
         "faq": [
             ("Berapa harga sewa katil hospital di Pulau Pinang?", "Harga sewa bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi dari RM250/bulan. Tiada deposit diperlukan."),
-            ("Berapa lama penghantaran ke Pulau Pinang?", "Penghantaran ke seluruh Pulau Pinang termasuk George Town, Bayan Lepas, Butterworth dan Bukit Mertajam dalam masa <strong>24 jam</strong> selepas pengesahan order."),
+            ("Berapa lama penghantaran ke Pulau Pinang?", "Penghantaran ke seluruh Pulau Pinang termasuk George Town, Bayan Lepas, Butterworth dan Bukit Mertajam. Slot dan caj penghantaran disahkan secara bertulis untuk setiap pesanan."),
             ("Kawasan mana di Penang yang anda cover?", "Kami cover <strong>seluruh Pulau Pinang</strong> termasuk George Town, Bayan Lepas, Jelutong, Tanjung Bungah, Air Itam, Balik Pulau, Butterworth, Bukit Mertajam, Nibong Tebal, Kepala Batas dan seluruh Seberang Perai."),
             ("Hospital mana di Penang yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Penang General Hospital</strong>, Gleneagles Penang, Island Hospital, Lam Wah Ee Hospital dan Hospital Seberang Jaya."),
-            ("Boleh hantar ke kawasan pulau macam Tanjung Bungah dan Balik Pulau?", "Ya, kami cover <strong>semua kawasan di pulau</strong> termasuk Tanjung Bungah, Balik Pulau, Air Itam dan Batu Ferringhi. Penghantaran ke kawasan pulau biasanya sama 24 jam."),
+            ("Boleh hantar ke kawasan pulau macam Tanjung Bungah dan Balik Pulau?", "Ya, kami cover <strong>semua kawasan di pulau</strong> termasuk Tanjung Bungah, Balik Pulau, Air Itam dan Batu Ferringhi. Slot dan caj penghantaran disahkan secara bertulis untuk setiap pesanan."),
         ],
         "gallery_alts": [
             "Katil hospital 2 fungsi dipasang di rumah pelanggan di George Town",
@@ -226,7 +226,7 @@ STATES = {
             "Katil hospital untuk pesakit stroke di Jelutong, Penang",
             "Penghantaran katil hospital ke Tanjung Bungah",
             "Katil hospital dengan side rails di Air Itam, Penang",
-            "Pemasangan percuma katil hospital di Nibong Tebal",
+            "Pemasangan katil hospital di Nibong Tebal",
             "Katil hospital manual 2 fungsi siap dipasang di Seberang Perai",
             "Penghantaran katil hospital untuk pesakit post-surgery di Kepala Batas",
             "Sewa katil hospital untuk home care di Balik Pulau, Penang",
@@ -238,7 +238,7 @@ STATES = {
         "name": "Kedah",
         "state": "Kedah",
         "tier": 2,
-        "delivery_time": "24 jam",
+        "delivery_time": "ikut slot bertulis",
         "delivery_cost": "RM100-150",
         "distance": "Partner delivery",
         "lat": "6.1184",
@@ -246,15 +246,15 @@ STATES = {
         "population": "2.2 juta",
         "meta_title": "Sewa Katil Hospital Kedah | Penghantaran Seluruh Kedah (2026)",
         "meta_desc": "Sewa katil hospital di Kedah dari RM150/bulan. Penghantaran ke Alor Setar, Sungai Petani, Kulim, Langkawi. Tanpa deposit. ☎ 011-2879 9609",
-        "hero_subtitle": "Penghantaran Same-Day ke seluruh Kedah. Dipercayai sejak 2016. Tanpa Deposit.",
+        "hero_subtitle": "Penghantaran ke seluruh Kedah. Dipercayai sejak 2016. Tanpa Deposit.",
         "intro_paragraphs": [
-            "Kedah dengan 2.2 juta penduduk mempunyai permintaan stabil untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami melalui partner logistik tempatan sentiasa standby dan boleh sampai ke Alor Setar, Sungai Petani, Kulim, Langkawi dan seluruh Kedah dalam masa 24 jam."
+            "Kedah dengan 2.2 juta penduduk mempunyai permintaan stabil untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Alor Setar, Sungai Petani, Kulim, Langkawi dan seluruh Kedah, dengan slot penghantaran disahkan secara bertulis."
         ],
         "hospitals": [
-            ("Hospital Sultanah Bahiyah", "Km 6, Jalan Langgar, Alor Setar", "24 jam"),
-            ("Hospital Sultan Abdul Halim", "Jalan Lencongan Timur, Sg Petani", "24 jam"),
-            ("KPJ Kedah", "Jalan Tunku Ibrahim, Alor Setar", "24 jam"),
-            ("Hospital Kulim", "Jalan Mahang, Kulim", "24 jam"),
+            ("Hospital Sultanah Bahiyah", "Km 6, Jalan Langgar, Alor Setar", "ikut slot bertulis"),
+            ("Hospital Sultan Abdul Halim", "Jalan Lencongan Timur, Sg Petani", "ikut slot bertulis"),
+            ("KPJ Kedah", "Jalan Tunku Ibrahim, Alor Setar", "ikut slot bertulis"),
+            ("Hospital Kulim", "Jalan Mahang, Kulim", "ikut slot bertulis"),
         ],
         "testimonials": [
             ("Puan Fatimah", "F", "Alor Setar, Kedah", "Katil hospital sampai hari berikutnya. Kualiti sangat bagus dan harga berpatutan. Staff pun ramah."),
@@ -269,24 +269,24 @@ STATES = {
             ("Kuala Kedah", "kuala-kedah"), ("Gurun", "gurun"), ("Changlun", "changlun"),
         ],
         "nearby_states": [
-            ("Pulau Pinang", "pulau-pinang", "Penghantaran 24 Jam"),
-            ("Perlis", "perlis", "Penghantaran 24 Jam"),
-            ("Perak", "perak", "Penghantaran 1-2 Hari"),
+            ("Pulau Pinang", "pulau-pinang", "Penghantaran ikut slot"),
+            ("Perlis", "perlis", "Penghantaran ikut slot"),
+            ("Perak", "perak", "Penghantaran ikut slot"),
         ],
         "why_us_descriptions": [
-            "Rangkaian delivery ke seluruh Kedah - Alor Setar, SP, Kulim dalam 24 jam",
+            "Rangkaian delivery ke seluruh Kedah - Alor Setar, SP, Kulim, ikut slot bertulis",
             "Penduduk Kedah tak perlu bayar deposit. Terus sewa dari RM150/bulan sahaja",
-            "Pasukan kami pasang di rumah anda di Kedah tanpa caj tambahan",
-            "Sewa bulanan. Pulangkan bila-bila masa tanpa penalti",
+            "Pasukan kami pasang di rumah anda di Kedah, jika disenaraikan dalam sebut harga",
+            "Boleh sewa sebulan sahaja. Pemulangan ikut terma sewa bertulis",
             "Hotline kecemasan 24 jam untuk semua pelanggan di Kedah",
-            "Technician datang ke rumah anda di Kedah untuk repair percuma sepanjang sewa",
+            "Technician datang ke rumah anda di Kedah untuk repair, ikut terma sewa bertulis",
         ],
         "faq": [
             ("Berapa harga sewa katil hospital di Kedah?", "Harga sewa bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi dari RM250/bulan. Tiada deposit diperlukan."),
-            ("Berapa lama penghantaran ke Kedah?", "Penghantaran ke seluruh Kedah termasuk Alor Setar, Sungai Petani dan Kulim dalam masa <strong>24 jam</strong> selepas pengesahan order."),
+            ("Berapa lama penghantaran ke Kedah?", "Penghantaran ke seluruh Kedah termasuk Alor Setar, Sungai Petani dan Kulim. Slot dan caj penghantaran disahkan secara bertulis untuk setiap pesanan."),
             ("Kawasan mana di Kedah yang anda cover?", "Kami cover <strong>seluruh Kedah</strong> termasuk Alor Setar, Sungai Petani, Kulim, Langkawi, Jitra, Baling, Sik, Pendang, Yan dan Gurun."),
             ("Hospital mana di Kedah yang pesakit anda biasa discharge dari?", "Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>Hospital Sultanah Bahiyah</strong>, Hospital Sultan Abdul Halim, KPJ Kedah dan Hospital Kulim."),
-            ("Boleh hantar ke Langkawi?", "Ya, kami boleh hantar ke <strong>Langkawi</strong> tetapi memerlukan masa tambahan 1-2 hari kerana logistik feri. Sila hubungi untuk pengesahan."),
+            ("Boleh hantar ke Langkawi?", "Ya, kami boleh hantar ke <strong>Langkawi</strong> tetapi memerlukan masa tambahan kerana logistik feri. Sila hubungi untuk pengesahan slot secara bertulis."),
         ],
         "gallery_alts": [
             "Katil hospital 2 fungsi dipasang di rumah pelanggan di Alor Setar",
@@ -296,7 +296,7 @@ STATES = {
             "Katil hospital untuk pesakit stroke di Jitra, Kedah",
             "Penghantaran katil hospital ke Baling, Kedah",
             "Katil hospital dengan side rails di Pendang, Kedah",
-            "Pemasangan percuma katil hospital di Yan, Kedah",
+            "Pemasangan katil hospital di Yan, Kedah",
             "Katil hospital manual 2 fungsi siap dipasang di Gurun",
             "Penghantaran katil hospital ke Kuala Kedah",
             "Sewa katil hospital untuk home care di Changlun, Kedah",
@@ -312,10 +312,10 @@ def make_state(slug, name, state, tier, delivery_time, delivery_cost, distance, 
                hospitals, testimonials, coverage_areas, cities, nearby_states, intro_paragraphs):
     """Helper to create state data dict with sensible defaults."""
 
-    tier_map = {1: "4 jam", 2: "24 jam", 3: "1-2 hari"}
+    tier_map = {1: "ikut slot bertulis", 2: "ikut slot bertulis", 3: "ikut slot bertulis"}
     tier_hero = {
-        1: f"Penghantaran Express 4 Jam. Lebih 500+ keluarga di {name} pilih kami. Tanpa Deposit.",
-        2: f"Penghantaran Same-Day ke seluruh {name}. Dipercayai sejak 2016. Tanpa Deposit.",
+        1: f"Penghantaran ke seluruh {name}. Slot disahkan secara bertulis. Tanpa Deposit.",
+        2: f"Penghantaran ke seluruh {name}. Dipercayai sejak 2016. Tanpa Deposit.",
         3: f"Penghantaran ke {name} dan seluruh {state}. Katil hospital terus ke rumah. Tanpa Deposit.",
     }
 
@@ -326,17 +326,17 @@ def make_state(slug, name, state, tier, delivery_time, delivery_cost, distance, 
     }
 
     areas_str = ", ".join(coverage_areas[:4])
-    meta_desc = f"Sewa katil hospital di {name} dari RM150/bulan. Penghantaran ke {areas_str}. Tanpa deposit, pemasangan percuma. ☎ 011-2879 9609"
+    meta_desc = f"Sewa katil hospital di {name} dari RM150/bulan. Penghantaran ke {areas_str}. Tanpa deposit, pemasangan ikut sebut harga. ☎ 011-2879 9609"
     if len(meta_desc) > 160:
         meta_desc = meta_desc[:157] + "..."
 
     why_us = [
-        f"{'Gudang berdekatan' if tier == 1 else 'Rangkaian delivery'} - katil sampai ke {coverage_areas[0]} dalam {delivery_time}",
+        f"{'Gudang berdekatan' if tier == 1 else 'Rangkaian delivery'} - hantar ke {coverage_areas[0]} ikut slot bertulis",
         f"Penduduk {name} tak perlu bayar deposit. Terus sewa dari RM150/bulan sahaja",
-        f"Pasukan kami pasang di rumah anda di {name} tanpa caj tambahan",
-        "Sewa bulanan. Pulangkan bila-bila masa tanpa penalti",
+        f"Pasukan kami pasang di rumah anda di {name}, jika disenaraikan dalam sebut harga",
+        "Boleh sewa sebulan sahaja. Pemulangan ikut terma sewa bertulis",
         f"Hotline kecemasan 24 jam untuk semua pelanggan di {name}",
-        f"Technician datang ke rumah anda di {name} untuk repair percuma sepanjang sewa",
+        f"Technician datang ke rumah anda di {name} untuk repair, ikut terma sewa bertulis",
     ]
 
     hosp_names = [h[0] for h in hospitals]
@@ -345,7 +345,7 @@ def make_state(slug, name, state, tier, delivery_time, delivery_cost, distance, 
 
     faq = [
         (f"Berapa harga sewa katil hospital di {name}?", f"Harga sewa bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi dari RM250/bulan. Tiada deposit diperlukan."),
-        (f"Berapa lama penghantaran ke {name}?", f"Penghantaran ke seluruh {name} dalam masa <strong>{delivery_time}</strong> selepas pengesahan order."),
+        (f"Berapa lama penghantaran ke {name}?", f"Kami hantar ke seluruh {name}. Slot dan caj penghantaran disahkan secara bertulis untuk setiap pesanan."),
         (f"Kawasan mana di {name} yang anda cover?", f"Kami cover <strong>seluruh {name}</strong> termasuk {areas_full}."),
         (f"Hospital mana di {name} yang pesakit anda biasa discharge dari?", f"Kami kerap menerima tempahan dari pesakit yang discharge dari <strong>{hosp_names[0]}</strong>, {hosp_str}. Kami boleh coordinate penghantaran."),
     ]
@@ -360,7 +360,7 @@ def make_state(slug, name, state, tier, delivery_time, delivery_cost, distance, 
             f"Katil hospital untuk pesakit stroke di {area}, {name}",
             f"Sewa katil hospital untuk home care di {area}",
             f"Katil hospital dengan side rails di {area}",
-            f"Pemasangan percuma katil hospital di {area}",
+            f"Pemasangan katil hospital di {area}",
             f"Katil hospital manual siap dipasang di {area}",
             f"Penghantaran katil hospital ke {area}",
             f"Katil hospital dengan tilam ripple di {area}",
@@ -396,103 +396,103 @@ def make_state(slug, name, state, tier, delivery_time, delivery_cost, distance, 
 
 
 # Add remaining states
-STATES["kelantan"] = make_state("kelantan", "Kelantan", "Kelantan", 2, "24 jam", "RM100-150", "Partner delivery", "6.1256", "102.2385", "1.9 juta",
-    [("Hospital Raja Perempuan Zainab II", "Kota Bharu", "24 jam"), ("KPJ Perdana Specialist Hospital", "Kota Bharu", "24 jam"), ("Hospital Universiti Sains Malaysia", "Kubang Kerian", "24 jam"), ("Hospital Tanah Merah", "Tanah Merah", "24 jam")],
+STATES["kelantan"] = make_state("kelantan", "Kelantan", "Kelantan", 2, "ikut slot bertulis", "RM100-150", "Partner delivery", "6.1256", "102.2385", "1.9 juta",
+    [("Hospital Raja Perempuan Zainab II", "Kota Bharu", "ikut slot bertulis"), ("KPJ Perdana Specialist Hospital", "Kota Bharu", "ikut slot bertulis"), ("Hospital Universiti Sains Malaysia", "Kubang Kerian", "ikut slot bertulis"), ("Hospital Tanah Merah", "Tanah Merah", "ikut slot bertulis")],
     [("Puan Rohani", "R", "Kota Bharu, Kelantan", "Katil hospital sampai cepat. Kualiti bagus dan staff sangat membantu. Terima kasih banyak!"), ("En. Yusof", "Y", "Pasir Mas, Kelantan", "Sewa katil untuk ibu yang sakit. Proses mudah, harga OK. Recommended!"), ("Cik Nadia", "N", "Kuala Krai, Kelantan", "Service bagus walaupun jauh. Katil berkualiti dan penghantaran on time.")],
     ["Kota Bharu", "Pasir Mas", "Tanah Merah", "Machang", "Kuala Krai", "Tumpat", "Bachok", "Pasir Puteh", "Gua Musang", "Jeli", "Rantau Panjang"],
     [("Kota Bharu", "kota-bharu"), ("Pasir Mas", "pasir-mas"), ("Tanah Merah", "tanah-merah"), ("Machang", "machang"), ("Kuala Krai", "kuala-krai"), ("Tumpat", "tumpat"), ("Bachok", "bachok"), ("Pasir Puteh", "pasir-puteh"), ("Gua Musang", "gua-musang"), ("Jeli", "jeli"), ("Rantau Panjang", "rantau-panjang")],
-    [("Terengganu", "terengganu", "Penghantaran 24 Jam"), ("Pahang", "pahang", "Penghantaran 1-2 Hari"), ("Kedah", "kedah", "Penghantaran 1-2 Hari")],
-    ["Kelantan dengan 1.9 juta penduduk mempunyai keperluan tinggi untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami sentiasa standby dan boleh sampai ke Kota Bharu, Pasir Mas, Tanah Merah dan seluruh Kelantan dalam masa 24 jam."]
+    [("Terengganu", "terengganu", "Penghantaran ikut slot"), ("Pahang", "pahang", "Penghantaran ikut slot"), ("Kedah", "kedah", "Penghantaran ikut slot")],
+    ["Kelantan dengan 1.9 juta penduduk mempunyai keperluan tinggi untuk katil hospital. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Kota Bharu, Pasir Mas, Tanah Merah dan seluruh Kelantan, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["perak"] = make_state("perak", "Perak", "Perak", 2, "24 jam", "RM80-120", "Partner delivery", "4.5921", "101.0901", "2.5 juta",
-    [("Hospital Raja Permaisuri Bainun", "Jalan Raja Ashman Shah, Ipoh", "24 jam"), ("KPJ Ipoh Specialist Hospital", "Jalan Raja Dihilir, Ipoh", "24 jam"), ("Hospital Taiping", "Jalan Taming Sari, Taiping", "24 jam"), ("Hospital Seri Manjung", "Seri Manjung", "24 jam"), ("Hospital Teluk Intan", "Teluk Intan", "24 jam")],
+STATES["perak"] = make_state("perak", "Perak", "Perak", 2, "ikut slot bertulis", "RM80-120", "Partner delivery", "4.5921", "101.0901", "2.5 juta",
+    [("Hospital Raja Permaisuri Bainun", "Jalan Raja Ashman Shah, Ipoh", "ikut slot bertulis"), ("KPJ Ipoh Specialist Hospital", "Jalan Raja Dihilir, Ipoh", "ikut slot bertulis"), ("Hospital Taiping", "Jalan Taming Sari, Taiping", "ikut slot bertulis"), ("Hospital Seri Manjung", "Seri Manjung", "ikut slot bertulis"), ("Hospital Teluk Intan", "Teluk Intan", "ikut slot bertulis")],
     [("Puan Mariam", "M", "Ipoh, Perak", "Katil hospital sampai next day. Staff tolong pasang dan ajar guna. Sangat puas hati!"), ("En. Rajan", "R", "Taiping, Perak", "Sewa katil untuk bapa yang stroke. Kualiti baik, harga berpatutan. Thank you!"), ("Cik Aini", "A", "Teluk Intan, Perak", "Walaupun jauh dari KL, penghantaran tetap cepat. Service maintain pun bagus.")],
     ["Ipoh", "Taiping", "Teluk Intan", "Seri Manjung", "Lumut", "Kampar", "Kuala Kangsar", "Batu Gajah", "Sitiawan", "Slim River", "Tanjung Malim", "Gerik", "Gopeng"],
     [("Ipoh", "ipoh"), ("Taiping", "taiping"), ("Teluk Intan", "teluk-intan"), ("Seri Manjung", "seri-manjung"), ("Lumut", "lumut"), ("Kampar", "kampar"), ("Kuala Kangsar", "kuala-kangsar"), ("Batu Gajah", "batu-gajah"), ("Sitiawan", "sitiawan"), ("Slim River", "slim-river"), ("Tanjung Malim", "tanjung-malim"), ("Gerik", "gerik"), ("Gopeng", "gopeng"), ("Cameron Highlands", "cameron-highlands")],
-    [("Selangor", "selangor", "Penghantaran 4 Jam"), ("Kedah", "kedah", "Penghantaran 1-2 Hari"), ("Pulau Pinang", "pulau-pinang", "Penghantaran 1-2 Hari"), ("Pahang", "pahang", "Penghantaran 1-2 Hari")],
-    ["Perak dengan 2.5 juta penduduk merupakan negeri keempat terbesar di Malaysia. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Ipoh hanya 2 jam dari gudang kami di Batu Caves, van penghantaran sentiasa standby dan boleh sampai ke Ipoh, Taiping, Teluk Intan dan seluruh Perak dalam masa 24 jam."]
+    [("Selangor", "selangor", "Penghantaran ikut slot"), ("Kedah", "kedah", "Penghantaran ikut slot"), ("Pulau Pinang", "pulau-pinang", "Penghantaran ikut slot"), ("Pahang", "pahang", "Penghantaran ikut slot")],
+    ["Perak dengan 2.5 juta penduduk merupakan negeri keempat terbesar di Malaysia. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar dari gudang di Batu Caves ke Ipoh, Taiping, Teluk Intan dan seluruh Perak, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["pahang"] = make_state("pahang", "Pahang", "Pahang", 2, "24 jam", "RM80-120", "Partner delivery", "3.8126", "103.3256", "1.7 juta",
-    [("Hospital Tengku Ampuan Afzan", "Jalan Tanah Putih, Kuantan", "24 jam"), ("KPJ Pahang Specialist Hospital", "Kuantan", "24 jam"), ("Hospital Temerloh", "Temerloh", "24 jam"), ("Hospital Sultan Haji Ahmad Shah", "Temerloh", "24 jam")],
+STATES["pahang"] = make_state("pahang", "Pahang", "Pahang", 2, "ikut slot bertulis", "RM80-120", "Partner delivery", "3.8126", "103.3256", "1.7 juta",
+    [("Hospital Tengku Ampuan Afzan", "Jalan Tanah Putih, Kuantan", "ikut slot bertulis"), ("KPJ Pahang Specialist Hospital", "Kuantan", "ikut slot bertulis"), ("Hospital Temerloh", "Temerloh", "ikut slot bertulis"), ("Hospital Sultan Haji Ahmad Shah", "Temerloh", "ikut slot bertulis")],
     [("Puan Azizah", "A", "Kuantan, Pahang", "Katil hospital sampai next day. Sangat cepat untuk kawasan Pahang. Kualiti pun terbaik!"), ("En. Kamal", "K", "Temerloh, Pahang", "Sewa katil untuk ibu yang bedridden. Proses senang dan harga OK."), ("Cik Hidayah", "H", "Bentong, Pahang", "Bentong dekat dengan KL, penghantaran cepat. Katil berkualiti!")],
     ["Kuantan", "Temerloh", "Bentong", "Raub", "Jerantut", "Pekan", "Rompin", "Maran", "Lipis", "Cameron Highlands", "Mentakab", "Bera"],
     [("Kuantan", "kuantan"), ("Temerloh", "temerloh"), ("Bentong", "bentong"), ("Raub", "raub"), ("Jerantut", "jerantut"), ("Pekan", "pekan"), ("Rompin", "rompin"), ("Maran", "maran"), ("Lipis", "lipis"), ("Cameron Highlands", "cameron-highlands"), ("Mentakab", "mentakab"), ("Bera", "bera")],
-    [("Selangor", "selangor", "Penghantaran 4 Jam"), ("Terengganu", "terengganu", "Penghantaran 1-2 Hari"), ("Kelantan", "kelantan", "Penghantaran 1-2 Hari"), ("Negeri Sembilan", "negeri-sembilan", "Penghantaran 1-2 Hari")],
-    ["Pahang merupakan negeri terbesar di Semenanjung Malaysia dengan 1.7 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Bentong dan Raub hanya 1-2 jam dari gudang kami melalui Lebuhraya KL-Karak, van penghantaran sentiasa standby dan boleh sampai ke Kuantan, Temerloh dan seluruh Pahang dalam masa 24 jam."]
+    [("Selangor", "selangor", "Penghantaran ikut slot"), ("Terengganu", "terengganu", "Penghantaran ikut slot"), ("Kelantan", "kelantan", "Penghantaran ikut slot"), ("Negeri Sembilan", "negeri-sembilan", "Penghantaran ikut slot")],
+    ["Pahang merupakan negeri terbesar di Semenanjung Malaysia dengan 1.7 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Bentong dan Raub dekat dengan gudang kami melalui Lebuhraya KL-Karak, dan kami hantar ke Kuantan, Temerloh dan seluruh Pahang, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["terengganu"] = make_state("terengganu", "Terengganu", "Terengganu", 2, "24 jam", "RM100-150", "Partner delivery", "5.3117", "103.1324", "1.3 juta",
-    [("Hospital Sultanah Nur Zahirah", "Kuala Terengganu", "24 jam"), ("KPJ Terengganu Specialist Hospital", "Kuala Terengganu", "24 jam"), ("Hospital Kemaman", "Kemaman", "24 jam"), ("Hospital Dungun", "Dungun", "24 jam")],
+STATES["terengganu"] = make_state("terengganu", "Terengganu", "Terengganu", 2, "ikut slot bertulis", "RM100-150", "Partner delivery", "5.3117", "103.1324", "1.3 juta",
+    [("Hospital Sultanah Nur Zahirah", "Kuala Terengganu", "ikut slot bertulis"), ("KPJ Terengganu Specialist Hospital", "Kuala Terengganu", "ikut slot bertulis"), ("Hospital Kemaman", "Kemaman", "ikut slot bertulis"), ("Hospital Dungun", "Dungun", "ikut slot bertulis")],
     [("Puan Salma", "S", "Kuala Terengganu", "Katil hospital sampai tepat masa. Staff sangat professional dan ramah."), ("En. Zaidi", "Z", "Kemaman, Terengganu", "Sewa untuk bapa yang post-surgery. Kualiti katil bagus, proses mudah."), ("Cik Aina", "A", "Dungun, Terengganu", "Penghantaran ke Dungun cepat. Harga berpatutan dan servis terbaik.")],
     ["Kuala Terengganu", "Kemaman", "Dungun", "Marang", "Besut", "Setiu", "Hulu Terengganu", "Kuala Nerus", "Chukai", "Paka"],
     [("Kuala Terengganu", "kuala-terengganu"), ("Kemaman", "kemaman"), ("Dungun", "dungun"), ("Marang", "marang"), ("Besut", "besut"), ("Setiu", "setiu"), ("Hulu Terengganu", "hulu-terengganu"), ("Kuala Nerus", "kuala-nerus"), ("Chukai", "chukai"), ("Paka", "paka")],
-    [("Kelantan", "kelantan", "Penghantaran 24 Jam"), ("Pahang", "pahang", "Penghantaran 1-2 Hari")],
-    ["Terengganu dengan 1.3 juta penduduk mempunyai keperluan untuk katil hospital terutamanya di kawasan bandar. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami sentiasa standby dan boleh sampai ke Kuala Terengganu, Kemaman, Dungun dan seluruh Terengganu dalam masa 24 jam."]
+    [("Kelantan", "kelantan", "Penghantaran ikut slot"), ("Pahang", "pahang", "Penghantaran ikut slot")],
+    ["Terengganu dengan 1.3 juta penduduk mempunyai keperluan untuk katil hospital terutamanya di kawasan bandar. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Kuala Terengganu, Kemaman, Dungun dan seluruh Terengganu, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["melaka"] = make_state("melaka", "Melaka", "Melaka", 2, "24 jam", "RM80-100", "Partner delivery", "2.1896", "102.2501", "930,000",
-    [("Hospital Melaka", "Jalan Mufti Haji Khalil, Melaka", "24 jam"), ("Mahkota Medical Centre", "Jalan Merdeka, Melaka", "24 jam"), ("Pantai Hospital Ayer Keroh", "Ayer Keroh, Melaka", "24 jam"), ("Oriental Melaka Straits Medical Centre", "Klebang, Melaka", "24 jam")],
+STATES["melaka"] = make_state("melaka", "Melaka", "Melaka", 2, "ikut slot bertulis", "RM80-100", "Partner delivery", "2.1896", "102.2501", "930,000",
+    [("Hospital Melaka", "Jalan Mufti Haji Khalil, Melaka", "ikut slot bertulis"), ("Mahkota Medical Centre", "Jalan Merdeka, Melaka", "ikut slot bertulis"), ("Pantai Hospital Ayer Keroh", "Ayer Keroh, Melaka", "ikut slot bertulis"), ("Oriental Melaka Straits Medical Centre", "Klebang, Melaka", "ikut slot bertulis")],
     [("Puan Rahimah", "R", "Melaka Tengah", "Katil hospital sampai cepat. Harga murah dan kualiti terjamin. Sangat puas hati!"), ("En. Chong", "C", "Ayer Keroh, Melaka", "Sewa untuk mak yang elderly. Katil senang adjust dan staff helpful."), ("Cik Suria", "S", "Alor Gajah, Melaka", "Penghantaran ke Alor Gajah pun smooth. Terima kasih atas servis yang bagus!")],
     ["Melaka Tengah", "Ayer Keroh", "Alor Gajah", "Jasin", "Masjid Tanah", "Klebang", "Bukit Baru", "Bukit Katil", "Bukit Rambai", "Krubong", "Tanjung Kling"],
     [("Melaka Tengah", "melaka-tengah"), ("Ayer Keroh", "ayer-keroh"), ("Alor Gajah", "alor-gajah"), ("Jasin", "jasin"), ("Masjid Tanah", "masjid-tanah"), ("Klebang", "klebang"), ("Bukit Baru", "bukit-baru"), ("Bukit Katil", "bukit-katil"), ("Bukit Rambai", "bukit-rambai"), ("Krubong", "krubong"), ("Tanjung Kling", "tanjung-kling")],
-    [("Negeri Sembilan", "negeri-sembilan", "Penghantaran 24 Jam"), ("Johor", "johor", "Penghantaran 24 Jam"), ("Selangor", "selangor", "Penghantaran 1-2 Hari")],
-    ["Melaka dengan 930,000 penduduk merupakan negeri yang padat dan mudah diakses, hanya 1.5 jam dari gudang kami. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Van penghantaran kami sentiasa standby dan boleh sampai ke Melaka Tengah, Ayer Keroh, Alor Gajah dan seluruh Melaka dalam masa 24 jam."]
+    [("Negeri Sembilan", "negeri-sembilan", "Penghantaran ikut slot"), ("Johor", "johor", "Penghantaran ikut slot"), ("Selangor", "selangor", "Penghantaran ikut slot")],
+    ["Melaka dengan 930,000 penduduk merupakan negeri yang padat dan mudah diakses. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Melaka Tengah, Ayer Keroh, Alor Gajah dan seluruh Melaka, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["negeri-sembilan"] = make_state("negeri-sembilan", "Negeri Sembilan", "Negeri Sembilan", 2, "24 jam", "RM50-80", "~60 km dari gudang", "2.7258", "101.9424", "1.1 juta",
-    [("Hospital Tuanku Ja'afar", "Jalan Rasah, Seremban", "4-6 jam"), ("KPJ Seremban Specialist Hospital", "Jalan Toman, Seremban", "4-6 jam"), ("Columbia Asia Hospital Seremban", "Seremban", "4-6 jam"), ("Hospital Port Dickson", "Port Dickson", "6-8 jam")],
+STATES["negeri-sembilan"] = make_state("negeri-sembilan", "Negeri Sembilan", "Negeri Sembilan", 2, "ikut slot bertulis", "RM50-80", "~60 km dari gudang", "2.7258", "101.9424", "1.1 juta",
+    [("Hospital Tuanku Ja'afar", "Jalan Rasah, Seremban", "ikut slot bertulis"), ("KPJ Seremban Specialist Hospital", "Jalan Toman, Seremban", "ikut slot bertulis"), ("Columbia Asia Hospital Seremban", "Seremban", "ikut slot bertulis"), ("Hospital Port Dickson", "Port Dickson", "ikut slot bertulis")],
     [("Puan Kamariah", "K", "Seremban, N. Sembilan", "Katil hospital sampai petang tu juga. Sangat cepat sebab dekat dengan KL!"), ("En. Suresh", "S", "Nilai, N. Sembilan", "Sewa katil untuk ayah yang post-surgery. Service terbaik, harga berpatutan."), ("Cik Izzah", "I", "Port Dickson, N. Sembilan", "Penghantaran ke PD pun cepat. Katil berkualiti dan staff professional.")],
     ["Seremban", "Nilai", "Port Dickson", "Bahau", "Kuala Pilah", "Tampin", "Rembau", "Jelebu", "Senawang", "Mantin", "Labu"],
     [("Seremban", "seremban"), ("Nilai", "nilai"), ("Port Dickson", "port-dickson"), ("Bahau", "bahau"), ("Kuala Pilah", "kuala-pilah"), ("Tampin", "tampin"), ("Rembau", "rembau"), ("Jelebu", "jelebu"), ("Senawang", "senawang"), ("Mantin", "mantin"), ("Labu", "labu"), ("Gemas", "gemas")],
-    [("Selangor", "selangor", "Penghantaran 4 Jam"), ("Kuala Lumpur", "kuala-lumpur", "Penghantaran 4 Jam"), ("Melaka", "melaka", "Penghantaran 24 Jam"), ("Johor", "johor", "Penghantaran 1-2 Hari")],
-    ["Negeri Sembilan dengan 1.1 juta penduduk terletak bersebelahan Selangor, hanya 60 km dari gudang kami. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Van penghantaran kami sentiasa standby dan boleh sampai ke Seremban dalam 4-6 jam, manakala Nilai, Port Dickson dan seluruh N9 dalam masa 24 jam."]
+    [("Selangor", "selangor", "Penghantaran ikut slot"), ("Kuala Lumpur", "kuala-lumpur", "Penghantaran ikut slot"), ("Melaka", "melaka", "Penghantaran ikut slot"), ("Johor", "johor", "Penghantaran ikut slot")],
+    ["Negeri Sembilan dengan 1.1 juta penduduk terletak bersebelahan Selangor, hanya 60 km dari gudang kami. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Seremban, Nilai, Port Dickson dan seluruh N9, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["perlis"] = make_state("perlis", "Perlis", "Perlis", 3, "1-2 hari", "RM120-150", "Partner delivery", "6.4414", "100.1986", "260,000",
-    [("Hospital Tuanku Fauziah", "Jalan Tun Abdul Razak, Kangar", "1-2 hari"), ("Klinik Kesihatan Kangar", "Kangar", "1-2 hari"), ("Klinik Kesihatan Arau", "Arau", "1-2 hari")],
+STATES["perlis"] = make_state("perlis", "Perlis", "Perlis", 3, "ikut slot bertulis", "RM120-150", "Partner delivery", "6.4414", "100.1986", "260,000",
+    [("Hospital Tuanku Fauziah", "Jalan Tun Abdul Razak, Kangar", "ikut slot bertulis"), ("Klinik Kesihatan Kangar", "Kangar", "ikut slot bertulis"), ("Klinik Kesihatan Arau", "Arau", "ikut slot bertulis")],
     [("Puan Noor", "N", "Kangar, Perlis", "Katil hospital sampai dalam 2 hari. Kualiti bagus dan harga berpatutan."), ("En. Razak", "R", "Arau, Perlis", "Sewa untuk bapa yang elderly. Proses mudah walaupun jauh dari KL."), ("Cik Syafiqah", "S", "Padang Besar, Perlis", "Service bagus, katil berkualiti. Terima kasih!")],
     ["Kangar", "Arau", "Padang Besar", "Kuala Perlis", "Beseri", "Kaki Bukit", "Simpang Empat", "Sanglang", "Wang Kelian"],
     [("Kangar", "kangar"), ("Arau", "arau"), ("Padang Besar", "padang-besar"), ("Kuala Perlis", "kuala-perlis"), ("Beseri", "beseri"), ("Kaki Bukit", "kaki-bukit"), ("Simpang Empat", "simpang-empat"), ("Sanglang", "sanglang"), ("Wang Kelian", "wang-kelian")],
-    [("Kedah", "kedah", "Penghantaran 24 Jam"), ("Pulau Pinang", "pulau-pinang", "Penghantaran 1-2 Hari")],
-    ["Perlis merupakan negeri terkecil di Malaysia dengan 260,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Melalui partner logistik di utara, van penghantaran kami boleh sampai ke Kangar, Arau, Padang Besar dan seluruh Perlis dalam masa 1-2 hari."]
+    [("Kedah", "kedah", "Penghantaran ikut slot"), ("Pulau Pinang", "pulau-pinang", "Penghantaran ikut slot")],
+    ["Perlis merupakan negeri terkecil di Malaysia dengan 260,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Kami hantar ke Kangar, Arau, Padang Besar dan seluruh Perlis, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["sabah"] = make_state("sabah", "Sabah", "Sabah", 3, "1-2 hari", "RM150-200", "Cawangan Kota Kinabalu", "5.9804", "116.0735", "3.9 juta",
-    [("Hospital Queen Elizabeth", "Jalan Penampang, Kota Kinabalu", "Same day"), ("Gleneagles Kota Kinabalu", "Riverson Walk, KK", "Same day"), ("KPJ Sabah Specialist Hospital", "Damai, KK", "Same day"), ("Hospital Duchess of Kent", "Sandakan", "1-2 hari"), ("Hospital Tawau", "Tawau", "1-2 hari")],
+STATES["sabah"] = make_state("sabah", "Sabah", "Sabah", 3, "ikut slot bertulis", "RM150-200", "Cawangan Kota Kinabalu", "5.9804", "116.0735", "3.9 juta",
+    [("Hospital Queen Elizabeth", "Jalan Penampang, Kota Kinabalu", "ikut slot bertulis"), ("Gleneagles Kota Kinabalu", "Riverson Walk, KK", "ikut slot bertulis"), ("KPJ Sabah Specialist Hospital", "Damai, KK", "ikut slot bertulis"), ("Hospital Duchess of Kent", "Sandakan", "ikut slot bertulis"), ("Hospital Tawau", "Tawau", "ikut slot bertulis")],
     [("Puan Rosita", "R", "Kota Kinabalu, Sabah", "Ada cawangan di KK, katil sampai hari yang sama. Sangat memudahkan!"), ("En. William", "W", "Sandakan, Sabah", "Penghantaran ke Sandakan smooth. Katil berkualiti dan harga berpatutan."), ("Cik Azura", "A", "Tawau, Sabah", "Jauh dari KL tapi service tetap bagus. Katil hospital berkualiti tinggi.")],
     ["Kota Kinabalu", "Sandakan", "Tawau", "Lahad Datu", "Keningau", "Beaufort", "Ranau", "Kudat", "Semporna", "Papar", "Tuaran", "Tambunan", "Kota Belud"],
     [("Kota Kinabalu", "kota-kinabalu"), ("Sandakan", "sandakan"), ("Tawau", "tawau"), ("Lahad Datu", "lahad-datu"), ("Keningau", "keningau"), ("Beaufort", "beaufort"), ("Ranau", "ranau"), ("Kudat", "kudat"), ("Semporna", "semporna"), ("Papar", "papar"), ("Tuaran", "tuaran"), ("Tambunan", "tambunan"), ("Kota Belud", "kota-belud"), ("Kunak", "kunak")],
-    [("Sarawak", "sarawak", "Penghantaran 1-2 Hari"), ("Labuan", "labuan", "Penghantaran 1-2 Hari")],
-    ["Sabah dengan 3.9 juta penduduk merupakan negeri kedua terbesar di Malaysia. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Cawangan kami di Kota Kinabalu membolehkan penghantaran same-day ke KK, manakala Sandakan, Tawau dan seluruh Sabah dalam masa 1-2 hari."]
+    [("Sarawak", "sarawak", "Penghantaran ikut slot"), ("Labuan", "labuan", "Penghantaran ikut slot")],
+    ["Sabah dengan 3.9 juta penduduk merupakan negeri kedua terbesar di Malaysia. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Cawangan kami di Kota Kinabalu menghantar ke KK, Sandakan, Tawau dan seluruh Sabah. Penghantaran hari yang sama mungkin boleh untuk sesetengah pesanan, selepas stok, poskod, akses, bayaran dan slot disahkan secara bertulis."]
 )
 
-STATES["sarawak"] = make_state("sarawak", "Sarawak", "Sarawak", 3, "1-2 hari", "RM150-200", "Partner delivery", "1.5533", "110.3592", "2.9 juta",
-    [("Hospital Umum Sarawak", "Jalan Hospital, Kuching", "1-2 hari"), ("KPJ Kuching Specialist Hospital", "Jalan Stutong, Kuching", "1-2 hari"), ("Normah Medical Specialist Centre", "Jalan Tun Abdul Rahman Yaakub, Kuching", "1-2 hari"), ("Hospital Sibu", "Sibu", "2-3 hari"), ("Hospital Miri", "Miri", "2-3 hari")],
+STATES["sarawak"] = make_state("sarawak", "Sarawak", "Sarawak", 3, "ikut slot bertulis", "RM150-200", "Partner delivery", "1.5533", "110.3592", "2.9 juta",
+    [("Hospital Umum Sarawak", "Jalan Hospital, Kuching", "ikut slot bertulis"), ("KPJ Kuching Specialist Hospital", "Jalan Stutong, Kuching", "ikut slot bertulis"), ("Normah Medical Specialist Centre", "Jalan Tun Abdul Rahman Yaakub, Kuching", "ikut slot bertulis"), ("Hospital Sibu", "Sibu", "ikut slot bertulis"), ("Hospital Miri", "Miri", "ikut slot bertulis")],
     [("En. James", "J", "Kuching, Sarawak", "Katil hospital sampai dalam 2 hari. Kualiti sangat bagus untuk harga yang ditawarkan."), ("Puan Dayang", "D", "Sibu, Sarawak", "Sewa untuk ibu yang bedridden. Penghantaran ke Sibu pun smooth. Terima kasih!"), ("Cik Linda", "L", "Miri, Sarawak", "Walaupun jauh, katil sampai dalam keadaan baik. Service professional.")],
     ["Kuching", "Sibu", "Miri", "Bintulu", "Sri Aman", "Kapit", "Sarikei"],
     [("Kuching", "kuching"), ("Sibu", "sibu"), ("Miri", "miri"), ("Bintulu", "bintulu"), ("Sri Aman", "sri-aman"), ("Kapit", "kapit")],
-    [("Sabah", "sabah", "Penghantaran 1-2 Hari"), ("Labuan", "labuan", "Penghantaran 1-2 Hari")],
-    ["Sarawak merupakan negeri terbesar di Malaysia dengan 2.9 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami meliputi bandar-bandar utama dan boleh sampai ke Kuching dalam 1-2 hari, manakala Sibu, Miri dan Bintulu dalam 2-3 hari."]
+    [("Sabah", "sabah", "Penghantaran ikut slot"), ("Labuan", "labuan", "Penghantaran ikut slot")],
+    ["Sarawak merupakan negeri terbesar di Malaysia dengan 2.9 juta penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Rangkaian delivery kami meliputi bandar-bandar utama termasuk Kuching, Sibu, Miri dan Bintulu, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["labuan"] = make_state("labuan", "Labuan", "Wilayah Persekutuan Labuan", 3, "1-2 hari", "RM150-200", "Via Kota Kinabalu", "5.2831", "115.2308", "100,000",
-    [("Hospital Labuan", "Jalan Tanjung Purun, Labuan", "1-2 hari"), ("Klinik Kesihatan Labuan", "Labuan", "1-2 hari")],
+STATES["labuan"] = make_state("labuan", "Labuan", "Wilayah Persekutuan Labuan", 3, "ikut slot bertulis", "RM150-200", "Via Kota Kinabalu", "5.2831", "115.2308", "100,000",
+    [("Hospital Labuan", "Jalan Tanjung Purun, Labuan", "ikut slot bertulis"), ("Klinik Kesihatan Labuan", "Labuan", "ikut slot bertulis")],
     [("Puan Hasnita", "H", "Labuan Town", "Katil hospital sampai dalam 2 hari. Walaupun pulau, service tetap bagus!"), ("En. Azman", "A", "Labuan", "Sewa untuk bapa yang elderly. Kualiti OK dan harga berpatutan."), ("Cik Jenny", "J", "Labuan", "Proses mudah, staff helpful. Recommend untuk penduduk Labuan!")],
     ["Labuan Town", "Victoria", "Layang-Layangan", "Patau-Patau", "Pohon Batu", "Rancha-Rancha", "Bebuloh"],
     [("Labuan Town", "labuan-town"), ("Victoria", "victoria"), ("Layang-Layangan", "layang-layangan"), ("Patau-Patau", "patau-patau"), ("Pohon Batu", "pohon-batu"), ("Rancha-Rancha", "rancha-rancha"), ("Bebuloh", "bebuloh")],
-    [("Sabah", "sabah", "Penghantaran 1-2 Hari"), ("Sarawak", "sarawak", "Penghantaran 1-2 Hari")],
-    ["Labuan merupakan Wilayah Persekutuan pulau di pantai Sabah dengan 100,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Penghantaran melalui Kota Kinabalu menggunakan logistik feri, katil hospital boleh sampai ke seluruh Labuan dalam masa 1-2 hari."]
+    [("Sabah", "sabah", "Penghantaran ikut slot"), ("Sarawak", "sarawak", "Penghantaran ikut slot")],
+    ["Labuan merupakan Wilayah Persekutuan pulau di pantai Sabah dengan 100,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Penghantaran melalui Kota Kinabalu menggunakan logistik feri ke seluruh Labuan, dengan slot penghantaran disahkan secara bertulis."]
 )
 
-STATES["putrajaya"] = make_state("putrajaya", "Putrajaya", "Wilayah Persekutuan Putrajaya", 1, "4 jam", "RM50", "~35 km dari gudang", "2.9264", "101.6964", "110,000",
-    [("Hospital Putrajaya", "Presint 7, Putrajaya", "2-3 jam"), ("Klinik Kesihatan Putrajaya", "Presint 9, Putrajaya", "2-3 jam"), ("KPJ Putrajaya Specialist Hospital", "Presint 7, Putrajaya", "2-3 jam")],
+STATES["putrajaya"] = make_state("putrajaya", "Putrajaya", "Wilayah Persekutuan Putrajaya", 1, "ikut slot bertulis", "RM50", "~35 km dari gudang", "2.9264", "101.6964", "110,000",
+    [("Hospital Putrajaya", "Presint 7, Putrajaya", "ikut slot bertulis"), ("Klinik Kesihatan Putrajaya", "Presint 9, Putrajaya", "ikut slot bertulis"), ("KPJ Putrajaya Specialist Hospital", "Presint 7, Putrajaya", "ikut slot bertulis")],
     [("Puan Nadia", "N", "Presint 16, Putrajaya", "Katil hospital sampai petang tu juga! Sangat cepat sebab dekat dengan gudang."), ("En. Rizal", "R", "Presint 9, Putrajaya", "Sewa untuk mak yang post-surgery. Service terbaik, harga berpatutan."), ("Cik Alia", "A", "Presint 11, Putrajaya", "Staff professional dan ramah. Katil berkualiti. Highly recommend!")],
     ["Presint 1-18", "Cyberjaya", "Dengkil"],
     [("Cyberjaya", "cyberjaya")],
-    [("Selangor", "selangor", "Penghantaran 4 Jam"), ("Kuala Lumpur", "kuala-lumpur", "Penghantaran 4 Jam"), ("Negeri Sembilan", "negeri-sembilan", "Penghantaran 24 Jam")],
-    ["Putrajaya merupakan pusat pentadbiran persekutuan Malaysia dengan 110,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Putrajaya hanya 35 km dari gudang kami, van penghantaran sentiasa standby dan boleh sampai ke semua Presint dan Cyberjaya dalam masa 4 jam."]
+    [("Selangor", "selangor", "Penghantaran ikut slot"), ("Kuala Lumpur", "kuala-lumpur", "Penghantaran ikut slot"), ("Negeri Sembilan", "negeri-sembilan", "Penghantaran ikut slot")],
+    ["Putrajaya merupakan pusat pentadbiran persekutuan Malaysia dengan 110,000 penduduk. Kami menyediakan katil hospital untuk kegunaan di rumah — sesuai untuk warga emas, pesakit post-surgery, stroke dan terlantar. Putrajaya terletak kira-kira 35 km dari gudang kami, dan kami hantar ke semua Presint dan Cyberjaya, dengan slot penghantaran disahkan secara bertulis."]
 )
 
 
@@ -620,7 +620,7 @@ def transform_page(slug, data):
     )
 
     # 12. Update Why Choose Us descriptions
-    why_titles = ["Penghantaran", "Tanpa Deposit", "Pemasangan Percuma", "Tiada Kontrak", "Sokongan 24/7", "Servis Percuma"]
+    why_titles = ["Penghantaran", "Tanpa Deposit", "Pemasangan Di Rumah", "Sewa Bulanan", "Sokongan 24/7", "Servis Semasa Sewa"]
     for i, title_keyword in enumerate(why_titles):
         if i < len(data["why_us_descriptions"]):
             # Find the why-us-item with this title and replace description
@@ -679,7 +679,7 @@ def transform_page(slug, data):
             <div class="container">
                 <header class="section-header">
                     <h2 style="color: white;">Kawasan Liputan di <span style="color: #4ade80;">{name}</span></h2>
-                    <p style="color: rgba(255,255,255,0.9);">Penghantaran {data["delivery_time"]} ke semua kawasan berikut</p>
+                    <p style="color: rgba(255,255,255,0.9);">Kami hantar ke semua kawasan berikut</p>
                 </header>
 
                 <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.2); margin-bottom: 40px;">
@@ -818,9 +818,6 @@ def transform_page(slug, data):
                 <div class="google-summary-wrapper">
                     <a class="google-summary-link" href="https://share.google/hBmGVugG4LxFv54ok" target="_blank">
                         <span class="google-letter" style="color: #4285F4;">G</span><span class="google-letter" style="color: #EA4335;">o</span><span class="google-letter" style="color: #FBBC05;">o</span><span class="google-letter" style="color: #4285F4;">g</span><span class="google-letter" style="color: #34A853;">l</span><span class="google-letter" style="color: #EA4335;">e</span>
-                        <span class="google-rating-num">4.9</span>
-                        <span class="google-stars">\u2605\u2605\u2605\u2605\u2605</span>
-                        <span class="google-ulasan">500+ ulasan</span>
                         <span class="google-lihat">Lihat Semua</span>
                     </a>
                 </div>
@@ -864,6 +861,52 @@ def transform_page(slug, data):
     print(f"OK: {slug} ({name}) - transformed")
     return True
 
+
+# ============================================================
+# CLAIM GUARD - official-facts.json (katil-hospital-bed.my) is the authority.
+# Delivery time is never guaranteed; setup/delivery are not universally free;
+# no penalty-free-return, star-rating or KKM-certified claims. Customer
+# testimonials and hotline-availability lines are reviewed by the owner and skipped.
+# ============================================================
+
+_SAME_DAY_QUALIFIER = "mungkin boleh untuk sesetengah pesanan"
+_BANNED = [
+    re.compile(r"same[- ]day", re.I),
+    re.compile(r"hari yang sama", re.I),
+    re.compile(r"\b\d+(?:-\d+)?\s*(?:minit|min)\b", re.I),
+    re.compile(r"\b\d+(?:-\d+)?\s*(?:jam|hari)\b", re.I),
+    re.compile(r"\b(?:express|segera)\b.{0,30}\b(?:hantar|penghantaran|sampai)\b|\b(?:sampai|hantar)\b.{0,30}\b(?:hari ini|esok)\b", re.I),
+    re.compile(r"percuma|tanpa caj|penalti|penalty|4\.9|\bKKM\b|sentiasa standby", re.I),
+]
+
+
+def _claim_violations(obj, path="STATES"):
+    found = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "testimonials":
+                continue
+            found += _claim_violations(v, f"{path}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            found += _claim_violations(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        if "hotline" in obj.lower() or "konsultasi percuma" in obj.lower():
+            return found
+        for rx in _BANNED:
+            m = rx.search(obj)
+            if not m:
+                continue
+            if m.group(0).lower() == "hari yang sama" and _SAME_DAY_QUALIFIER in obj:
+                continue
+            found.append(f"{path}: {m.group(0)!r} in {obj[:90]!r}")
+            break
+    return found
+
+
+_violations = _claim_violations(STATES)
+if _violations:
+    raise SystemExit("Unqualified claims in STATES data - fix before writing pages:\n  " + "\n  ".join(_violations))
 
 # ============================================================
 # MAIN EXECUTION
