@@ -38,7 +38,7 @@ LOCATIONS_SEO = {
     # States
     "selangor.html": {
         "name": "Selangor",
-        "title": "Sewa Katil Hospital Selangor | RM150/Bulan, Penghantaran 4 Jam (2026)",
+        "title": "Sewa Katil Hospital Selangor | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di Selangor dari RM150/bulan. Penghantaran ke Shah Alam, PJ, Subang, Klang. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Selangor",
         "keywords": "sewa katil hospital Selangor, beli katil hospital Selangor, katil hospital Shah Alam, katil hospital PJ, katil hospital murah Selangor, hospital bed rental Selangor",
@@ -47,7 +47,7 @@ LOCATIONS_SEO = {
     },
     "johor.html": {
         "name": "Johor",
-        "title": "Sewa Katil Hospital Johor | RM150/Bulan, Penghantaran 24 Jam (2026)",
+        "title": "Sewa Katil Hospital Johor | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di Johor dari RM150/bulan. Penghantaran ke JB, Batu Pahat, Muar, Kluang. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Johor",
         "keywords": "sewa katil hospital Johor, beli katil hospital Johor, katil hospital JB, katil hospital Johor Bahru, katil hospital murah Johor, hospital bed rental Johor",
@@ -56,7 +56,7 @@ LOCATIONS_SEO = {
     },
     "kuala-lumpur.html": {
         "name": "Kuala Lumpur",
-        "title": "Sewa Katil Hospital KL | RM150/Bulan, Penghantaran 4 Jam (2026)",
+        "title": "Sewa Katil Hospital KL | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di KL dari RM150/bulan. Penghantaran ke Cheras, Kepong, Bangsar, Setapak. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kuala Lumpur",
         "keywords": "sewa katil hospital KL, beli katil hospital Kuala Lumpur, katil hospital Cheras, katil hospital Kepong, katil hospital murah KL, hospital bed rental KL",
@@ -65,7 +65,7 @@ LOCATIONS_SEO = {
     },
     "pulau-pinang.html": {
         "name": "Pulau Pinang",
-        "title": "Sewa Katil Hospital Pulau Pinang | RM150/Bulan, Penghantaran 24 Jam",
+        "title": "Sewa Katil Hospital Pulau Pinang | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran ke George Town, Butterworth, BM. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Pulau Pinang",
         "keywords": "sewa katil hospital Penang, beli katil hospital Pulau Pinang, katil hospital George Town, katil hospital Butterworth, hospital bed rental Penang",
@@ -74,7 +74,7 @@ LOCATIONS_SEO = {
     },
     "kedah.html": {
         "name": "Kedah",
-        "title": "Sewa Katil Hospital Kedah | RM150/Bulan, Penghantaran 24 Jam (2026)",
+        "title": "Sewa Katil Hospital Kedah | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di Kedah dari RM150/bulan. Penghantaran ke Alor Setar, Sungai Petani, Kulim. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kedah",
         "keywords": "sewa katil hospital Kedah, beli katil hospital Kedah, katil hospital Alor Setar, katil hospital Sungai Petani, hospital bed rental Kedah",
@@ -83,7 +83,7 @@ LOCATIONS_SEO = {
     },
     "perak.html": {
         "name": "Perak",
-        "title": "Sewa Katil Hospital Perak | RM150/Bulan, Penghantaran 24 Jam (2026)",
+        "title": "Sewa Katil Hospital Perak | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di Perak dari RM150/bulan. Penghantaran ke Ipoh, Taiping, Teluk Intan. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Perak",
         "keywords": "sewa katil hospital Perak, beli katil hospital Perak, katil hospital Ipoh, katil hospital Taiping, hospital bed rental Perak",
@@ -92,7 +92,7 @@ LOCATIONS_SEO = {
     },
     "negeri-sembilan.html": {
         "name": "Negeri Sembilan",
-        "title": "Sewa Katil Hospital N. Sembilan | RM150/Bulan, Penghantaran 24 Jam",
+        "title": "Sewa Katil Hospital N. Sembilan | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di N. Sembilan dari RM150/bulan. Penghantaran ke Seremban, Nilai, Port Dickson. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Negeri Sembilan",
         "keywords": "sewa katil hospital Negeri Sembilan, beli katil hospital N9, katil hospital Seremban, katil hospital Nilai, hospital bed rental N9",
@@ -101,7 +101,7 @@ LOCATIONS_SEO = {
     },
     "pahang.html": {
         "name": "Pahang",
-        "title": "Sewa Katil Hospital Pahang | RM150/Bulan, Penghantaran 24 Jam (2026)",
+        "title": "Sewa Katil Hospital Pahang | RM150/Bulan, Tanpa Deposit (2026)",
         "meta_desc": "Sewa & beli katil hospital di Pahang dari RM150/bulan. Penghantaran ke Kuantan, Temerloh, Bentong. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Pahang",
         "keywords": "sewa katil hospital Pahang, beli katil hospital Pahang, katil hospital Kuantan, katil hospital Temerloh, hospital bed rental Pahang",
@@ -110,7 +110,7 @@ LOCATIONS_SEO = {
     },
     "kelantan.html": {
         "name": "Kelantan",
-        "title": "Sewa Katil Hospital Kelantan | RM150/Bulan, Penghantaran 24 Jam",
+        "title": "Sewa Katil Hospital Kelantan | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di Kelantan dari RM150/bulan. Penghantaran ke Kota Bharu, Pasir Mas, Tanah Merah. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kelantan",
         "keywords": "sewa katil hospital Kelantan, beli katil hospital Kelantan, katil hospital Kota Bharu, katil hospital KB, hospital bed rental Kelantan",
@@ -119,7 +119,7 @@ LOCATIONS_SEO = {
     },
     "terengganu.html": {
         "name": "Terengganu",
-        "title": "Sewa Katil Hospital Terengganu | RM150/Bulan, Penghantaran 24 Jam",
+        "title": "Sewa Katil Hospital Terengganu | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di Terengganu dari RM150/bulan. Penghantaran ke Kuala Terengganu, Kemaman, Dungun. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Terengganu",
         "keywords": "sewa katil hospital Terengganu, beli katil hospital Terengganu, katil hospital Kuala Terengganu, hospital bed rental Terengganu",
@@ -128,7 +128,7 @@ LOCATIONS_SEO = {
     },
     "sabah.html": {
         "name": "Sabah",
-        "title": "Sewa Katil Hospital Sabah | RM150/Bulan, Penghantaran 1-2 Hari",
+        "title": "Sewa Katil Hospital Sabah | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di Sabah dari RM150/bulan. Penghantaran ke Kota Kinabalu, Sandakan, Tawau. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Sabah",
         "keywords": "sewa katil hospital Sabah, beli katil hospital Sabah, katil hospital Kota Kinabalu, katil hospital KK, hospital bed rental Sabah",
@@ -137,7 +137,7 @@ LOCATIONS_SEO = {
     },
     "sarawak.html": {
         "name": "Sarawak",
-        "title": "Sewa Katil Hospital Sarawak | RM150/Bulan, Penghantaran 1-2 Hari",
+        "title": "Sewa Katil Hospital Sarawak | RM150/Bulan, Tanpa Deposit",
         "meta_desc": "Sewa & beli katil hospital di Sarawak dari RM150/bulan. Penghantaran ke Kuching, Miri, Sibu, Bintulu. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Sarawak",
         "keywords": "sewa katil hospital Sarawak, beli katil hospital Sarawak, katil hospital Kuching, katil hospital Miri, hospital bed rental Sarawak",
@@ -151,7 +151,7 @@ def generate_city_seo(filename, city_name, parent_state, delivery_time):
     """Generate SEO data for a city"""
     return {
         "name": city_name,
-        "title": f"Sewa Katil Hospital {city_name} | RM150/Bulan, Penghantaran {delivery_time.title()}",
+        "title": f"Sewa Katil Hospital {city_name} | RM150/Bulan, Tanpa Deposit",
         "meta_desc": f"Sewa & beli katil hospital di {city_name} dari RM150/bulan. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
         "h1": f"Katil Hospital #1 {city_name}",
         "keywords": f"sewa katil hospital {city_name}, beli katil hospital {city_name}, katil hospital murah {city_name}, hospital bed rental {city_name}, katil hospital {parent_state}",
