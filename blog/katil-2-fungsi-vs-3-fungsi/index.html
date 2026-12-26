@@ -49,7 +49,7 @@
         .pro-tip strong { color: #166534; }
         .cta-box { background: linear-gradient(135deg, #0066CC 0%, #004080 100%); color: white; padding: 30px; border-radius: 16px; text-align: center; margin: 40px 0; }
         .cta-box h3 { color: white; margin-bottom: 12px; }
-        .cta-box p { opacity: 0.9; margin-bottom: 20px; }
+        .cta-box p { color: white; opacity: 0.9; margin-bottom: 20px; }
         .cta-box a { display: inline-block; background: #25D366; color: white; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 600; }
         .verdict-card { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 30px 0; }
         .verdict-item { background: #f8fafc; padding: 24px; border-radius: 12px; border: 2px solid #e2e8f0; }
@@ -65,6 +65,7 @@
         .toc a { color: #0066CC; text-decoration: none; }
         .toc a:hover { text-decoration: underline; }
         @media (max-width: 768px) { .article-title { font-size: 1.7rem; } .verdict-card { grid-template-columns: 1fr; } .author-box { flex-direction: column; text-align: center; } }
+        @media (max-width: 480px) { .comparison-table th, .comparison-table td { padding: 12px 8px; font-size: 0.92rem; } }
     </style>
 
     <!-- Article Schema -->
@@ -76,15 +77,27 @@
         "description": "Panduan lengkap perbezaan katil hospital 2 fungsi dan 3 fungsi. Ketahui harga, fungsi, dan siapa yang sesuai guna setiap jenis.",
         "image": "https://renthospitalbed.my/images/Product/3%20Function%20Manual.webp",
         "datePublished": "2026-01-19",
-        "dateModified": "2026-01-19",
+        "dateModified": "2026-12-27",
         "author": {
             "@type": "Organization",
+            "@id": "https://renthospitalbed.my/#organization",
             "name": "RentHospitalBed.my",
-            "url": "https://renthospitalbed.my"
+            "url": "https://renthospitalbed.my/"
         },
         "publisher": {
-            "@type": "Organization",
+            "@type": "Store",
+            "@id": "https://renthospitalbed.my/#organization",
             "name": "RentHospitalBed.my",
+            "url": "https://renthospitalbed.my/",
+            "telephone": "+601128799609",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                "addressLocality": "Batu Caves",
+                "addressRegion": "Selangor",
+                "postalCode": "68100",
+                "addressCountry": "MY"
+            },
             "logo": {
                 "@type": "ImageObject",
                 "url": "https://renthospitalbed.my/images/logo.svg"
@@ -94,48 +107,6 @@
             "@type": "WebPage",
             "@id": "https://renthospitalbed.my/blog/katil-2-fungsi-vs-3-fungsi/"
         }
-    }
-    </script>
-
-    <!-- FAQ Schema -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Apa perbezaan utama katil 2 fungsi dan 3 fungsi?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Katil 2 fungsi boleh laras bahagian kepala dan kaki. Katil 3 fungsi ada fungsi tambahan - boleh laras ketinggian keseluruhan katil. Fungsi ketinggian ini memudahkan penjaga mengurus pesakit tanpa membongkok."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Siapa yang sesuai guna katil 2 fungsi?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Katil 2 fungsi sesuai untuk: pesakit pemulihan jangka pendek, warga emas yang masih boleh bergerak sendiri, dan mereka dengan bajet terhad. Kebanyakan pelanggan kami memilih katil 2 fungsi."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Bila perlukan katil 3 fungsi?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Katil 3 fungsi disyorkan untuk: pesakit bedridden sepenuhnya, penjaga yang bermasalah tulang belakang/sakit pinggang, pesakit yang perlukan pemindahan ke kerusi roda kerap, dan penjagaan jangka panjang (lebih 6 bulan)."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Berapa harga sewa katil 2 fungsi dan 3 fungsi?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Katil 2 fungsi: sewa RM150/bulan atau beli RM799. Katil 3 fungsi: sewa RM250/bulan atau beli RM1,349. Perbezaan RM100 sebulan."
-                }
-            }
-        ]
     }
     </script>
 
@@ -193,7 +164,7 @@
         <article>
             <header class="article-hero">
                 <div class="container" style="max-width: 800px;">
-                    <p class="article-meta">Dikemaskini: 19 Januari 2026 | 8 minit bacaan</p>
+                    <p class="article-meta">Dikemaskini: 27 Disember 2026 | 8 minit bacaan</p>
                     <h1 class="article-title">Katil 2 Fungsi vs 3 Fungsi: Mana Lebih Sesuai Untuk Pesakit Anda?</h1>
                     <p class="article-intro">Ramai keluarga keliru bila nak pilih katil hospital - "2 fungsi cukup ke, atau kena ambil 3 fungsi?" Artikel ini jelaskan perbezaan sebenar, siapa sesuai guna apa, dan bila anda patut bayar lebih. Baca sampai habis sebelum buat keputusan.</p>
                 </div>
@@ -276,10 +247,15 @@
                         <tr>
                             <td><strong>Kapasiti Berat</strong></td>
                             <td>150kg</td>
-                            <td>150kg</td>
+                            <td>180kg</td>
                         </tr>
                         <tr>
                             <td><strong>Side Rails</strong></td>
+                            <td>Ada</td>
+                            <td>Ada</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Meja Makan dan Tiang IV</strong></td>
                             <td>Ada</td>
                             <td>Ada</td>
                         </tr>
@@ -321,7 +297,7 @@
                 </ul>
 
                 <div class="highlight-box">
-                    <strong>Pertimbangan penting:</strong> Jika anda penjaga tunggal (seorang sahaja jaga pesakit), dan pesakit bedridden sepenuhnya, katil 3 fungsi sangat membantu kesihatan anda dalam jangka panjang.
+                    <strong>Pertimbangan penting:</strong> Jika anda penjaga tunggal (seorang sahaja jaga pesakit), dan pesakit bedridden sepenuhnya, katil 3 fungsi sangat membantu kesihatan anda dalam jangka panjang. Katil ini melaras ketinggian, tetapi tidak mengangkat pesakit. Untuk pesakit yang tidak boleh menampung berat sendiri, guna <a href="https://yaya.med/alat-pindah-pesakit">hoist dan alat pindah pesakit</a>.
                 </div>
 
                 <h2 id="harga">Perbandingan Harga: Berbaloi Ke Bayar Lebih?</h2>
@@ -365,7 +341,7 @@
                     </tbody>
                 </table>
 
-                <p>Untuk <strong><a href="/rental/">sewa jangka pendek</a> (1-3 bulan)</strong>, perbezaan RM100-300 mungkin tidak signifikan jika anda perlukan fungsi ketinggian.</p>
+                <p>Untuk <strong><a href="/rental/">sewa jangka pendek</a> (1-3 bulan)</strong>, perbezaannya RM100 hingga RM300, dan ia berbaloi jika anda perlukan fungsi ketinggian.</p>
 
                 <p>Untuk <strong>sewa jangka panjang</strong>, <a href="/purchase/">pertimbangkan untuk <strong>beli</strong></a> - katil 2 fungsi RM799 setara dengan 5 bulan sewa sahaja. Tanda-tandanya kami senaraikan dalam <a href="/blog/bila-sewa-katil-hospital-tidak-berbaloi/">bila sewa katil hospital tidak lagi berbaloi</a>.</p>
 
@@ -404,7 +380,7 @@
                 <div class="author-box">
                     <div class="author-info">
                         <h4>RentHospitalBed.my</h4>
-                        <p>Pembekal katil hospital dipercayai di Malaysia sejak 2016. Telah membantu keluarga di seluruh Malaysia Malaysia dengan keperluan penjagaan pesakit di rumah.</p>
+                        <p>Pembekal katil hospital dipercayai di Malaysia sejak 2016. Telah membantu keluarga di seluruh Malaysia dengan keperluan penjagaan pesakit di rumah.</p>
                     </div>
                 </div>
 
@@ -435,7 +411,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="/" class="footer-logo">
-                        <span class="logo-mesin">Rent</span><span class="logo-katil">HospitalBed.my</span>
+                        <span class="logo-mesin" style="color:#1e4a9e;">Rent</span><span class="logo-katil">HospitalBed.my</span>
                     </a>
                     <p>Pembekal katil hospital dipercayai di Malaysia. Berdaftar dengan MDA.</p>
                 </div>

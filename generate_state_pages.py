@@ -4,6 +4,13 @@ Transforms each state page with unique content per the plan.
 KL already done manually - this handles the remaining 15.
 """
 
+import sys
+
+# Retired. It writes wording the owner has removed (written-confirmation hedges, an order cut-off, delivery hours, free
+# installation). The text stays here only as a record.
+sys.exit("generate_state_pages.py is retired: edit the pages directly and run scripts/audit_claims.py.")
+
+import json
 import re
 import os
 
@@ -552,17 +559,8 @@ def transform_page(slug, data):
             '<link rel="stylesheet" href="/css/style.min.css">\n    <link rel="stylesheet" href="/css/location-pages.css">'
         )
 
-    # 5. Fix schema addressRegion + add addressLocality
-    html = re.sub(
-        r'"address":\s*\{\s*"@type":\s*"PostalAddress",\s*"addressRegion":\s*"[^"]+",\s*"addressCountry":\s*"MY"\s*\}',
-        f'''"address": {{
-                "@type": "PostalAddress",
-                "addressLocality": "{name}",
-                "addressRegion": "{state}",
-                "addressCountry": "MY"
-            }}''',
-        html
-    )
+    # 5. The JSON-LD address is the company's own (Batu Caves) on every page and is
+    #    never rewritten to the state's name: a service area is not a branch.
 
     # 6. Update hero subtitle
     html = re.sub(
@@ -755,23 +753,24 @@ def transform_page(slug, data):
     )
 
     # 16. Update FAQ schema to match 6 questions
-    faq_schema_items = []
-    for q, a in data["faq"]:
-        clean_a = re.sub(r'<[^>]+>', '', a)  # Strip HTML for schema
-        faq_schema_items.append(f'''                {{
-                    "@type": "Question",
-                    "name": "{q}",
-                    "acceptedAnswer": {{
-                        "@type": "Answer",
-                        "text": "{clean_a}"
-                    }}
-                }}''')
-
-    faq_schema = ",\n".join(faq_schema_items)
+    faq_node = json.dumps({
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": re.sub(r'<[^>]+>', '', a)  # same words as on the page
+                }
+            }
+            for q, a in data["faq"]
+        ]
+    }, ensure_ascii=False, indent=4)
 
     html = re.sub(
         r'\{\s*"@type":\s*"FAQPage",\s*"mainEntity":\s*\[.*?\]\s*\}',
-        f'''{{\n            "@type": "FAQPage",\n            "mainEntity": [\n{faq_schema}\n            ]\n        }}''',
+        lambda m: faq_node,
         html,
         flags=re.DOTALL
     )

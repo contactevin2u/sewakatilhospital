@@ -8,7 +8,7 @@
     <!-- Primary Meta Tags -->
     <title>Beli Katil Hospital | Dari RM799, Jaminan 1 Tahun</title>
     <meta name="title" content="Beli Katil Hospital | Dari RM799, Jaminan 1 Tahun">
-    <meta name="description" content="Beli katil hospital dari RM799. Jaminan 1 tahun untuk katil baharu, pelan ansuran ditandatangani selepas penghantaran. Penghantaran ke seluruh Malaysia; seawal 4 jam untuk tempahan terpilih di Lembah Klang (disahkan bertulis).">
+    <meta name="description" content="Beli katil hospital baharu: 2 fungsi RM799, 3 fungsi RM1,349, auto RM2,799 dan Ultra RM5,500. Jaminan 1 tahun, bayar selepas katil siap dipasang.">
     <meta name="keywords" content="beli katil hospital, katil hospital for sale malaysia, portable katil hospital, katil hospital untuk dijual">
 
     <!-- Canonical URL -->
@@ -24,90 +24,50 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "serviceType": "Hospital Bed Sales",
-        "name": "Beli Katil Hospital Malaysia",
-        "description": "Perkhidmatan jualan katil hospital di Malaysia. Jaminan 1 tahun untuk katil baharu, pelan ansuran tersedia. Penghantaran ke seluruh Malaysia; seawal 4 jam untuk tempahan terpilih di Lembah Klang (disahkan bertulis). Bermula dari RM799.",
-        "url": "https://renthospitalbed.my/purchase/",
-        "provider": {
-            "@type": "Organization",
-            "name": "RentHospitalBed.my",
-            "url": "https://renthospitalbed.my",
-            "logo": "https://renthospitalbed.my/images/logo.svg",
-            "foundingDate": "2016",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
-                "addressLocality": "Batu Caves",
-                "addressRegion": "Selangor",
-                "postalCode": "68100",
-                "addressCountry": "MY"
-            },
-            "contactPoint": {
-                "@type": "ContactPoint",
+        "@graph": [
+            {
+                "@type": "Store",
+                "@id": "https://renthospitalbed.my/#organization",
+                "name": "RentHospitalBed.my",
+                "url": "https://renthospitalbed.my/",
                 "telephone": "+601128799609",
-                "contactType": "customer service",
-                "availableLanguage": [
-                    "Malay",
-                    "English"
-                ],
-                "hoursAvailable": {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": [
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday",
-                        "Sunday"
-                    ],
-                    "opens": "09:00",
-                    "closes": "18:00"
-                }
-            },
-            "hasCredential": [
-                {
-                    "@type": "EducationalOccupationalCredential",
-                    "credentialCategory": "Medical Device Authority",
-                    "name": "MDA Registered Medical Equipment Supplier"
-                }
-            ]
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Malaysia"
-        },
-        "offers": {
-            "@type": "AggregateOffer",
-            "lowPrice": "799",
-            "highPrice": "5500",
-            "priceCurrency": "MYR",
-            "offerCount": "3"
-        },
-        "paymentAccepted": [
-            "Cash",
-            "Bank Transfer",
-            "Credit Card",
-            "Debit Card",
-            "Ansuran",
-            "Online Banking"
-        ],
-        "additionalProperty": [
-            {
-                "@type": "PropertyValue",
-                "name": "Warranty",
-                "value": "1 tahun untuk katil baharu, ikut skop dalam rekod jaminan"
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
+                    "addressCountry": "MY"
+                },
+                "hasCredential": [
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "credentialCategory": "Medical Device Authority",
+                        "name": "MDA Registered Medical Equipment Supplier"
+                    }
+                ]
             },
             {
-                "@type": "PropertyValue",
-                "name": "Payment Option",
-                "value": "Ansuran, ditandatangani selepas penghantaran"
-            },
-            {
-                "@type": "PropertyValue",
-                "name": "Service",
-                "value": "Servis dalam tempoh jaminan ikut rekod jaminan"
+                "@type": "Service",
+                "serviceType": "Hospital Bed Sales",
+                "name": "Beli Katil Hospital Malaysia",
+                "description": "Jualan katil hospital baharu di seluruh Malaysia dari RM799. Jaminan 1 tahun, pelan ansuran tersedia, bayar selepas katil dipasang.",
+                "url": "https://renthospitalbed.my/purchase/",
+                "provider": {
+                    "@id": "https://renthospitalbed.my/#organization"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                },
+                "offers": {
+                    "@type": "AggregateOffer",
+                    "lowPrice": "799",
+                    "highPrice": "5500",
+                    "priceCurrency": "MYR",
+                    "offerCount": "4"
+                },
+                "@id": "https://renthospitalbed.my/purchase/#service"
             }
         ]
     }
@@ -130,10 +90,9 @@
             "itemCondition": "https://schema.org/NewCondition",
             "url": "https://renthospitalbed.my/purchase/",
             "seller": {
-                "@type": "Organization",
-                "name": "RentHospitalBed.my"
+                "@id": "https://renthospitalbed.my/#organization"
             },
-            "description": "Harga tidak termasuk tilam dan penghantaran."
+            "description": "Tilam dan penghantaran dicaj berasingan."
         }
     }
     </script>
@@ -153,13 +112,34 @@
             "itemCondition": "https://schema.org/NewCondition",
             "url": "https://renthospitalbed.my/purchase/",
             "seller": {
-                "@type": "Organization",
-                "name": "RentHospitalBed.my"
+                "@id": "https://renthospitalbed.my/#organization"
             },
-            "description": "Harga tidak termasuk tilam dan penghantaran."
+            "description": "Tilam dan penghantaran dicaj berasingan."
         }
     }
     </script>
+    <!-- Product Schema - 3 Fungsi Auto -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "@id": "https://renthospitalbed.my/purchase/#katil-hospital-3-fungsi-auto",
+        "name": "Katil Hospital 3 Fungsi Auto (Elektrik)",
+        "image": "https://renthospitalbed.my/images/Product/3%20Funtion%20Auto.webp",
+        "description": "Katil elektrik. Laras kepala, kaki dan ketinggian katil dengan alat kawalan.",
+        "offers": {
+            "@type": "Offer",
+            "price": "2799",
+            "priceCurrency": "MYR",
+            "itemCondition": "https://schema.org/NewCondition",
+            "url": "https://renthospitalbed.my/purchase/",
+            "seller": {
+                "@id": "https://renthospitalbed.my/#organization"
+            }
+        }
+    }
+    </script>
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -176,8 +156,7 @@
             "itemCondition": "https://schema.org/NewCondition",
             "url": "https://renthospitalbed.my/purchase/",
             "seller": {
-                "@type": "Organization",
-                "name": "RentHospitalBed.my"
+                "@id": "https://renthospitalbed.my/#organization"
             }
         }
     }
@@ -537,10 +516,10 @@
                     <!-- Left Column: Text Content -->
                     <div class="hero-left">
                         <h1 id="hero-heading">
-                            Perlukan Katil Hospital <span class="text-green">Lebih Dari 12 Bulan?</span><br>Beli Lebih Berbaloi.
+                            Beli Katil Hospital: <span class="text-green">Harga dari RM799</span>
                         </h1>
                         <p class="hero-subtitle">
-                            Beli katil hospital untuk kegunaan jangka lama.
+                            Katil baharu dengan jaminan 1 tahun. Bayar selepas katil siap dipasang.
                         </p>
 
                         <!-- KKM Certification Badge -->
@@ -671,6 +650,24 @@
                     </p>
                 </div>
 
+                <div style="max-width: 860px; margin: 0 auto 40px;">
+                    <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+                        <table style="width: 100%; border-collapse: collapse; background: white; border: 1px solid #e2e8f0; font-size: 0.95rem; color: #334155;">
+                            <thead>
+                                <tr style="background: #1e4a9e; color: white; text-align: left;"><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Katil</th><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Harga beli</th><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Apa yang dilaras</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">2 Fungsi (manual)</td><td style="padding: 12px 14px;"><strong>RM799</strong></td><td style="padding: 12px 14px;">Kepala dan kaki</td></tr>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">3 Fungsi (manual)</td><td style="padding: 12px 14px;"><strong>RM1,349</strong></td><td style="padding: 12px 14px;">Kepala, kaki dan ketinggian katil</td></tr>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">3 Fungsi Auto (elektrik)</td><td style="padding: 12px 14px;"><strong>RM2,799</strong></td><td style="padding: 12px 14px;">Kepala, kaki dan ketinggian katil, dengan alat kawalan</td></tr>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">Ultra 6 Fungsi (elektrik)</td><td style="padding: 12px 14px;"><strong>RM5,500</strong></td><td style="padding: 12px 14px;">6 fungsi dengan alat kawalan</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 14px 0 0;">Jaminan 1 tahun untuk katil baharu. Caj penghantaran sehala: RM250 di Lembah Klang; RM280 di Semenanjung lain, Kota Kinabalu dan Kuching; RM380 di kawasan lain di Sabah dan Sarawak.</p>
+                    <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 14px 0 0;">Rel sisi, meja makan dan tiang IV datang sekali dengan katil 2 fungsi dan 3 fungsi manual. Tilam dicaj berasingan.</p>
+                </div>
+
                 <!-- Purchase Plans Carousel -->
                 <div class="product-carousel-wrapper">
                     <button class="carousel-btn carousel-btn-prev" aria-label="Previous products">‹</button>
@@ -689,7 +686,7 @@
                                 <div class="service-price">
                                     <span class="price-amount" style="color: #1e4a9e;"><span style="font-size: 0.9rem;">Beli</span> <span style="font-size: 1.6rem; font-weight: 700;">RM799</span></span>
                                     <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 8px 0;">
-                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia — ikut sebut harga bertulis</span></p>
+                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia</span></p>
                                 </div>
                                 <p>Boleh laras kepala dan kaki. Sesuai untuk pesakit yang perlu rehat separuh duduk.</p>
                                 <ul class="service-benefits">
@@ -699,7 +696,6 @@
                                     <li><strong>Selamat:</strong> Rel sisi kukuh</li>
                                 </ul>
                                 <a href="https://wa.me/601128799609?text=Saya%20ingin%20beli%20Katil%20Hospital%202%20Fungsi" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Katil 2 Fungsi</a>
-                                <p class="service-note">Harga tidak termasuk tilam dan penghantaran</p>
                             </article>
 
                             <!-- 2. Katil Hospital 3 Fungsi -->
@@ -712,7 +708,7 @@
                                 <div class="service-price">
                                     <span class="price-amount" style="color: #1e4a9e;"><span style="font-size: 0.9rem;">Beli</span> <span style="font-size: 1.6rem; font-weight: 700;">RM1,349</span></span>
                                     <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 8px 0;">
-                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia — ikut sebut harga bertulis</span></p>
+                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia</span></p>
                                 </div>
                                 <p>Boleh laras kepala, kaki, dan ketinggian katil. Memudahkan penjagaan tanpa perlu membongkok.</p>
                                 <ul class="service-benefits">
@@ -722,10 +718,31 @@
                                     <li><strong>Selamat:</strong> Rel sisi kukuh</li>
                                 </ul>
                                 <a href="https://wa.me/601128799609?text=Saya%20ingin%20beli%20Katil%20Hospital%203%20Fungsi" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Katil 3 Fungsi</a>
-                                <p class="service-note">Harga tidak termasuk tilam dan penghantaran</p>
                             </article>
 
-                            <!-- 3. Ultra 6 Fungsi Elektrik -->
+                            <!-- 3. Katil Hospital 3 Fungsi Auto (Elektrik) -->
+                            <article class="service-card" style="border: 2px solid #1e4a9e;">
+                                <div class="service-badge">Elektrik</div>
+                                <div class="product-image" style="width: 100%; height: 220px; overflow: hidden; border-radius: 12px;">
+                                    <img src="/images/Product/3 Funtion Auto.webp" alt="Katil Hospital 3 Fungsi Auto (Elektrik) dengan alat kawalan" style="width: 100%; height: 100%; object-fit: cover; background: #f8fafc;" loading="lazy">
+                                </div>
+                                <h3>Katil Hospital 3 Fungsi Auto (Elektrik)</h3>
+                                <div class="service-price">
+                                    <span class="price-amount" style="color: #1e4a9e;"><span style="font-size: 0.9rem;">Beli</span> <span style="font-size: 1.6rem; font-weight: 700;">RM2,799</span></span>
+                                    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 8px 0;">
+                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia</span></p>
+                                </div>
+                                <p>Katil elektrik. Laras kepala, kaki dan ketinggian katil dengan alat kawalan.</p>
+                                <ul class="service-benefits">
+                                    <li><strong>Motor:</strong> Kepala, kaki dan ketinggian</li>
+                                    <li><strong>Alat kawalan:</strong> Pesakit laras sendiri</li>
+                                    <li><strong>Untuk penjaga:</strong> Naikkan katil sebelum tukar lampin</li>
+                                    <li><strong>Waranti:</strong> 1 tahun untuk katil baharu</li>
+                                </ul>
+                                <a href="https://wa.me/601128799609?text=Saya%20ingin%20beli%20Katil%20Hospital%203%20Fungsi%20Auto" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Katil 3 Fungsi Auto</a>
+                            </article>
+
+                            <!-- 4. Ultra 6 Fungsi Elektrik -->
                             <article class="service-card" style="border: 2px solid #1e4a9e;">
                                 <div class="service-badge">Premium</div>
                                 <div class="product-image" style="width: 100%; height: 220px; overflow: hidden; border-radius: 12px;">
@@ -735,7 +752,7 @@
                                 <div class="service-price">
                                     <span class="price-amount" style="color: #1e4a9e;"><span style="font-size: 0.9rem;">Beli</span> <span style="font-size: 1.6rem; font-weight: 700;">RM5,500</span></span>
                                     <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 8px 0;">
-                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia — ikut sebut harga bertulis</span></p>
+                                    <p style="color: #16a34a; margin: 0;"><span style="font-size: 0.9rem;">Ansuran tersedia</span></p>
                                 </div>
                                 <p>Katil hospital elektrik sepenuhnya dengan kawalan remote. Mudah untuk pesakit dan penjaga.</p>
                                 <ul class="service-benefits">
@@ -755,6 +772,8 @@
                     <div class="carousel-dots">
                         <button class="carousel-dot active" aria-label="Go to slide 1"></button>
                         <button class="carousel-dot" aria-label="Go to slide 2"></button>
+                        <button class="carousel-dot" aria-label="Go to slide 3"></button>
+                        <button class="carousel-dot" aria-label="Go to slide 4"></button>
                     </div>
                 </div>
             </div>
@@ -891,7 +910,7 @@
                             </svg>
                         </div>
                         <h3 style="color: #4ade80;">Ansuran Tersedia</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Pelan ansuran ditandatangani selepas katil dihantar. Tempoh dan jumlah bulanan dinyatakan dalam sebut harga bertulis.</p>
+                        <p style="color: rgba(255,255,255,0.9);">Pelan ansuran ditandatangani selepas katil dihantar.</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -901,7 +920,7 @@
                             </svg>
                         </div>
                         <h3 style="color: #4ade80;">Servis Dalam Tempoh Jaminan</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Servis dalam tempoh jaminan ikut skop rekod jaminan; servis berbayar tersedia selepas itu.</p>
+                        <p style="color: rgba(255,255,255,0.9);">Servis diberikan sepanjang tempoh jaminan 1 tahun. Selepas itu, servis berbayar tersedia.</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -915,7 +934,7 @@
                             </svg>
                         </div>
                         <h3 style="color: #4ade80;">Aksesori Tersedia</h3>
-                        <p style="color: rgba(255,255,255,0.9);"><a href="/blog/tilam-untuk-katil-hospital-sewa/" style="color:inherit;text-decoration:underline;">Tilam</a>, IV pole dan aksesori lain dijual berasingan; hanya termasuk jika disenaraikan dalam sebut harga bertulis. Meja katil dan kerusi tandas boleh dilihat di <a href="https://yaya.med/" style="color:inherit;text-decoration:underline;">kedai peralatan yaya.med</a>.</p>
+                        <p style="color: rgba(255,255,255,0.9);"><a href="/blog/tilam-untuk-katil-hospital-sewa/" style="color:inherit;text-decoration:underline;">Tilam</a> dan ripple mattress dijual berasingan. Lihat juga <a href="https://yaya.med/kerusi-tandas" style="color:inherit;text-decoration:underline;">kerusi tandas</a> dan peralatan lain di <a href="https://yaya.med/" style="color:inherit;text-decoration:underline;">kedai peralatan yaya.med</a>.</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -926,7 +945,7 @@
                             </svg>
                         </div>
                         <h3 style="color: #4ade80;">Boleh Trade-In</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Tak guna dah? Tak ada tempat simpan? Jual balik pada kami. Kami terima trade-in.</p>
+                        <p style="color: rgba(255,255,255,0.9);">Tak guna dah? Tak ada tempat simpan? Kami beli balik katil yang dibeli daripada kami pada 50% harga rangka, dalam tempoh 1 tahun. Katil mesti dalam keadaan baik, dan caj kutipan dikenakan.</p>
                     </div>
                 </div>
             </div>
@@ -956,7 +975,7 @@
                     <div style="text-align: center; padding: 30px;">
                         <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #1e4a9e 0%, #3a92e8 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 2rem; font-weight: bold;">3</div>
                         <h3 style="margin-bottom: 15px; color: #1e4a9e;">Penghantaran & Setup</h3>
-                        <p>Kami hantar dan setup katil di rumah anda — seawal 3 jam untuk tempahan terpilih di Lembah Klang, masa sebenar disahkan secara bertulis.</p>
+                        <p>Katil sampai siap dipasang. Hari yang sama di Lembah Klang, 1 hari ke Semenanjung lain, 3 hari ke Sabah dan Sarawak. Pemandu kami letak di bilik dan tunjuk cara guna.</p>
                     </div>
 
                     <div style="text-align: center; padding: 30px;">
@@ -985,7 +1004,7 @@
             <div class="container">
                 <header class="section-header" style="margin-bottom: 50px;">
                     <h2>Katil Hospital Second Hand vs Katil Baru</h2>
-                    <p>Ramai tertarik dengan <a href="https://www.katil-hospital-bed.my/katil-hospital-second-hand/" style="color:inherit;text-decoration:underline;">katil hospital second hand</a> kerana harga murah — tapi adakah ia benar-benar berbaloi?</p>
+                    <p>Ramai tertarik dengan <a href="https://www.katil-hospital-bed.my/katil-hospital-second-hand/" style="color:inherit;text-decoration:underline;">katil hospital second hand</a> kerana harga murah — tapi adakah ia benar-benar berbaloi? Baca <a href="/blog/bila-sewa-katil-hospital-tidak-berbaloi/#terpakai" style="color:inherit;text-decoration:underline;">perkara yang perlu disemak sebelum bayar</a>.</p>
                 </header>
 
                 <!-- Comparison Table - Desktop -->
@@ -1017,20 +1036,20 @@
                     <!-- Row: Struktur -->
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Struktur</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Mungkin sudah lemah/retak</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Periksa rangka dan kimpalan</div>
                         <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Kukuh & tahan lama</div>
                     </div>
                     <!-- Row: Motor -->
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Motor (Elektrik)</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Mungkin rosak/lemah</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Uji setiap motor dahulu</div>
                         <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">100% berfungsi</div>
                     </div>
                     <!-- Row: Penghantaran -->
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Penghantaran</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Perlu urus sendiri, tiada jaminan selamat</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Penghantaran profesional + pemasangan di rumah</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Perlu urus sendiri</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Penghantaran profesional</div>
                     </div>
                     <!-- Row: Pemasangan -->
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0;">
@@ -1112,7 +1131,7 @@
                             <div style="display: grid; grid-template-columns: 1fr 1fr;">
                                 <div style="padding: 14px; text-align: center; border-right: 1px solid #e2e8f0; background: #fef2f2;">
                                     <div style="font-size: 0.75rem; color: #dc2626; font-weight: 600; margin-bottom: 6px;">❌ Second Hand</div>
-                                    <div style="color: #dc2626; font-size: 0.9rem;">Mungkin sudah lemah/retak</div>
+                                    <div style="color: #dc2626; font-size: 0.9rem;">Periksa rangka dan kimpalan</div>
                                 </div>
                                 <div style="padding: 14px; text-align: center; background: #f0fdf4;">
                                     <div style="font-size: 0.75rem; color: #16a34a; font-weight: 600; margin-bottom: 6px;">✅ Katil Baru</div>
@@ -1126,7 +1145,7 @@
                             <div style="display: grid; grid-template-columns: 1fr 1fr;">
                                 <div style="padding: 14px; text-align: center; border-right: 1px solid #e2e8f0; background: #fef2f2;">
                                     <div style="font-size: 0.75rem; color: #dc2626; font-weight: 600; margin-bottom: 6px;">❌ Second Hand</div>
-                                    <div style="color: #dc2626; font-size: 0.9rem;">Mungkin rosak/lemah</div>
+                                    <div style="color: #dc2626; font-size: 0.9rem;">Uji setiap motor dahulu</div>
                                 </div>
                                 <div style="padding: 14px; text-align: center; background: #f0fdf4;">
                                     <div style="font-size: 0.75rem; color: #16a34a; font-weight: 600; margin-bottom: 6px;">✅ Katil Baru</div>
@@ -1140,11 +1159,11 @@
                             <div style="display: grid; grid-template-columns: 1fr 1fr;">
                                 <div style="padding: 14px; text-align: center; border-right: 1px solid #e2e8f0; background: #fef2f2;">
                                     <div style="font-size: 0.75rem; color: #dc2626; font-weight: 600; margin-bottom: 6px;">❌ Second Hand</div>
-                                    <div style="color: #dc2626; font-size: 0.9rem;">Perlu urus sendiri, tiada jaminan selamat</div>
+                                    <div style="color: #dc2626; font-size: 0.9rem;">Perlu urus sendiri</div>
                                 </div>
                                 <div style="padding: 14px; text-align: center; background: #f0fdf4;">
                                     <div style="font-size: 0.75rem; color: #16a34a; font-weight: 600; margin-bottom: 6px;">✅ Katil Baru</div>
-                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.9rem;">Penghantaran profesional + pemasangan</div>
+                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.9rem;">Penghantaran profesional</div>
                                 </div>
                             </div>
                         </div>
@@ -1196,7 +1215,7 @@
                 <!-- Bottom CTA Box -->
                 <div style="margin-top: 40px; background: linear-gradient(135deg, #1e4a9e 0%, #2563eb 100%); border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 4px 20px rgba(30,74,158,0.3);">
                     <h3 style="color: white; font-size: 1.5rem; margin-bottom: 12px;">Risiko Katil Hospital Second Hand</h3>
-                    <p style="color: rgba(255,255,255,0.9); font-size: 1rem; margin-bottom: 24px; max-width: 650px; margin-left: auto; margin-right: auto;">Katil second hand mungkin sesuai untuk sesetengah orang, tapi penting untuk tahu risikonya — struktur yang sudah lemah boleh membahayakan pesakit, motor elektrik mungkin tidak berfungsi dengan baik, dan kebersihan sukar dijamin terutama untuk pesakit yang lemah imuniti. Tanpa waranti, sebarang kerosakan perlu ditanggung sendiri.</p>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1rem; margin-bottom: 24px; max-width: 650px; margin-left: auto; margin-right: auto;">Sebelum beli katil second hand, periksa rangka dan kimpalan, uji setiap motor, dan pastikan katil sudah dibersihkan, terutamanya untuk pesakit yang lemah imuniti. Struktur yang sudah lemah membahayakan pesakit. Tanpa waranti, sebarang kerosakan ditanggung sendiri.</p>
                     <a href="https://wa.me/601128799609?text=Saya%20ingin%20tahu%20lebih%20tentang%20katil%20hospital%20baru" class="btn-hero-whatsapp" style="width: auto; height: auto; padding: 14px 40px; font-size: 1.1rem; display: inline-flex;" target="_blank" rel="noopener">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                         Dapatkan Katil Baru Sekarang
@@ -1312,7 +1331,7 @@
                                 <span style="font-size: 1.5rem; color: #64748b;">+</span>
                             </summary>
                             <div style="padding: 0 25px 20px; color: #475569; line-height: 1.7;">
-                                <p>Ya, pelan ansuran tersedia dan ia ditandatangani selepas katil dihantar — bukan sebelum. Tempoh dan jumlah bulanan dinyatakan dalam sebut harga bertulis. Tiada caj tersembunyi dan proses kelulusan pantas.</p>
+                                <p>Ya, pelan ansuran tersedia dan ia ditandatangani selepas katil dihantar — bukan sebelum. Tiada caj tersembunyi dan proses kelulusan pantas.</p>
                             </div>
                         </details>
                     </div>
@@ -1351,7 +1370,7 @@
                                 <span style="font-size: 1.5rem; color: #64748b;">+</span>
                             </summary>
                             <div style="padding: 0 25px 20px; color: #475569; line-height: 1.7;">
-                                <p>Ya, pasukan kami memasang katil di seluruh Malaysia; sebarang caj pemasangan dinyatakan dalam sebut harga bertulis. Caj penghantaran dikenakan bergantung lokasi.</p>
+                                <p>Ya. Katil sampai siap dipasang di seluruh Malaysia. Pemandu kami letak di bilik, periksa katil dan tunjuk cara guna. Caj penghantaran sehala: RM250 di Lembah Klang; RM280 di Semenanjung lain, Kota Kinabalu dan Kuching; RM380 di kawasan lain di Sabah dan Sarawak.</p>
                             </div>
                         </details>
                     </div>
@@ -1364,7 +1383,7 @@
                                 <span style="font-size: 1.5rem; color: #64748b;">+</span>
                             </summary>
                             <div style="padding: 0 25px 20px; color: #475569; line-height: 1.7;">
-                                <p>Jika anda memerlukan katil hospital untuk <strong>lebih dari 12 bulan</strong>, beli adalah pilihan lebih jimat. Contohnya, sewa katil 2 fungsi selama 24 bulan = RM3,600, manakala beli = RM799. Anda <strong>jimat lebih RM2,800</strong>. Untuk keperluan jangka pendek (kurang 12 bulan), <a href="/rental/" style="color:inherit;text-decoration:underline;">sewa mungkin lebih sesuai</a>.</p>
+                                <p>Jika anda memerlukan katil hospital untuk <strong>lebih dari 6 bulan</strong>, beli adalah pilihan lebih jimat. Contohnya, sewa katil 2 fungsi selama 24 bulan = RM3,600, manakala beli = RM799. Anda <strong>jimat lebih RM2,800</strong>. Untuk keperluan jangka pendek (kurang 6 bulan), <a href="/rental/" style="color:inherit;text-decoration:underline;">sewa lebih sesuai</a>.</p>
                             </div>
                         </details>
                     </div>
@@ -1417,7 +1436,7 @@
                     </a>
                     <p><strong>AA Alive Sdn Bhd (1204108-D)</strong><br>Pembekal katil hospital #1 Malaysia sejak 2016.</p>
                     <p style="font-size: 0.85rem; margin-top: 12px; line-height: 1.6;"><strong>Batu Caves (HQ):</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor</p>
-                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> Lot No 23A, Lorong Bizhub Bandar Sierra, Mile 13.5 Jalan Tuaran, 88430 Kota Kinabalu</p>
+                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/katilhospitalmy" aria-label="Facebook" target="_blank" rel="noopener" style="background: #1877F2;">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -1448,7 +1467,7 @@
                     <h3>Hubungi Kami</h3>
                     <p><a href="https://wa.me/601128799609" style="color: #22c55e; font-size: 1.2rem; font-weight: 600;">011-2879 9609</a></p>
                     <p style="margin-top: 8px;"><a href="mailto:contact@evin2u.com" style="color: rgba(255,255,255,0.8);">contact@evin2u.com</a></p>
-                    <p style="margin-top: 16px;"><strong>Waktu Operasi:</strong><br>Isnin - Jumaat: 9am - 6pm<br>Sabtu - Ahad: 9am - 4pm</p>
+                    <p style="margin-top: 16px;"><strong>Waktu Operasi:</strong><br>Setiap hari: 8:00 pagi - 10:00 malam</p>
                     <p style="margin-top: 8px;"><strong>Hotline Kecemasan:</strong><br>24 Jam</p>
                 </div>
             </div>
@@ -1487,15 +1506,16 @@
             const cards = document.querySelectorAll('.carousel-track .service-card');
 
             let currentSlide = 0;
-            const totalCards = 4;
-            const cardsPerView = 3;
-            const maxSlide = totalCards - cardsPerView;
+            let maxSlide = 0;
 
             function updateCarousel() {
-                // Get the width of one card plus gap
-                const cardWidth = cards[0].offsetWidth;
-                const gap = 30;
-                const slideDistance = (cardWidth + gap) * currentSlide;
+                // Card width, gap and number of cards in view all depend on the screen
+                const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+                const step = cards[0].offsetWidth + gap;
+                const cardsPerView = Math.max(1, Math.round((track.clientWidth + gap) / step));
+                maxSlide = Math.max(0, cards.length - cardsPerView);
+                currentSlide = Math.min(currentSlide, maxSlide);
+                const slideDistance = step * currentSlide;
 
                 track.style.transform = `translateX(-${slideDistance}px)`;
 
@@ -1505,6 +1525,7 @@
 
                 // Update dots
                 dots.forEach((dot, index) => {
+                    dot.style.display = index > maxSlide ? 'none' : '';
                     dot.classList.toggle('active', index === currentSlide);
                 });
             }

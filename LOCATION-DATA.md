@@ -27,9 +27,9 @@ Use this data to fill in the template placeholders for each location page.
 - **Location:** Shah Alam
 - **State:** Selangor
 - **Population:** ~650,000
-- **Delivery Time:** 4 jam
+- **Delivery Time:** Hari yang sama
 - **Distance from Warehouse:** 15 km
-- **Delivery Cost:** RM50 (dalam Shah Alam)
+- **Delivery Cost:** RM250
 
 ### Unique Intro Paragraphs
 
@@ -40,7 +40,7 @@ Shah Alam, ibu negeri Selangor dengan populasi lebih 650,000 penduduk, mempunyai
 
 **Paragraph 2:**
 ```
-Dengan 3 hospital utama di Shah Alam iaitu Hospital Shah Alam, Columbia Asia dan KPJ Selangor, kami kerap menerima tempahan dari pesakit yang baru discharge dan memerlukan katil hospital untuk pemulihan di rumah. Lokasi gudang kami yang strategik di Batu Caves membolehkan penghantaran dalam masa 4 jam ke seluruh Shah Alam termasuk Kota Kemuning, Setia Alam, Bukit Jelutong dan semua seksyen.
+Dengan 3 hospital utama di Shah Alam iaitu Hospital Shah Alam, Columbia Asia dan KPJ Selangor, kami kerap menerima tempahan dari pesakit yang baru discharge dan memerlukan katil hospital untuk pemulihan di rumah. Lokasi gudang kami yang strategik di Batu Caves membolehkan penghantaran pada hari yang sama ke seluruh Shah Alam termasuk Kota Kemuning, Setia Alam, Bukit Jelutong dan semua seksyen.
 ```
 
 ### Hospitals Served
@@ -79,9 +79,9 @@ Seksyen 1-25, Kota Kemuning, Setia Alam, Bukit Jelutong, Alam Impian, Glenmarie,
 - **Location:** Kuala Lumpur (KL)
 - **State:** Wilayah Persekutuan
 - **Population:** ~1,800,000
-- **Delivery Time:** 4 jam
+- **Delivery Time:** Hari yang sama
 - **Distance from Warehouse:** 20 km
-- **Delivery Cost:** RM50-80 (bergantung kawasan)
+- **Delivery Cost:** RM250
 
 ### Unique Intro Paragraphs
 
@@ -92,7 +92,7 @@ Kuala Lumpur, ibu negara Malaysia dengan populasi lebih 1.8 juta penduduk, merup
 
 **Paragraph 2:**
 ```
-KL mempunyai lebih 20 hospital utama termasuk Hospital Kuala Lumpur (HKL), Gleneagles, Pantai Hospital dan Prince Court Medical Centre. Kami menyediakan perkhidmatan penghantaran segera untuk pesakit yang baru discharge dari hospital-hospital ini. Dengan trafik KL yang sibuk, perkhidmatan penghantaran 4 jam kami amat membantu keluarga yang memerlukan katil hospital dengan segera untuk penjagaan di rumah.
+KL mempunyai lebih 20 hospital utama termasuk Hospital Kuala Lumpur (HKL), Gleneagles, Pantai Hospital dan Prince Court Medical Centre. Kami menyediakan perkhidmatan penghantaran segera untuk pesakit yang baru discharge dari hospital-hospital ini. Dengan trafik KL yang sibuk, penghantaran pada hari yang sama amat membantu keluarga yang memerlukan katil hospital dengan segera untuk penjagaan di rumah.
 ```
 
 ### Hospitals Served
@@ -131,9 +131,9 @@ Cheras, Kepong, Setapak, Wangsa Maju, Bangsar, Mont Kiara, Bukit Bintang, Sentul
 - **Location:** Johor Bahru (JB)
 - **State:** Johor
 - **Population:** ~500,000
-- **Delivery Time:** Same day (dari Sabah warehouse) / 1-2 hari (dari HQ)
+- **Delivery Time:** 1 hari
 - **Distance from Warehouse:** Partner warehouse di JB
-- **Delivery Cost:** RM80-120
+- **Delivery Cost:** RM280
 
 ### Unique Intro Paragraphs
 
@@ -150,10 +150,10 @@ JB terkenal dengan hospital-hospital swasta bertaraf antarabangsa seperti KPJ Jo
 ### Hospitals Served
 | Hospital | Address | Delivery Time |
 |----------|---------|---------------|
-| KPJ Johor Specialist Hospital | Jalan Abdul Samad | Same day |
-| Gleneagles Medini | Iskandar Puteri | Same day |
-| Columbia Asia Hospital JB | Jalan Masai | Same day |
-| Hospital Sultanah Aminah | Jalan Persiaran Abu Bakar Sultan | Same day |
+| KPJ Johor Specialist Hospital | Jalan Abdul Samad | 1 hari |
+| Gleneagles Medini | Iskandar Puteri | 1 hari |
+| Columbia Asia Hospital JB | Jalan Masai | 1 hari |
+| Hospital Sultanah Aminah | Jalan Persiaran Abu Bakar Sultan | 1 hari |
 
 ### Testimonials
 | Name | Area | Testimonial |
@@ -183,9 +183,9 @@ Johor Bahru city, Iskandar Puteri, Skudai, Pasir Gudang, Kulai, Senai, Permas Ja
 - **Location:** Penang (Pulau Pinang)
 - **State:** Pulau Pinang
 - **Population:** ~750,000
-- **Delivery Time:** 1-2 hari
+- **Delivery Time:** 1 hari
 - **Distance from Warehouse:** Partner delivery
-- **Delivery Cost:** RM100-150
+- **Delivery Cost:** RM280
 
 ### Unique Intro Paragraphs
 

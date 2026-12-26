@@ -4,6 +4,12 @@ Script to update all location pages with new SEO-optimized meta tags
 for hospital bed rental branding.
 """
 
+import sys
+
+# Retired. It writes wording the owner has removed (written-confirmation hedges, an order cut-off, delivery
+# hours). The text stays here only as a record.
+sys.exit("update_location_seo.py is retired: edit the pages directly and run scripts/audit_claims.py.")
+
 import os
 import re
 from pathlib import Path

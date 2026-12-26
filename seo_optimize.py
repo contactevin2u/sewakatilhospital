@@ -39,7 +39,7 @@ LOCATIONS_SEO = {
     "selangor.html": {
         "name": "Selangor",
         "title": "Sewa Katil Hospital Selangor | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di Selangor dari RM150/bulan. Penghantaran ke Shah Alam, PJ, Subang, Klang. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Selangor dari RM150/bulan. Penghantaran ke Shah Alam, PJ, Subang, Klang. Tanpa deposit. Hantar pada hari yang sama. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Selangor",
         "keywords": "sewa katil hospital Selangor, beli katil hospital Selangor, katil hospital Shah Alam, katil hospital PJ, katil hospital murah Selangor, hospital bed rental Selangor",
         "areas": ["Shah Alam", "Petaling Jaya", "Subang Jaya", "Klang", "Kajang", "Bangi", "Puchong", "Ampang", "Rawang", "Cyberjaya"],
@@ -48,7 +48,7 @@ LOCATIONS_SEO = {
     "johor.html": {
         "name": "Johor",
         "title": "Sewa Katil Hospital Johor | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di Johor dari RM150/bulan. Penghantaran ke JB, Batu Pahat, Muar, Kluang. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Johor dari RM150/bulan. Penghantaran ke JB, Batu Pahat, Muar, Kluang. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Johor",
         "keywords": "sewa katil hospital Johor, beli katil hospital Johor, katil hospital JB, katil hospital Johor Bahru, katil hospital murah Johor, hospital bed rental Johor",
         "areas": ["Johor Bahru", "Batu Pahat", "Muar", "Kluang", "Pontian", "Segamat", "Kota Tinggi", "Mersing", "Kulai", "Pasir Gudang"],
@@ -57,7 +57,7 @@ LOCATIONS_SEO = {
     "kuala-lumpur.html": {
         "name": "Kuala Lumpur",
         "title": "Sewa Katil Hospital KL | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di KL dari RM150/bulan. Penghantaran ke Cheras, Kepong, Bangsar, Setapak. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di KL dari RM150/bulan. Penghantaran ke Cheras, Kepong, Bangsar, Setapak. Tanpa deposit. Hantar pada hari yang sama. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kuala Lumpur",
         "keywords": "sewa katil hospital KL, beli katil hospital Kuala Lumpur, katil hospital Cheras, katil hospital Kepong, katil hospital murah KL, hospital bed rental KL",
         "areas": ["Cheras", "Kepong", "Setapak", "Wangsa Maju", "Bangsar", "Mont Kiara", "Bukit Bintang", "Sentul", "Sri Petaling", "Batu"],
@@ -66,7 +66,7 @@ LOCATIONS_SEO = {
     "pulau-pinang.html": {
         "name": "Pulau Pinang",
         "title": "Sewa Katil Hospital Pulau Pinang | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran ke George Town, Butterworth, BM. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran ke George Town, Butterworth, BM. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Pulau Pinang",
         "keywords": "sewa katil hospital Penang, beli katil hospital Pulau Pinang, katil hospital George Town, katil hospital Butterworth, hospital bed rental Penang",
         "areas": ["George Town", "Butterworth", "Bukit Mertajam", "Bayan Lepas", "Air Itam", "Jelutong", "Balik Pulau", "Seberang Perai"],
@@ -75,7 +75,7 @@ LOCATIONS_SEO = {
     "kedah.html": {
         "name": "Kedah",
         "title": "Sewa Katil Hospital Kedah | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di Kedah dari RM150/bulan. Penghantaran ke Alor Setar, Sungai Petani, Kulim. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Kedah dari RM150/bulan. Penghantaran ke Alor Setar, Sungai Petani, Kulim. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kedah",
         "keywords": "sewa katil hospital Kedah, beli katil hospital Kedah, katil hospital Alor Setar, katil hospital Sungai Petani, hospital bed rental Kedah",
         "areas": ["Alor Setar", "Sungai Petani", "Kulim", "Langkawi", "Jitra", "Baling", "Pendang", "Yan", "Gurun"],
@@ -84,7 +84,7 @@ LOCATIONS_SEO = {
     "perak.html": {
         "name": "Perak",
         "title": "Sewa Katil Hospital Perak | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di Perak dari RM150/bulan. Penghantaran ke Ipoh, Taiping, Teluk Intan. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Perak dari RM150/bulan. Penghantaran ke Ipoh, Taiping, Teluk Intan. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Perak",
         "keywords": "sewa katil hospital Perak, beli katil hospital Perak, katil hospital Ipoh, katil hospital Taiping, hospital bed rental Perak",
         "areas": ["Ipoh", "Taiping", "Teluk Intan", "Sitiawan", "Manjung", "Kuala Kangsar", "Kampar", "Batu Gajah"],
@@ -93,7 +93,7 @@ LOCATIONS_SEO = {
     "negeri-sembilan.html": {
         "name": "Negeri Sembilan",
         "title": "Sewa Katil Hospital N. Sembilan | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di N. Sembilan dari RM150/bulan. Penghantaran ke Seremban, Nilai, Port Dickson. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di N. Sembilan dari RM150/bulan. Penghantaran ke Seremban, Nilai, Port Dickson. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Negeri Sembilan",
         "keywords": "sewa katil hospital Negeri Sembilan, beli katil hospital N9, katil hospital Seremban, katil hospital Nilai, hospital bed rental N9",
         "areas": ["Seremban", "Port Dickson", "Nilai", "Senawang", "Bahau", "Kuala Pilah", "Tampin", "Rembau"],
@@ -102,7 +102,7 @@ LOCATIONS_SEO = {
     "pahang.html": {
         "name": "Pahang",
         "title": "Sewa Katil Hospital Pahang | RM150/Bulan, Tanpa Deposit (2026)",
-        "meta_desc": "Sewa & beli katil hospital di Pahang dari RM150/bulan. Penghantaran ke Kuantan, Temerloh, Bentong. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Pahang dari RM150/bulan. Penghantaran ke Kuantan, Temerloh, Bentong. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Pahang",
         "keywords": "sewa katil hospital Pahang, beli katil hospital Pahang, katil hospital Kuantan, katil hospital Temerloh, hospital bed rental Pahang",
         "areas": ["Kuantan", "Temerloh", "Bentong", "Raub", "Jerantut", "Pekan", "Maran", "Cameron Highlands"],
@@ -111,7 +111,7 @@ LOCATIONS_SEO = {
     "kelantan.html": {
         "name": "Kelantan",
         "title": "Sewa Katil Hospital Kelantan | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di Kelantan dari RM150/bulan. Penghantaran ke Kota Bharu, Pasir Mas, Tanah Merah. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Kelantan dari RM150/bulan. Penghantaran ke Kota Bharu, Pasir Mas, Tanah Merah. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Kelantan",
         "keywords": "sewa katil hospital Kelantan, beli katil hospital Kelantan, katil hospital Kota Bharu, katil hospital KB, hospital bed rental Kelantan",
         "areas": ["Kota Bharu", "Pasir Mas", "Tanah Merah", "Machang", "Kuala Krai", "Gua Musang", "Bachok", "Tumpat"],
@@ -120,7 +120,7 @@ LOCATIONS_SEO = {
     "terengganu.html": {
         "name": "Terengganu",
         "title": "Sewa Katil Hospital Terengganu | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di Terengganu dari RM150/bulan. Penghantaran ke Kuala Terengganu, Kemaman, Dungun. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Terengganu dari RM150/bulan. Penghantaran ke Kuala Terengganu, Kemaman, Dungun. Tanpa deposit. Hantar dalam 1 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Terengganu",
         "keywords": "sewa katil hospital Terengganu, beli katil hospital Terengganu, katil hospital Kuala Terengganu, hospital bed rental Terengganu",
         "areas": ["Kuala Terengganu", "Kemaman", "Dungun", "Besut", "Marang", "Hulu Terengganu", "Setiu", "Chukai"],
@@ -129,7 +129,7 @@ LOCATIONS_SEO = {
     "sabah.html": {
         "name": "Sabah",
         "title": "Sewa Katil Hospital Sabah | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di Sabah dari RM150/bulan. Penghantaran ke Kota Kinabalu, Sandakan, Tawau. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Sabah dari RM150/bulan. Penghantaran ke Kota Kinabalu, Sandakan, Tawau. Tanpa deposit. Hantar dalam 3 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Sabah",
         "keywords": "sewa katil hospital Sabah, beli katil hospital Sabah, katil hospital Kota Kinabalu, katil hospital KK, hospital bed rental Sabah",
         "areas": ["Kota Kinabalu", "Sandakan", "Tawau", "Lahad Datu", "Keningau", "Semporna"],
@@ -138,7 +138,7 @@ LOCATIONS_SEO = {
     "sarawak.html": {
         "name": "Sarawak",
         "title": "Sewa Katil Hospital Sarawak | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": "Sewa & beli katil hospital di Sarawak dari RM150/bulan. Penghantaran ke Kuching, Miri, Sibu, Bintulu. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": "Sewa & beli katil hospital di Sarawak dari RM150/bulan. Penghantaran ke Kuching, Miri, Sibu, Bintulu. Tanpa deposit. Hantar dalam 3 hari. ☎ 011-2879 9609",
         "h1": "Katil Hospital #1 Sarawak",
         "keywords": "sewa katil hospital Sarawak, beli katil hospital Sarawak, katil hospital Kuching, katil hospital Miri, hospital bed rental Sarawak",
         "areas": ["Kuching", "Miri", "Sibu", "Bintulu", "Sri Aman", "Kapit"],
@@ -152,151 +152,76 @@ def generate_city_seo(filename, city_name, parent_state, delivery_time):
     return {
         "name": city_name,
         "title": f"Sewa Katil Hospital {city_name} | RM150/Bulan, Tanpa Deposit",
-        "meta_desc": f"Sewa & beli katil hospital di {city_name} dari RM150/bulan. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis. ☎ 011-2879 9609",
+        "meta_desc": f"Sewa & beli katil hospital di {city_name} dari RM150/bulan. Tanpa deposit. Bayar selepas katil dipasang. ☎ 011-2879 9609",
         "h1": f"Katil Hospital #1 {city_name}",
         "keywords": f"sewa katil hospital {city_name}, beli katil hospital {city_name}, katil hospital murah {city_name}, hospital bed rental {city_name}, katil hospital {parent_state}",
         "delivery": delivery_time
     }
 
+SITE = "https://renthospitalbed.my"
+ORG_ID = f"{SITE}/#organization"
+
+def page_url(location_name):
+    return f"{SITE}/katil-hospital-{location_name.lower().replace(' ', '-')}.html"
+
+def rental_offer(price):
+    return {
+        "@type": "Offer",
+        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+        "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": price,
+            "priceCurrency": "MYR",
+            "unitCode": "MON"
+        }
+    }
+
 def create_schema_markup(location_name, areas, delivery_time):
-    """Create comprehensive schema markup"""
+    """Markup for a location page.
+
+    The company is one Store with one address, the same @id on every page. A
+    location page describes a service area, so it carries a Service, never a
+    business record, coordinates or opening hours of its own. Only the Kota
+    Kinabalu, Sabah and Kuching pages also describe a real branch. FAQPage
+    markup is left out here: it has to repeat the questions on the page.
+    """
+    url = page_url(location_name)
     schema = {
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "LocalBusiness",
-                "@id": f"https://sewakatilhospital.my/locations/{location_name.lower().replace(' ', '-')}/#business",
-                "name": f"Sewa Katil Hospital {location_name} - AA Alive Sdn Bhd",
-                "description": f"Perkhidmatan sewa dan beli katil hospital di {location_name}. Tanpa deposit. Slot penghantaran & pemasangan disahkan secara bertulis.",
-                "url": f"https://sewakatilhospital.my/locations/{location_name.lower().replace(' ', '-')}/",
+                "@type": "Store",
+                "@id": ORG_ID,
+                "name": "RentHospitalBed.my",
+                "url": f"{SITE}/",
                 "telephone": "+601128799609",
-                "priceRange": "RM150 - RM350/bulan",
-                "image": "https://sewakatilhospital.my/images/og-image.jpg",
                 "address": {
                     "@type": "PostalAddress",
-                    "addressRegion": location_name,
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
                     "addressCountry": "MY"
-                },
-                "geo": {
-                    "@type": "GeoCoordinates",
-                    "latitude": "3.1390",
-                    "longitude": "101.6869"
-                },
-                "areaServed": areas[:10],
-                "openingHoursSpecification": {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-                    "opens": "00:00",
-                    "closes": "23:59"
-                },
-                "sameAs": [
-                    "https://www.facebook.com/katilhospitalmy",
-                    "https://www.instagram.com/katilhospitalmy/"
-                ]
+                }
             },
             {
                 "@type": "Service",
-                "serviceType": "Hospital Bed Rental",
+                "@id": f"{url}#service",
+                "serviceType": "Sewa katil hospital",
                 "name": f"Sewa Katil Hospital {location_name}",
-                "description": f"Perkhidmatan sewa katil hospital di {location_name} dari RM150/bulan. Penghantaran {delivery_time}.",
-                "provider": {
-                    "@type": "LocalBusiness",
-                    "name": "AA Alive Sdn Bhd"
-                },
-                "areaServed": {
-                    "@type": "Place",
-                    "name": location_name
-                },
-                "offers": {
-                    "@type": "Offer",
-                    "price": "150",
-                    "priceCurrency": "MYR",
-                    "priceValidUntil": "2026-12-31",
-                    "availability": "https://schema.org/InStock"
-                }
-            },
-            {
-                "@type": "Product",
-                "name": "Katil Hospital 2 Fungsi Manual",
-                "description": "Katil hospital 2 fungsi dengan laras kepala dan kaki. Sesuai untuk pemulihan jangka pendek.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "AA Alive"
-                },
-                "offers": {
-                    "@type": "AggregateOffer",
-                    "lowPrice": "150",
-                    "highPrice": "799",
-                    "priceCurrency": "MYR",
-                    "offerCount": "2",
-                    "offers": [
-                        {
-                            "@type": "Offer",
-                            "name": "Sewa",
-                            "price": "150",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        },
-                        {
-                            "@type": "Offer",
-                            "name": "Beli",
-                            "price": "799",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        }
-                    ]
-                }
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": f"Berapa harga sewa katil hospital di {location_name}?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": f"Harga sewa katil hospital di {location_name} bermula dari RM150/bulan untuk katil 2 fungsi manual. Katil 3 fungsi dari RM200/bulan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": f"Berapa lama penghantaran ke {location_name}?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": f"Penghantaran ke {location_name} dalam masa {delivery_time} selepas pengesahan order."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Ada deposit untuk sewa?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Tiada deposit diperlukan. Anda hanya perlu bayar sewa bulanan sahaja."
-                        }
-                    }
+                "url": url,
+                "provider": {"@id": ORG_ID},
+                "areaServed": {"@type": "City", "name": location_name},
+                "offers": [
+                    {**rental_offer("150"), "name": "Sewa katil hospital 2 fungsi"},
+                    {**rental_offer("250"), "name": "Sewa katil hospital 3 fungsi"}
                 ]
             },
             {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                    {
-                        "@type": "ListItem",
-                        "position": 1,
-                        "name": "Utama",
-                        "item": "https://sewakatilhospital.my/"
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 2,
-                        "name": "Lokasi",
-                        "item": "https://sewakatilhospital.my/locations/"
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 3,
-                        "name": location_name,
-                        "item": f"https://sewakatilhospital.my/locations/{location_name.lower().replace(' ', '-')}/"
-                    }
+                    {"@type": "ListItem", "position": 1, "name": "Laman Utama", "item": f"{SITE}/"},
+                    {"@type": "ListItem", "position": 2, "name": f"Katil Hospital {location_name}", "item": url}
                 ]
             }
         ]
@@ -387,7 +312,7 @@ def optimize_location_page(filepath, seo_data):
         )
 
         # 9. Add canonical URL if missing
-        canonical = f'https://sewakatilhospital.my/locations/{location_name.lower().replace(" ", "-")}/'
+        canonical = page_url(location_name)
         if '<link rel="canonical"' not in content:
             content = content.replace(
                 '</head>',

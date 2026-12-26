@@ -8,7 +8,7 @@
     <!-- Primary Meta Tags -->
     <title>Sewa Katil Hospital Pulau Pinang | Georgetown</title>
     <meta name="title" content="Sewa Katil Hospital Pulau Pinang | Georgetown">
-    <meta name="description" content="Katil hospital di Pulau Pinang dari RM150/bulan. Hantar ke Georgetown, Bayan Lepas & Butterworth. Tanpa deposit, bayar selepas katil dipasang. Hubungi 011-2879 9609.">
+    <meta name="description" content="Sewa katil hospital di Pulau Pinang dari RM150 sebulan, deposit RM0. Hantar ke Georgetown, Bayan Lepas dan Butterworth. Bayar selepas katil dipasang.">
     <meta name="keywords" content="sewa katil hospital Penang, beli katil hospital Pulau Pinang, katil hospital George Town, katil hospital Butterworth, hospital bed rental Penang">
     <meta name="robots" content="index, follow">
 
@@ -19,7 +19,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://renthospitalbed.my/katil-hospital-pulau-pinang.html">
     <meta property="og:title" content="Sewa Katil Hospital Pulau Pinang | Georgetown">
-    <meta property="og:description" content="Katil hospital di Pulau Pinang dari RM150/bulan. Hantar ke Georgetown, Bayan Lepas & Butterworth. Tanpa deposit, bayar selepas katil dipasang. Hubungi 011-2879 9609.">
+    <meta property="og:description" content="Sewa katil hospital di Pulau Pinang dari RM150 sebulan, deposit RM0. Hantar ke Georgetown, Bayan Lepas dan Butterworth. Bayar selepas katil dipasang.">
     <meta property="og:image" content="https://renthospitalbed.my/images/Gallery/513826338_122157666812786526_166511184760802911_n.jpg">
 
     <!-- Favicon -->
@@ -37,74 +37,60 @@
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "LocalBusiness",
-                "@id": "https://renthospitalbed.my/katil-hospital-pulau-pinang.html#business",
-                "name": "Sewa Katil Hospital Pulau Pinang - AA Alive Sdn Bhd",
-                "description": "Perkhidmatan sewa dan beli katil hospital di Pulau Pinang. Tanpa deposit, bayar selepas katil dipasang. Penghantaran seawal 24 jam (disahkan bertulis).",
-                "url": "https://renthospitalbed.my/katil-hospital-pulau-pinang.html",
+                "@type": "Store",
+                "@id": "https://renthospitalbed.my/#organization",
+                "name": "RentHospitalBed.my",
+                "url": "https://renthospitalbed.my/",
                 "telephone": "+601128799609",
-                "priceRange": "RM150 - RM450/bulan",
-                "image": "https://renthospitalbed.my/images/Gallery/WhatsApp%20Image%202025-07-31%20at%2010.40.48%20AM%20%282%29.webp",
                 "address": {
                     "@type": "PostalAddress",
-                    "addressLocality": "Pulau Pinang",
-                    "addressRegion": "Pulau Pinang",
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
                     "addressCountry": "MY"
-                },
-                "geo": {
-                    "@type": "GeoCoordinates",
-                    "latitude": "5.4164",
-                    "longitude": "100.3327"
-                },
-                "areaServed": [
-                    "George Town",
-                    "Butterworth",
-                    "Bukit Mertajam",
-                    "Bayan Lepas",
-                    "Air Itam",
-                    "Jelutong",
-                    "Balik Pulau",
-                    "Seberang Perai"
-                ],
-                "openingHoursSpecification": {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": [
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday",
-                        "Sunday"
-                    ],
-                    "opens": "00:00",
-                    "closes": "23:59"
-                },
-                "sameAs": [
-                    "https://www.facebook.com/sewakatilhospital",
-                    "https://www.instagram.com/sewakatilhospital/"
-                ]
+                }
             },
             {
                 "@type": "Service",
+                "@id": "https://renthospitalbed.my/katil-hospital-pulau-pinang.html#service",
                 "serviceType": "Hospital Bed Rental",
                 "name": "Sewa Katil Hospital Pulau Pinang",
-                "description": "Perkhidmatan sewa katil hospital di Pulau Pinang dari RM150/bulan. Penghantaran seawal 24 jam (disahkan bertulis).",
+                "description": "Sewa katil hospital di Pulau Pinang dari RM150 sebulan, deposit RM0. Katil sampai siap dipasang dalam 1 hari, bayar selepas katil dipasang.",
+                "url": "https://renthospitalbed.my/katil-hospital-pulau-pinang.html",
                 "provider": {
-                    "@type": "LocalBusiness",
-                    "name": "AA Alive Sdn Bhd"
+                    "@id": "https://renthospitalbed.my/#organization"
                 },
                 "areaServed": {
-                    "@type": "Place",
+                    "@type": "State",
                     "name": "Pulau Pinang"
                 },
-                "offers": {
-                    "@type": "Offer",
-                    "price": "150",
-                    "priceCurrency": "MYR",
-                    "priceValidUntil": "2026-12-31",
-                    "availability": "https://schema.org/InStock"
-                }
+                "offers": [
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 2 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 150,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 3 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 250,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    }
+                ]
             },
             {
                 "@type": "Product",
@@ -116,27 +102,13 @@
                     "name": "AA Alive"
                 },
                 "offers": {
-                    "@type": "AggregateOffer",
-                    "lowPrice": "150",
-                    "highPrice": "799",
+                    "@type": "Offer",
+                    "price": "799",
                     "priceCurrency": "MYR",
-                    "offerCount": "2",
-                    "offers": [
-                        {
-                            "@type": "Offer",
-                            "name": "Sewa",
-                            "price": "150",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        },
-                        {
-                            "@type": "Offer",
-                            "name": "Beli",
-                            "price": "799",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        }
-                    ]
+                    "url": "https://renthospitalbed.my/katil-hospital-pulau-pinang.html",
+                    "seller": {
+                        "@id": "https://renthospitalbed.my/#organization"
+                    }
                 }
             },
             {
@@ -147,7 +119,7 @@
                         "name": "Berapa lama penghantaran ke bahagian pulau berbanding mainland?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Untuk kawasan pulau seperti Georgetown, Bayan Lepas, Tanjung Bungah dan Air Itam, penghantaran biasanya dalam 24 jam — masa sebenar disahkan secara bertulis. Untuk mainland iaitu Butterworth, Bukit Mertajam dan Seberang Perai, masa yang sama — 24 jam. Kedua-dua bahagian dihubungkan oleh jambatan, jadi tiada perbezaan besar dalam masa penghantaran."
+                            "text": "Untuk kawasan pulau seperti Georgetown, Bayan Lepas, Tanjung Bungah dan Air Itam, katil sampai dalam 1 hari. Begitu juga untuk mainland iaitu Butterworth, Bukit Mertajam dan Seberang Perai. Kami tetapkan masanya di WhatsApp."
                         }
                     },
                     {
@@ -155,7 +127,7 @@
                         "name": "Boleh hantar katil hospital ke rumah heritage atau shophouse di Georgetown?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Boleh. Kami berpengalaman menghantar ke shophouse dan rumah heritage di Georgetown yang dikenali dengan tangga sempit dan laluan terhad. Katil hospital kami boleh dibawa masuk secara bahagian dan dipasang di dalam. Pasukan kami terlatih mengendalikan penghantaran ke bangunan lama dengan akses yang mencabar."
+                            "text": "Ya, kami hantar ke shophouse dan rumah heritage di Georgetown. Katil sampai siap dipasang, jadi keseluruhan katil perlu lalu pintu dan tangga. Ukur lebar pintu, tangga dan selekoh, kemudian hantar ukuran dan gambarnya di WhatsApp. Kami beritahu model yang muat."
                         }
                     },
                     {
@@ -163,7 +135,7 @@
                         "name": "Bagaimana dengan penghantaran ke kondo tinggi di Gurney atau Tanjung Tokong?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Tiada masalah. Katil hospital kami boleh dimuatkan dalam lif standard kondo dan apartmen. Pasukan kami akan bawa naik menggunakan lif, pasang di unit anda dan tunjuk cara penggunaan. Untuk kondo di kawasan Gurney, Tanjung Tokong, Batu Ferringhi dan Bayan Lepas, kami sudah biasa mengendalikan penghantaran sebegini."
+                            "text": "Kami bawa katil naik dengan lif kondo terus ke unit anda dan tunjuk cara penggunaan. Katil sampai siap dipasang, jadi ukur bahagian dalam lif dan hantar ukurannya di WhatsApp. Untuk kondo di kawasan Gurney, Tanjung Tokong, Batu Ferringhi dan Bayan Lepas, kami sudah biasa mengendalikan penghantaran sebegini."
                         }
                     },
                     {
@@ -171,7 +143,7 @@
                         "name": "Katil hospital boleh muat melalui pintu rumah teres standard?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Ya, katil hospital kami direka untuk muat melalui pintu standard berukuran 30 inci ke atas. Untuk rumah teres di Penang, katil boleh dibawa masuk tanpa masalah. Pasukan kami akan ukur dan pastikan semuanya lancar semasa penghantaran. Jika ada laluan yang sempit, kami akan pasang katil secara bahagian di dalam bilik."
+                            "text": "Katil sampai siap dipasang, jadi keseluruhan katil perlu lalu pintu. Buka pintu sepenuhnya, ukur lebar bukaan pintu dan selekoh ke bilik, kemudian hantar ukurannya di WhatsApp sebelum buat tempahan. Kami beritahu model yang muat."
                         }
                     },
                     {
@@ -179,7 +151,7 @@
                         "name": "Boleh buat tempahan segera pada hujung minggu selepas discharge dari hospital Penang?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Boleh. Kami beroperasi 7 hari seminggu termasuk hujung minggu dan cuti umum. Jika ahli keluarga anda baru discharge dari Penang General Hospital, Gleneagles atau Island Hospital pada hari Sabtu atau Ahad, hubungi kami melalui WhatsApp dan kami akan atur penghantaran secepat mungkin."
+                            "text": "Boleh. Kami beroperasi 7 hari seminggu termasuk hujung minggu dan cuti umum. Jika ahli keluarga anda baru discharge dari Penang General Hospital, Gleneagles atau Island Hospital pada hari Sabtu atau Ahad, hubungi kami melalui WhatsApp dan katil dihantar dalam 1 hari."
                         }
                     },
                     {
@@ -332,7 +304,7 @@
                             </svg>
                         </div>
                         <h3><em>Penghantaran Pantas</em></h3>
-                        <p>Seawal 24 jam ke Pulau Pinang — masa sebenar disahkan secara bertulis</p>
+                        <p>Katil sampai ke Pulau Pinang dalam 1 hari</p>
                     </div>
 
                     <div class="feature-card">
@@ -354,7 +326,7 @@
                             </svg>
                         </div>
                         <h3><em>Pemasangan &amp; Demo</em></h3>
-                        <p>Pasukan kami pasang &amp; ajar guna di rumah anda — terma dalam sebut harga bertulis</p>
+                        <p>Katil sampai siap dipasang. Pemandu kami letak di bilik dan tunjuk cara guna</p>
                     </div>
 
                     <div class="feature-card">
@@ -385,31 +357,31 @@
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Hospital Pulau Pinang (Penang GH)</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Residensi, George Town</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Gleneagles Hospital Penang</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Pangkor, George Town</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Island Hospital</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Macalister, George Town</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Lam Wah Ee Hospital</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Tan Sri Teh Ewe Lim, Jelutong</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Hospital Seberang Jaya</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Tun Hussein Onn, Seberang Jaya</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                 </div>
@@ -420,7 +392,7 @@
             <div class="container">
                 <header class="section-header">
                     <h2 id="services-heading">Sewa Dulu, Beli Kemudian - Plan Fleksibel Tanpa Risiko</h2>
-                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu. Bila dah yakin, boleh bincang tukar ke beli — ikut sebut harga bertulis.</p>
+                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu, beli bila dah yakin.</p>
                 </header>
 
                 <div class="services-grid">
@@ -432,13 +404,13 @@
                         </div>
                         <p>Ideal untuk pemulihan pasca-pembedahan, rawatan sementara, atau cuba sebelum beli. <strong>Tiada komitmen jangka panjang.</strong></p>
                         <ul class="service-benefits">
-                            <li><strong>Disediakan:</strong> Setup &amp; pemasangan (ikut sebut harga)</li>
+                            <li><strong>Disediakan:</strong> Katil sampai siap dipasang</li>
                             <li><strong>Disediakan:</strong> Tunjuk ajar cara penggunaan</li>
-                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa (ikut terma)</li>
+                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa</li>
                             <li><strong>100%</strong> Tanpa deposit</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Pulau Pinang%20dan%20ingin%20sewa%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Sewa Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
+                        <p class="service-note">Tilam dijual berasingan. Caj penghantaran sehala RM280.</p>
                     </article>
 
                     <article class="service-card">
@@ -454,14 +426,13 @@
                             <li><strong>Roda berkunci</strong> untuk mobiliti</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Pulau Pinang%20dan%20ingin%20beli%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
                     </article>
 
                     <article class="service-card" style="padding: 0; overflow: hidden; position: relative;">
                         <img src="/images/pemasangan-katil-hospital-rumah.webp" alt="Pemasangan katil hospital di rumah" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit; object-position: center 55%;">
                         <div style="position: absolute; bottom: 20px; left: 20px; right: 20px; background: rgba(255,255,255,0.65); backdrop-filter: blur(8px); padding: 16px 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
                             <h4 style="color: var(--primary-blue); margin: 0 0 8px 0; font-size: 1.1rem;">Pemasangan &amp; Demo</h4>
-                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Kami tolong pasang dan ajar cara guna. Sebarang caj dinyatakan dalam sebut harga bertulis.</p>
+                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Katil sampai siap dipasang. Pemandu kami periksa katil dan tunjuk cara guna.</p>
                             <a href="tel:+601128799609" style="display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-weight: 600; font-size: 0.9rem; text-decoration: none; background: linear-gradient(135deg, #0066CC 0%, #004080 50%, #002855 100%); padding: 12px 20px; border-radius: 8px; width: 100%; box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                                 011-2879 9609
@@ -551,7 +522,6 @@
 
                     <button class="carousel-nav carousel-next" onclick="slideProducts(1)" aria-label="Next">&#10095;</button>
                 </div>
-                <p style="text-align: center; color: #64748b; margin-top: 20px; font-size: 0.9rem;">*Harga katil tidak termasuk tilam dan penghantaran</p>
             </div>
         </section>
 
@@ -698,7 +668,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7V10z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Penghantaran Pantas</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Rangkaian delivery ke seluruh Penang - pulau dan Seberang Perai dalam 24 jam (disahkan bertulis)</p>
+                        <p style="color: rgba(255,255,255,0.9);">Katil sampai ke seluruh Penang, pulau dan Seberang Perai, dalam 1 hari</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -714,7 +684,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Pemasangan &amp; Demo</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Pasukan kami pasang di rumah, kondo atau landed di Penang tanpa caj tambahan</p>
+                        <p style="color: rgba(255,255,255,0.9);">Katil sampai siap dipasang ke rumah, kondo atau landed di Penang</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -722,7 +692,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Tiada Kontrak</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan, ikut terma sewa bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -738,7 +708,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Servis Semasa Sewa</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Technician datang ke rumah anda di Penang untuk servis semasa sewa, mengikut terma sebut harga</p>
+                        <p style="color: rgba(255,255,255,0.9);">Technician datang ke rumah anda di Penang untuk servis semasa sewa</p>
                     </div>
                 </div>
             </div>
@@ -822,7 +792,7 @@
             <div class="container">
                 <header class="section-header">
                     <h2 style="color: white;">Kawasan Liputan di <span style="color: #4ade80;">Pulau Pinang</span></h2>
-                    <p style="color: rgba(255,255,255,0.9);">Penghantaran ke semua kawasan berikut — seawal 24 jam, masa disahkan secara bertulis</p>
+                    <p style="color: rgba(255,255,255,0.9);">Penghantaran dalam 1 hari ke semua kawasan berikut</p>
                 </header>
 
                 <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.2); margin-bottom: 40px;">
@@ -854,9 +824,9 @@
                     <p>Direka untuk muat di mana-mana jenis kediaman di Pulau Pinang</p>
                 </header>
                 <div style="max-width: 800px; margin: 0 auto; color: #4b5563; line-height: 1.8;">
-                    <p>Rumah-rumah heritage dan shophouse di Georgetown terkenal dengan tangga sempit dan ruang yang terhad. Ramai keluarga bimbang katil hospital tidak dapat dibawa masuk ke rumah lama mereka. Sebenarnya, katil hospital kami direka untuk dibawa masuk secara bahagian dan dipasang di dalam bilik. Pasukan kami sudah berpengalaman menghantar ke shophouse di Lebuh Chulia, rumah teres di Jelutong, dan rumah kampung di Balik Pulau — semua dengan akses yang berbeza-beza tetapi tetap boleh diuruskan.</p>
-                    <p style="margin-top: 16px;">Untuk penduduk kondo dan apartmen di kawasan Gurney Drive, Tanjung Tokong dan Bayan Lepas, penghantaran juga tidak menjadi masalah. Katil hospital kami boleh dimuatkan dalam lif standard dan dibawa naik ke mana-mana tingkat. Pasukan kami akan pasang di unit anda, tunjuk cara penggunaan, dan pastikan semuanya berfungsi dengan baik sebelum beredar. Logistik antara bahagian pulau dan mainland Seberang Perai juga lancar kerana kedua-duanya dihubungkan oleh jambatan Penang.</p>
-                    <p style="margin-top: 16px;">Pulau Pinang mempunyai populasi warga emas yang semakin meningkat, terutamanya di kawasan perumahan lama seperti Air Itam, Gelugor dan Tanjung Bungah. Ramai anak-anak dewasa yang bekerja di kawasan industri Bayan Lepas memerlukan katil hospital untuk menjaga ibu bapa mereka di rumah. Dengan sewa dari RM150 sebulan dan pemasangan di rumah, kami membantu keluarga di Penang memberikan penjagaan terbaik tanpa perlu risau tentang logistik atau kos tinggi.</p>
+                    <p>Rumah-rumah heritage dan shophouse di Georgetown terkenal dengan tangga sempit dan ruang yang terhad. Ramai keluarga bimbang katil hospital tidak dapat dibawa masuk ke rumah lama mereka. Katil kami sampai siap dipasang, jadi ukur lebar pintu, tangga dan selekoh dahulu, kemudian hantar ukurannya di WhatsApp. Pasukan kami sudah berpengalaman menghantar ke shophouse di Lebuh Chulia, rumah teres di Jelutong, dan rumah kampung di Balik Pulau.</p>
+                    <p style="margin-top: 16px;">Untuk penduduk kondo dan apartmen di kawasan Gurney Drive, Tanjung Tokong dan Bayan Lepas, ukur bahagian dalam lif sebelum buat tempahan. Pasukan kami bawa katil yang siap dipasang ke unit anda, tunjuk cara penggunaan, dan pastikan semuanya berfungsi dengan baik sebelum beredar. Logistik antara bahagian pulau dan mainland Seberang Perai juga lancar kerana kedua-duanya dihubungkan oleh jambatan Penang.</p>
+                    <p style="margin-top: 16px;">Pulau Pinang mempunyai populasi warga emas yang semakin meningkat, terutamanya di kawasan perumahan lama seperti Air Itam, Gelugor dan Tanjung Bungah. Ramai anak-anak dewasa yang bekerja di kawasan industri Bayan Lepas memerlukan katil hospital untuk menjaga ibu bapa mereka di rumah. Dengan sewa dari RM150 sebulan dan katil yang sampai siap dipasang, kami membantu keluarga di Penang memberikan penjagaan terbaik tanpa perlu risau tentang logistik atau kos tinggi.</p>
                 </div>
             </div>
         </section>
@@ -875,7 +845,7 @@
                             <h3>Berapa lama penghantaran ke bahagian pulau berbanding mainland?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Untuk kawasan pulau seperti <strong>Georgetown, Bayan Lepas, Tanjung Bungah dan Air Itam</strong>, penghantaran biasanya dalam 24 jam — masa sebenar disahkan secara bertulis. Untuk mainland iaitu Butterworth, Bukit Mertajam dan Seberang Perai, masa yang sama — 24 jam. Kedua-dua bahagian dihubungkan oleh jambatan, jadi tiada perbezaan besar dalam masa penghantaran.</p>
+                            <p>Untuk kawasan pulau seperti <strong>Georgetown, Bayan Lepas, Tanjung Bungah dan Air Itam</strong>, katil sampai dalam 1 hari. Begitu juga untuk mainland iaitu Butterworth, Bukit Mertajam dan Seberang Perai. Kami tetapkan masanya di WhatsApp.</p>
                         </div>
                     </details>
 
@@ -884,7 +854,7 @@
                             <h3>Boleh hantar katil hospital ke rumah heritage atau shophouse di Georgetown?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Boleh. Kami berpengalaman menghantar ke <strong>shophouse dan rumah heritage di Georgetown</strong> yang dikenali dengan tangga sempit dan laluan terhad. Katil hospital kami boleh dibawa masuk secara bahagian dan dipasang di dalam. Pasukan kami terlatih mengendalikan penghantaran ke bangunan lama dengan akses yang mencabar.</p>
+                            <p>Ya, kami hantar ke <strong>shophouse dan rumah heritage di Georgetown</strong>. Katil sampai siap dipasang, jadi keseluruhan katil perlu lalu pintu dan tangga. Ukur lebar pintu, tangga dan selekoh, kemudian hantar ukuran dan gambarnya di WhatsApp. Kami beritahu model yang muat.</p>
                         </div>
                     </details>
 
@@ -893,7 +863,7 @@
                             <h3>Bagaimana dengan penghantaran ke kondo tinggi di Gurney atau Tanjung Tokong?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Tiada masalah. Katil hospital kami boleh dimuatkan dalam <strong>lif standard kondo</strong> dan apartmen. Pasukan kami akan bawa naik menggunakan lif, pasang di unit anda dan tunjuk cara penggunaan. Untuk kondo di kawasan Gurney, Tanjung Tokong, Batu Ferringhi dan Bayan Lepas, kami sudah biasa mengendalikan penghantaran sebegini.</p>
+                            <p>Kami bawa katil naik dengan <strong>lif kondo</strong> terus ke unit anda dan tunjuk cara penggunaan. Katil sampai siap dipasang, jadi ukur bahagian dalam lif dan hantar ukurannya di WhatsApp. Untuk kondo di kawasan Gurney, Tanjung Tokong, Batu Ferringhi dan Bayan Lepas, kami sudah biasa mengendalikan penghantaran sebegini.</p>
                         </div>
                     </details>
 
@@ -902,7 +872,7 @@
                             <h3>Katil hospital boleh muat melalui pintu rumah teres standard?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Ya, katil hospital kami direka untuk muat melalui <strong>pintu standard berukuran 30 inci</strong> ke atas. Untuk rumah teres di Penang, katil boleh dibawa masuk tanpa masalah. Pasukan kami akan ukur dan pastikan semuanya lancar semasa penghantaran. Jika ada laluan yang sempit, kami akan pasang katil secara bahagian di dalam bilik.</p>
+                            <p>Katil sampai siap dipasang, jadi keseluruhan katil perlu lalu pintu. Buka pintu sepenuhnya, ukur <strong>lebar bukaan pintu</strong> dan selekoh ke bilik, kemudian hantar ukurannya di WhatsApp sebelum buat tempahan. Kami beritahu model yang muat.</p>
                         </div>
                     </details>
 
@@ -911,7 +881,7 @@
                             <h3>Boleh buat tempahan segera pada hujung minggu selepas discharge dari hospital Penang?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Boleh. Kami beroperasi <strong>7 hari seminggu</strong> termasuk hujung minggu dan cuti umum. Jika ahli keluarga anda baru discharge dari Penang General Hospital, Gleneagles atau Island Hospital pada hari Sabtu atau Ahad, hubungi kami melalui WhatsApp dan kami akan atur penghantaran secepat mungkin.</p>
+                            <p>Boleh. Kami beroperasi <strong>7 hari seminggu</strong> termasuk hujung minggu dan cuti umum. Jika ahli keluarga anda baru discharge dari Penang General Hospital, Gleneagles atau Island Hospital pada hari Sabtu atau Ahad, hubungi kami melalui WhatsApp dan katil dihantar dalam 1 hari.</p>
                         </div>
                     </details>
 
@@ -937,7 +907,7 @@
                     </div>
 
                     <h2 id="cta-heading">Katil Hospital ke Mana-Mana di Penang<br><span class="highlight" style="color: #4ade80;">Pulau atau Mainland, Kami Sampai.</span></h2>
-                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran <strong>seawal 24 jam</strong> ke rumah anda di Pulau Pinang (masa disahkan secara bertulis).</p>
+                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran dalam <strong>1 hari</strong> ke rumah anda di Pulau Pinang.</p>
 
                     <div class="hero-buttons" style="justify-content: center;">
                         <a href="https://wa.me/601128799609?text=SEGERA:%20Saya%20di%20Pulau Pinang%20perlukan%20katil%20hospital%20sekarang" class="btn-hero-whatsapp" target="_blank" rel="noopener">
@@ -966,7 +936,7 @@
                     </a>
                     <p><strong>AA Alive Sdn Bhd (1204108-D)</strong><br>Pembekal katil hospital #1 Malaysia sejak 2016.</p>
                     <p style="font-size: 0.85rem; margin-top: 12px; line-height: 1.6;"><strong>Batu Caves (HQ):</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor</p>
-                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> Lot No 23A, Lorong Bizhub Bandar Sierra, Mile 13.5 Jalan Tuaran, 88430 Kota Kinabalu</p>
+                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/sewakatilhospital" aria-label="Facebook" target="_blank" rel="noopener" style="background: #1877F2;">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -997,7 +967,7 @@
                     <h3>Hubungi Kami</h3>
                     <p><a href="https://wa.me/601128799609" style="color: #22c55e; font-size: 1.2rem; font-weight: 600;">011-2879 9609</a></p>
                     <p style="margin-top: 8px;"><a href="mailto:contact@evin2u.com" style="color: rgba(255,255,255,0.8);">contact@evin2u.com</a></p>
-                    <p style="margin-top: 16px;"><strong>Waktu Operasi:</strong><br>Isnin - Jumaat: 9am - 6pm<br>Sabtu - Ahad: 9am - 4pm</p>
+                    <p style="margin-top: 16px;"><strong>Waktu Operasi:</strong><br>Setiap hari: 8:00 pagi - 10:00 malam</p>
                     <p style="margin-top: 8px;"><strong>Hotline Kecemasan:</strong><br>24 Jam</p>
                 </div>
             </div>

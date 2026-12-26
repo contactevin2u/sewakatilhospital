@@ -6,6 +6,11 @@ Run this script from the project root directory:
 """
 
 import os
+import sys
+
+# Retired. The text it looks for belongs to an old oxygen site, so it would only write
+# twelve copies of the homepage into locations/. The Melaka pages are katil-hospital-*.html.
+sys.exit("create_melaka_pages.py is retired: edit the katil-hospital-*.html pages directly.")
 
 # Locations for Melaka
 locations = [
