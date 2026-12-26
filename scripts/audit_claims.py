@@ -5,7 +5,7 @@
 Counts, per rule, the published claims that break the registry: mustNotPublish
 items, delivery times other than the owner's (same day in the Klang Valley, 1 day elsewhere in
 the Peninsula, 3 days to Sabah and Sarawak), an order cut-off time, permanent stock, hedge wording, business markup that does not match the company, non-canonical prices, unverified counts and unverified instalment terms, the
-government-emblem and AI 'Free Installation' images, and full rent-to-own credit.
+government-emblem and AI 'Free Installation' images, full rent-to-own credit, and promises of a five-minute reply or a 24-hour line.
 
     python scripts/audit_claims.py            # summary
     python scripts/audit_claims.py -v         # every hit with its sentence
@@ -52,7 +52,10 @@ EAST_PAGE = (r"^katil-hospital-(?:sabah|sarawak|beaufort|bintulu|kapit|keningau|
              r"lahad-datu|miri|papar|ranau|sandakan|semporna|sibu|sri-aman|tambunan|tawau|tuaran)\.html$")
 # On a page for the whole country (and on the Selangor page) every day count and every same-day promise names its area.
 AREA_DAYS = (r"\b1 hari (?:ke|di) (?:Semenanjung lain|Kuala Selangor dan Sabak Bernam)|\b3 hari (?:ke|di) Sabah dan Sarawak|"
-             r"\b1 day elsewhere in Peninsular Malaysia|\b3 days to Sabah and Sarawak")
+             r"\b1 day elsewhere in Peninsular Malaysia|\b3 days to Sabah and Sarawak|"
+             # table rows: the area is the row heading, the day count stands under it
+             r"\bSemenanjung lain 1 hari|\b(?:Kota Kinabalu dan Kuching|Sabah dan Sarawak) 3 hari|"
+             r"\bElsewhere in Peninsular Malaysia 1 day|\b(?:Kota Kinabalu and Kuching|Sabah and Sarawak) 3 days")
 SAME_DAY = r"(?:hari|petang|malam) yang sama|hari sama|(?<!order )hari ini|same[- ]day|当天|அதே நாள"
 KLANG_VALLEY = r"Lembah Klang|Klang Valley|巴生谷|கிளாங்"
 # The area cards on the contact page carry the area in the card's heading.
@@ -136,6 +139,12 @@ RENT_CREDIT = (r"tolak[^.|]{0,40}bayaran sewa|rent you have paid|"
 RENT_CREDIT_PARTIAL = r"sebahagian|part of|部分|ஒரு பகுதி"
 RENT_CREDIT_TALK = r"bincang|ask us about"
 
+# The phone line and WhatsApp are open every day from 8:00am to 10:00pm (owner, 27 Dec 2026). Nothing supports a
+# reply time or a line that is answered all night.
+PROMISE = (r"(?:respons|balas|jawab|reply|response|respond|回复|பதில்)[^.|]{0,30}\b\d+\s*(?:minit|minutes?|jam|hours?)\b|"
+           r"hubungi balik dalam|\d+\s*分钟内回复|நிமிடத்தில் பதில்|24/7|24\s*jam sehari|24 hours a day|"
+           r"(?:hotline|热线|ஹாட்லைன்)[^.|]{0,40}(?:24|bila-bila masa)|sentiasa standby")
+
 RENT = [150, 250, 450]
 BUY = [799, 1349, 2799, 5500]
 ALLOWED = set(RENT + BUY + [199, 399, 280, 380, 50000])
@@ -148,6 +157,8 @@ for n in (1, 3, 6, 9, 12):
     ALLOWED.add(100 * n)  # 3F minus 2F monthly difference x months (comparison tables)
 # The English comparison quotes what other companies publish (checked 27 December 2026).
 RIVAL_PRICES = {"blog/best-hospital-bed-rental-malaysia/index.html": {90, 100, 190, 275, 290, 300, 400, 500, 600, 700, 1000}}
+# The first payment is one month of rent plus one-way delivery.
+ALLOWED |= {r + d for r in RENT for d in (250, 280, 380)}
 RIVAL_DELIVERY = "Selected areas, within 24 hours"
 MONTHLY = r"RM\s?(\d[\d,]*)(?:\s*[-–]\s*(?:RM\s?)?(\d[\d,]*))?\s*(?:/\s*|\s+)(?:bulan|sebulan|month|mo|月|மாதம்)"
 
@@ -201,6 +212,8 @@ def audit(verbose=False):
             if re.search(SUB3, seg, I) and re.search(DELIVERY_CTX, seg, I) and not re.search(SUB3_EXEMPT, seg, I) \
                and not any(t in seg for t in TESTIMONIALS):
                 hits["sub-3-hour delivery promise"].append((rel, seg[:220]))
+            if re.search(PROMISE, seg, I) and not any(t in seg for t in TESTIMONIALS):
+                hits["reply-time or 24-hour promise"].append((rel, seg[:220]))
             if re.search(ASSEMBLY, seg, I):
                 hits["bed assembled in the room"].append((rel, seg[:220]))
             if re.search(ISLAND_PAGE, rel) and re.search(ISLAND, seg, I):
