@@ -8,7 +8,7 @@
     <!-- Primary Meta Tags -->
     <title>Sewa Katil Hospital Senai | RM150/Bulan, Tanpa Deposit</title>
     <meta name="title" content="Sewa Katil Hospital Senai | RM150/Bulan, Tanpa Deposit">
-    <meta name="description" content="Sewa & beli katil hospital di Senai dari RM150/bulan. Tanpa deposit, bayar selepas katil dipasang. Penghantaran seawal 24 jam (disahkan bertulis). ☎ 011-2879 9609">
+    <meta name="description" content="Sewa katil hospital di Senai dari RM150 sebulan, deposit RM0. Hantar dalam 1 hari, termasuk ke Kulai. Bayar selepas katil siap dipasang.">
     <meta name="keywords" content="sewa katil hospital Senai, beli katil hospital Senai, katil hospital murah Senai, hospital bed rental Senai, katil hospital Johor">
     <meta name="robots" content="index, follow">
 
@@ -19,7 +19,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://renthospitalbed.my/katil-hospital-senai.html">
     <meta property="og:title" content="Sewa Katil Hospital Senai | RM150/Bulan, Tanpa Deposit">
-    <meta property="og:description" content="Sewa & beli katil hospital di Senai dari RM150/bulan. Tanpa deposit, bayar selepas katil dipasang. Penghantaran seawal 24 jam (disahkan bertulis). ☎ 011-2879 9609">
+    <meta property="og:description" content="Sewa katil hospital di Senai dari RM150 sebulan, deposit RM0. Hantar dalam 1 hari, termasuk ke Kulai. Bayar selepas katil siap dipasang.">
     <meta property="og:image" content="https://renthospitalbed.my/images/Gallery/513826338_122157666812786526_166511184760802911_n.jpg">
 
     <!-- Favicon -->
@@ -36,66 +36,60 @@
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "LocalBusiness",
-                "@id": "https://renthospitalbed.my/katil-hospital-senai.html#business",
-                "name": "Sewa Katil Hospital Senai - AA Alive Sdn Bhd",
-                "description": "Perkhidmatan sewa dan beli katil hospital di Senai. Tanpa deposit, bayar selepas katil dipasang. Penghantaran seawal 24 jam (disahkan bertulis).",
-                "url": "https://renthospitalbed.my/katil-hospital-senai.html",
+                "@type": "Store",
+                "@id": "https://renthospitalbed.my/#organization",
+                "name": "RentHospitalBed.my",
+                "url": "https://renthospitalbed.my/",
                 "telephone": "+601128799609",
-                "priceRange": "RM150 - RM450/bulan",
-                "image": "https://renthospitalbed.my/images/Gallery/WhatsApp%20Image%202025-07-31%20at%2010.40.48%20AM%20%282%29.webp",
                 "address": {
                     "@type": "PostalAddress",
-                    "addressRegion": "Senai",
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
                     "addressCountry": "MY"
-                },
-                "geo": {
-                    "@type": "GeoCoordinates",
-                    "latitude": "1.6376",
-                    "longitude": "103.6519"
-                },
-                "areaServed": [
-                    "Senai"
-                ],
-                "openingHoursSpecification": {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": [
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday",
-                        "Sunday"
-                    ],
-                    "opens": "00:00",
-                    "closes": "23:59"
-                },
-                "sameAs": [
-                    "https://www.facebook.com/sewakatilhospital",
-                    "https://www.instagram.com/sewakatilhospital/"
-                ]
+                }
             },
             {
                 "@type": "Service",
+                "@id": "https://renthospitalbed.my/katil-hospital-senai.html#service",
                 "serviceType": "Hospital Bed Rental",
                 "name": "Sewa Katil Hospital Senai",
-                "description": "Perkhidmatan sewa katil hospital di Senai dari RM150/bulan. Penghantaran seawal 24 jam (disahkan bertulis).",
+                "description": "Sewa katil hospital di Senai dari RM150 sebulan, deposit RM0. Katil sampai siap dipasang dalam 1 hari, bayar selepas katil dipasang.",
+                "url": "https://renthospitalbed.my/katil-hospital-senai.html",
                 "provider": {
-                    "@type": "LocalBusiness",
-                    "name": "AA Alive Sdn Bhd"
+                    "@id": "https://renthospitalbed.my/#organization"
                 },
                 "areaServed": {
-                    "@type": "Place",
+                    "@type": "City",
                     "name": "Senai"
                 },
-                "offers": {
-                    "@type": "Offer",
-                    "price": "150",
-                    "priceCurrency": "MYR",
-                    "priceValidUntil": "2026-12-31",
-                    "availability": "https://schema.org/InStock"
-                }
+                "offers": [
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 2 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 150,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 3 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 250,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    }
+                ]
             },
             {
                 "@type": "Product",
@@ -107,27 +101,13 @@
                     "name": "AA Alive"
                 },
                 "offers": {
-                    "@type": "AggregateOffer",
-                    "lowPrice": "150",
-                    "highPrice": "799",
+                    "@type": "Offer",
+                    "price": "799",
                     "priceCurrency": "MYR",
-                    "offerCount": "2",
-                    "offers": [
-                        {
-                            "@type": "Offer",
-                            "name": "Sewa",
-                            "price": "150",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        },
-                        {
-                            "@type": "Offer",
-                            "name": "Beli",
-                            "price": "799",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        }
-                    ]
+                    "url": "https://renthospitalbed.my/katil-hospital-senai.html",
+                    "seller": {
+                        "@id": "https://renthospitalbed.my/#organization"
+                    }
                 }
             },
             {
@@ -146,7 +126,7 @@
                         "name": "Berapa lama penghantaran ke Senai?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Penghantaran ke Senai boleh seawal 24 jam selepas pengesahan order, tertakluk stok dan lokasi; masa sebenar disahkan secara bertulis."
+                            "text": "Katil sampai ke semua kawasan di Senai (Senai Town, Senai Airport, Kulai, dll) dalam 1 hari. Kami tetapkan masanya di WhatsApp."
                         }
                     },
                     {
@@ -154,7 +134,7 @@
                         "name": "Ada deposit untuk sewa?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Tiada deposit diperlukan. Anda hanya perlu bayar sewa bulanan sahaja."
+                            "text": "Tiada deposit diperlukan. Anda hanya perlu bayar sewa bulanan sahaja. Tak perlu keluarkan modal besar di awal."
                         }
                     }
                 ]
@@ -502,7 +482,7 @@
                         <h1 id="hero-heading">Katil Hospital #1 Senai</h1>
                         <p class="hero-subheading" style="font-size: 1.5rem; color: white; margin-bottom: 12px; font-weight: 500;">Sewa Beli Katil Hospital Dari RM150/bulan</p>
                         <p class="hero-subtitle">
-                            Tanpa Deposit. Penghantaran seawal 24 jam ke Senai (disahkan bertulis). Bayar selepas katil dipasang.
+                            Tanpa deposit. Katil sampai ke Senai dalam 1 hari. Bayar selepas katil dipasang.
                         </p>
 
                         <!-- Quality Badge -->
@@ -558,7 +538,7 @@
                             </svg>
                         </div>
                         <h3><em>Penghantaran Pantas</em></h3>
-                        <p>Seawal 24 jam ke Senai — masa sebenar disahkan secara bertulis</p>
+                        <p>Katil sampai ke Senai dalam 1 hari</p>
                     </div>
 
                     <div class="feature-card">
@@ -580,7 +560,7 @@
                             </svg>
                         </div>
                         <h3><em>Pemasangan &amp; Demo</em></h3>
-                        <p>Pasukan kami pasang &amp; ajar guna di rumah anda — terma dalam sebut harga bertulis</p>
+                        <p>Katil sampai siap dipasang. Pemandu kami letak di bilik dan tunjuk cara guna</p>
                     </div>
 
                     <div class="feature-card">
@@ -601,7 +581,7 @@
             <div class="container">
                 <header class="section-header">
                     <h2 id="services-heading">Sewa Dulu, Beli Kemudian - Plan Fleksibel Tanpa Risiko</h2>
-                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu. Bila dah yakin, boleh bincang tukar ke beli — ikut sebut harga bertulis.</p>
+                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu, beli bila dah yakin.</p>
                 </header>
 
                 <div class="services-grid">
@@ -613,13 +593,13 @@
                         </div>
                         <p>Ideal untuk pemulihan pasca-pembedahan, rawatan sementara, atau cuba sebelum beli. <strong>Tiada komitmen jangka panjang.</strong></p>
                         <ul class="service-benefits">
-                            <li><strong>Disediakan:</strong> Setup &amp; pemasangan (ikut sebut harga)</li>
+                            <li><strong>Disediakan:</strong> Katil sampai siap dipasang</li>
                             <li><strong>Disediakan:</strong> Tunjuk ajar cara penggunaan</li>
-                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa (ikut terma)</li>
+                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa</li>
                             <li><strong>100%</strong> Tanpa deposit</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Senai%20dan%20ingin%20sewa%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Sewa Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
+                        <p class="service-note">Tilam dan penghantaran dicaj berasingan.</p>
                     </article>
 
                     <article class="service-card">
@@ -635,14 +615,13 @@
                             <li><strong>Roda berkunci</strong> untuk mobiliti</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Senai%20dan%20ingin%20beli%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
                     </article>
 
                     <article class="service-card" style="padding: 0; overflow: hidden; position: relative;">
                         <img src="/images/pemasangan-katil-hospital-rumah.webp" alt="Pemasangan katil hospital di rumah" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit; object-position: center 55%;">
                         <div style="position: absolute; bottom: 20px; left: 20px; right: 20px; background: rgba(255,255,255,0.65); backdrop-filter: blur(8px); padding: 16px 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
                             <h4 style="color: var(--primary-blue); margin: 0 0 8px 0; font-size: 1.1rem;">Pemasangan &amp; Demo</h4>
-                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Kami tolong pasang dan ajar cara guna. Sebarang caj dinyatakan dalam sebut harga bertulis.</p>
+                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Katil sampai siap dipasang. Pemandu kami periksa katil dan tunjuk cara guna.</p>
                             <a href="tel:+601128799609" style="display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-weight: 600; font-size: 0.9rem; text-decoration: none; background: linear-gradient(135deg, #0066CC 0%, #004080 50%, #002855 100%); padding: 12px 20px; border-radius: 8px; width: 100%; box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                                 011-2879 9609
@@ -732,7 +711,6 @@
 
                     <button class="carousel-nav carousel-next" onclick="slideProducts(1)" aria-label="Next">&#10095;</button>
                 </div>
-                <p style="text-align: center; color: #64748b; margin-top: 20px; font-size: 0.9rem;">*Harga katil tidak termasuk tilam dan penghantaran</p>
             </div>
         </section>
 
@@ -982,7 +960,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7V10z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Penghantaran Pantas</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Untuk kawasan Senai, katil boleh sampai seawal 24 jam selepas order disahkan — masa sebenar disahkan secara bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Katil sampai ke kawasan Senai dalam 1 hari</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -998,7 +976,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Pemasangan &amp; Demo</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Pasukan kami pasang dan ajar guna di rumah anda — sebarang caj dinyatakan dalam sebut harga bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Pemandu kami letak katil yang siap dipasang di bilik, periksa dan tunjuk cara guna</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -1006,7 +984,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Tiada Kontrak</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan, ikut terma sewa bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -1022,7 +1000,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Servis Semasa Sewa</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Penyelenggaraan dan pembaikan semasa sewa mengikut terma sebut harga bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Technician kami selenggara dan baiki katil semasa sewa</p>
                     </div>
                 </div>
             </div>
@@ -1081,8 +1059,8 @@
         <section style="background: linear-gradient(135deg, #1e4a9e 0%, #2563eb 100%); padding: 60px 0;">
             <div class="container">
                 <header class="section-header" style="color: white; margin-bottom: 40px;">
-                    <h2 style="color: white;">Katil Hospital <span style="color: #4ade80;">Ready Stock</span> Berdekatan Senai</h2>
-                    <p style="color: rgba(255,255,255,0.9);">Penghantaran ke semua kawasan berikut — seawal 24 jam, masa disahkan secara bertulis</p>
+                    <h2 style="color: white;">Katil Hospital <span style="color: #4ade80;">Dihantar</span> ke Senai</h2>
+                    <p style="color: rgba(255,255,255,0.9);">Penghantaran dalam 1 hari ke semua kawasan berikut</p>
                 </header>
 
                 <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
@@ -1119,7 +1097,7 @@
                             <h3>Berapa harga sewa katil hospital di Senai?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Harga sewa katil hospital di Senai bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi dari RM250/bulan. Tilam, penghantaran dan pemasangan hanya termasuk jika disenaraikan dalam sebut harga bertulis.</p>
+                            <p>Harga sewa katil hospital di Senai bermula dari <strong>RM150/bulan</strong> untuk katil 2 fungsi manual. Katil 3 fungsi dari RM250/bulan.</p>
                         </div>
                     </details>
 
@@ -1128,7 +1106,7 @@
                             <h3>Berapa lama penghantaran ke Senai?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Untuk semua kawasan di Senai (Senai Town, Senai Airport, Kulai, dll), penghantaran boleh <strong>seawal 24 jam</strong> selepas pengesahan order, tertakluk stok dan lokasi — masa sebenar disahkan secara bertulis untuk setiap tempahan. Kawasan luar bandar mungkin mengambil masa lebih lama.</p>
+                            <p>Katil sampai ke semua kawasan di Senai (Senai Town, Senai Airport, Kulai, dll) dalam <strong>1 hari</strong>. Kami tetapkan masanya di WhatsApp.</p>
                         </div>
                     </details>
 
@@ -1146,7 +1124,7 @@
                             <h3>Boleh pulangkan bila-bila masa?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Ya, selepas tempoh minimum sewa 1 bulan — pemulangan dan sebarang caj ikut terma sewa bertulis. Tiada kontrak jangka panjang. Sewa selama yang anda perlukan sahaja.</p>
+                            <p>Ya, selepas tempoh minimum sewa 1 bulan. Tiada kontrak jangka panjang. Sewa selama yang anda perlukan sahaja.</p>
                         </div>
                     </details>
 
@@ -1155,7 +1133,7 @@
                             <h3>Apa yang termasuk dalam sewa?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Harga sewa adalah untuk katil hospital yang dinamakan (termasuk rel sisi). Tilam, penghantaran, pemasangan dan aksesori lain hanya termasuk jika disenaraikan dalam sebut harga bertulis. Caj penghantaran sehala dalam Malaysia sehingga RM280, bergantung pada alamat.</p>
+                            <p>Katil 2 fungsi dan 3 fungsi manual datang sekali dengan rel sisi, meja makan dan tiang IV. Katil sampai siap dipasang dan pemandu kami tunjuk cara guna. Tilam dijual berasingan. Caj penghantaran katil sehala ke Senai RM280.</p>
                         </div>
                     </details>
                 </div>
@@ -1171,8 +1149,8 @@
                         Pasukan kami online sekarang - Respons dalam 5 minit
                     </div>
 
-                    <h2 id="cta-heading">Perlukan Katil Hospital di Senai?<br><span class="highlight" style="color: #4ade80;">Semak Slot Penghantaran Hari Ini.</span></h2>
-                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran <strong>seawal 24 jam</strong> ke rumah anda di Senai (masa disahkan secara bertulis).</p>
+                    <h2 id="cta-heading">Perlukan Katil Hospital di Senai?<br><span class="highlight" style="color: #4ade80;">Semak Slot Penghantaran.</span></h2>
+                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran dalam <strong>1 hari</strong> ke rumah anda di Senai.</p>
 
                     <div class="hero-buttons" style="justify-content: center;">
                         <a href="https://wa.me/601128799609?text=SEGERA:%20Saya%20di%20Senai%20perlukan%20katil%20hospital%20sekarang" class="btn-hero-whatsapp" target="_blank" rel="noopener">
@@ -1201,7 +1179,7 @@
                     </a>
                     <p><strong>AA Alive Sdn Bhd (1204108-D)</strong><br>Pembekal katil hospital #1 Malaysia sejak 2016.</p>
                     <p style="font-size: 0.85rem; margin-top: 12px; line-height: 1.6;"><strong>Batu Caves (HQ):</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor</p>
-                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> Lot No 23A, Lorong Bizhub Bandar Sierra, Mile 13.5 Jalan Tuaran, 88430 Kota Kinabalu</p>
+                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/sewakatilhospital" aria-label="Facebook" target="_blank" rel="noopener" style="background: #1877F2;">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>

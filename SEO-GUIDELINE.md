@@ -120,47 +120,60 @@ Bad: "image1" or "katil" or ""
 - Unique content per location (not duplicate)
 - Local landmarks/hospital references
 - Specific delivery information
-- Local phone number
-- Google Maps embed
+- The one main phone number, 011-2879 9609
+- A map only on a page about a real branch (Batu Caves, Kota Kinabalu, Kuching)
 - Service area coverage
 
 ---
 
 ## 4. Schema Markup Reference
 
-### Organization Schema (All Pages)
+### Store Schema (All Pages)
+
+One company, one node, the same `@id` everywhere. Every `provider`, `seller` and
+`publisher` points to it with `{"@id": "https://renthospitalbed.my/#organization"}`.
 ```json
 {
     "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "SewaKatilHospital.my",
-    "legalName": "AA Alive Sdn Bhd",
-    "url": "https://renthospitalbed.my",
+    "@type": "Store",
+    "@id": "https://renthospitalbed.my/#organization",
+    "name": "RentHospitalBed.my",
+    "url": "https://renthospitalbed.my/",
     "telephone": "+601128799609",
-    "foundingDate": "2016",
-    "sameAs": [
-        "https://www.facebook.com/sewakatilhospital",
-        "https://www.instagram.com/sewakatilhospital"
-    ]
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+        "addressLocality": "Batu Caves",
+        "addressRegion": "Selangor",
+        "postalCode": "68100",
+        "addressCountry": "MY"
+    }
 }
 ```
 
-### LocalBusiness Schema (Location Pages)
+### Service Schema (Location Pages)
+
+A location page describes an area we deliver to. It carries a `Service`, never a
+business record, coordinates or opening hours of its own. Only the Kota Kinabalu,
+Sabah and Kuching pages also carry a `Store` for the real branch there.
 ```json
 {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "Service",
+    "@id": "https://renthospitalbed.my/katil-hospital-[slug].html#service",
+    "serviceType": "Sewa katil hospital",
     "name": "Sewa Katil Hospital [Location]",
-    "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "[City]",
-        "addressRegion": "[State]",
-        "addressCountry": "MY"
-    },
-    "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "[CORRECT LAT]",
-        "longitude": "[CORRECT LNG]"
+    "provider": {"@id": "https://renthospitalbed.my/#organization"},
+    "areaServed": {"@type": "City", "name": "[Location]"},
+    "offers": {
+        "@type": "Offer",
+        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+        "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "150",
+            "priceCurrency": "MYR",
+            "unitCode": "MON"
+        }
     }
 }
 ```
@@ -174,12 +187,17 @@ Bad: "image1" or "katil" or ""
     "offers": {
         "@type": "Offer",
         "price": "[PRICE]",
-        "priceCurrency": "MYR"
+        "priceCurrency": "MYR",
+        "seller": {"@id": "https://renthospitalbed.my/#organization"}
     }
 }
 ```
 
+One offer, the selling price. No `priceValidUntil`: the prices have no end date.
+
 ### FAQ Schema
+
+Only on a page that shows the questions, with the same words as on the page.
 ```json
 {
     "@context": "https://schema.org",
@@ -206,8 +224,10 @@ Bad: "image1" or "katil" or ""
     "datePublished": "2026-01-19",
     "author": {
         "@type": "Organization",
-        "name": "SewaKatilHospital.my"
-    }
+        "@id": "https://renthospitalbed.my/#organization",
+        "name": "RentHospitalBed.my"
+    },
+    "publisher": {"@id": "https://renthospitalbed.my/#organization"}
 }
 ```
 

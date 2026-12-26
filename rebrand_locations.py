@@ -51,7 +51,7 @@ LOCATIONS = {
     "pontian.html": ("Pontian", "Johor", ["Pontian Town", "Pekan Nanas", "Kukup", "Benut"], "24 jam"),
     "segamat.html": ("Segamat", "Johor", ["Segamat Town", "Labis", "Buloh Kasap", "Jementah"], "24 jam"),
     "kota-tinggi.html": ("Kota Tinggi", "Johor", ["Kota Tinggi Town", "Desaru", "Pengerang", "Teluk Ramunia"], "24 jam"),
-    "mersing.html": ("Mersing", "Johor", ["Mersing Town", "Endau", "Air Papan", "Tioman Jetty"], "24 jam"),
+    "mersing.html": ("Mersing", "Johor", ["Mersing Town", "Endau", "Air Papan"], "24 jam"),
     "kulai.html": ("Kulai", "Johor", ["Kulai Town", "Senai", "Saleng", "Seelong"], "24 jam"),
     "pasir-gudang.html": ("Pasir Gudang", "Johor", ["Pasir Gudang Town", "Masai", "Permas Jaya", "Plentong"], "24 jam"),
     "skudai.html": ("Skudai", "Johor", ["Skudai Town", "Taman Universiti", "Pulai", "Tun Aminah"], "24 jam"),
@@ -72,7 +72,7 @@ LOCATIONS = {
     "changlun.html": ("Changlun", "Kedah", ["Changlun Town", "Bukit Kayu Hitam", "Wang Kelian"], "24 jam"),
     "padang-serai.html": ("Padang Serai", "Kedah", ["Padang Serai Town", "Kulim", "Lunas"], "24 jam"),
     "sik.html": ("Sik", "Kedah", ["Sik Town", "Jeniang", "Gulau"], "24 jam"),
-    "kuala-kedah.html": ("Kuala Kedah", "Kedah", ["Kuala Kedah Town", "Langkawi Ferry", "Alor Setar"], "24 jam"),
+    "kuala-kedah.html": ("Kuala Kedah", "Kedah", ["Kuala Kedah Town", "Alor Setar"], "24 jam"),
 
     # Cities in Kelantan
     "kota-bharu.html": ("Kota Bharu", "Kelantan", ["Kota Bharu Town", "Kubang Kerian", "Pengkalan Chepa", "Wakaf Bharu", "PCB"], "24 jam"),
@@ -99,7 +99,7 @@ LOCATIONS = {
     "lipis.html": ("Lipis", "Pahang", ["Lipis Town", "Benta", "Padang Tengku"], "24 jam"),
     "cameron-highlands.html": ("Cameron Highlands", "Pahang", ["Tanah Rata", "Brinchang", "Ringlet", "Kampung Raja"], "24 jam"),
     "mentakab.html": ("Mentakab", "Pahang", ["Mentakab Town", "Temerloh", "Lanchang"], "24 jam"),
-    "rompin.html": ("Rompin", "Pahang", ["Rompin Town", "Tioman Ferry", "Tanjung Gemok"], "24 jam"),
+    "rompin.html": ("Rompin", "Pahang", ["Rompin Town", "Tanjung Gemok"], "24 jam"),
 
     # Cities in Pulau Pinang
     "george-town.html": ("George Town", "Pulau Pinang", ["George Town", "Komtar", "Gurney", "Tanjung Tokong", "Pulau Tikus"], "24 jam"),
@@ -162,7 +162,7 @@ LOCATIONS = {
     "tawau.html": ("Tawau", "Sabah", ["Tawau Town", "Fajar", "Bukit", "Sabindo"], "1-2 hari"),
     "lahad-datu.html": ("Lahad Datu", "Sabah", ["Lahad Datu Town", "Silam", "Tungku"], "1-2 hari"),
     "keningau.html": ("Keningau", "Sabah", ["Keningau Town", "Apin-Apin", "Tenom"], "1-2 hari"),
-    "semporna.html": ("Semporna", "Sabah", ["Semporna Town", "Sipadan", "Mabul"], "1-2 hari"),
+    "semporna.html": ("Semporna", "Sabah", ["Semporna Town"], "1-2 hari"),
 
     # Cities in Sarawak
     "kuching.html": ("Kuching", "Sarawak", ["Kuching Town", "Kota Samarahan", "Padawan", "Bau", "Lundu"], "1-2 hari"),
@@ -212,14 +212,7 @@ def generate_location_page(template, location_name, parent_state, areas, deliver
     areas_replacement = f'\\1\n{areas_html}                \\3'
     content = re.sub(areas_pattern, areas_replacement, content, flags=re.DOTALL)
 
-    # Update Schema areaServed
-    schema_areas = ', '.join([f'"{area}"' for area in areas[:10]])
-    content = re.sub(
-        r'"areaServed": \[.*?\]',
-        f'"areaServed": [{schema_areas}]',
-        content,
-        flags=re.DOTALL
-    )
+    # areaServed in the JSON-LD is one named place per page and is not rewritten here.
 
     return content
 

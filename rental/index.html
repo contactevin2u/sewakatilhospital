@@ -24,80 +24,97 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "serviceType": "Hospital Bed Rental",
-        "name": "Sewa Katil Hospital Malaysia",
-        "description": "Perkhidmatan sewa katil hospital di Malaysia. Tanpa deposit, penghantaran ke seluruh Malaysia. Bermula dari RM150/bulan.",
-        "url": "https://renthospitalbed.my/rental/",
-        "provider": {
-            "@type": "Organization",
-            "name": "AA Alive Sdn Bhd",
-            "url": "https://renthospitalbed.my",
-            "logo": "https://renthospitalbed.my/images/logo.svg",
-            "image": "https://renthospitalbed.my/images/logo.svg",
-            "foundingDate": "2016",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
-                "addressLocality": "Batu Caves",
-                "addressRegion": "Selangor",
-                "postalCode": "68100",
-                "addressCountry": "MY"
-            },
-            "contactPoint": {
-                "@type": "ContactPoint",
+        "@graph": [
+            {
+                "@type": "Store",
+                "@id": "https://renthospitalbed.my/#organization",
+                "name": "RentHospitalBed.my",
+                "url": "https://renthospitalbed.my/",
                 "telephone": "+601128799609",
-                "contactType": "customer service",
-                "availableLanguage": [
-                    "Malay",
-                    "English"
-                ]
-            }
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Malaysia"
-        },
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Sewa Katil Hospital",
-            "itemListElement": [
-                {
-                    "@type": "Offer",
-                    "name": "Sewa Katil Hospital 2 Fungsi",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Sewa Katil Hospital 2 Fungsi",
-                        "description": "Boleh laras kepala dan kaki. Sesuai untuk pesakit yang perlu rehat separuh duduk.",
-                        "image": "https://renthospitalbed.my/images/Product/2%20Funtion%20Manual.webp"
-                    },
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "150",
-                        "priceCurrency": "MYR",
-                        "unitCode": "MON",
-                        "unitText": "bulan"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Sewa Katil Hospital 3 Fungsi",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Sewa Katil Hospital 3 Fungsi",
-                        "description": "Boleh laras kepala, kaki, dan ketinggian katil. Memudahkan penjagaan tanpa perlu membongkok.",
-                        "image": "https://renthospitalbed.my/images/Product/3%20Function%20Manual.webp"
-                    },
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "250",
-                        "priceCurrency": "MYR",
-                        "unitCode": "MON",
-                        "unitText": "bulan"
-                    }
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
+                    "addressCountry": "MY"
                 }
-            ]
-        }
+            },
+            {
+                "@type": "Service",
+                "serviceType": "Hospital Bed Rental",
+                "name": "Sewa Katil Hospital Malaysia",
+                "description": "Sewa katil hospital di seluruh Malaysia dari RM150 sebulan. Deposit RM0, minimum 1 bulan, bayar selepas katil dipasang.",
+                "url": "https://renthospitalbed.my/rental/",
+                "provider": {
+                    "@id": "https://renthospitalbed.my/#organization"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                },
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Sewa Katil Hospital",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "name": "Sewa Katil Hospital 2 Fungsi",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sewa Katil Hospital 2 Fungsi",
+                                "description": "Boleh laras kepala dan kaki. Sesuai untuk pesakit yang perlu rehat separuh duduk.",
+                                "image": "https://renthospitalbed.my/images/Product/2%20Funtion%20Manual.webp"
+                            },
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "150",
+                                "priceCurrency": "MYR",
+                                "unitCode": "MON",
+                                "unitText": "bulan"
+                            },
+                            "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Sewa Katil Hospital 3 Fungsi",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sewa Katil Hospital 3 Fungsi",
+                                "description": "Boleh laras kepala, kaki, dan ketinggian katil. Memudahkan penjagaan tanpa perlu membongkok.",
+                                "image": "https://renthospitalbed.my/images/Product/3%20Function%20Manual.webp"
+                            },
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "250",
+                                "priceCurrency": "MYR",
+                                "unitCode": "MON",
+                                "unitText": "bulan"
+                            },
+                            "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Sewa Katil Hospital 3 Fungsi Auto (Elektrik)",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sewa Katil Hospital 3 Fungsi Auto (Elektrik)",
+                                "description": "Laras kepala, kaki dan ketinggian katil dengan alat kawalan."
+                            },
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "450",
+                                "priceCurrency": "MYR",
+                                "unitCode": "MON",
+                                "unitText": "bulan"
+                            },
+                            "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"
+                        }
+                    ]
+                },
+                "@id": "https://renthospitalbed.my/rental/#service"
+            }
+        ]
     }
     </script>
 
@@ -197,7 +214,7 @@
         <div class="container">
             <div class="header-inner">
                 <a href="/" class="logo-text" aria-label="RentHospitalBed.my - Laman Utama">
-                    <span class="logo-mesin">Rent</span><span class="logo-oksigen">HospitalBed.my</span>
+                    <span class="logo-mesin">Rent</span><span class="logo-katil">HospitalBed.my</span>
                 </a>
                 <nav class="main-nav" role="navigation" aria-label="Menu utama">
                     <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-menu">
@@ -228,12 +245,12 @@
                 <div class="hero-container">
                     <div class="hero-left">
                         <h1 id="hero-heading">
-                            Perlukan Katil Hospital Sementara?<br><span class="text-green">Sewa Lebih Murah.</span>
+                            Sewa Katil Hospital <span class="text-green">dari RM150 Sebulan</span>
                         </h1>
                         <p class="hero-subtitle">
-                            Dari <strong class="price-highlight">RM150/bulan</strong>. Tanpa deposit.<br>
-                            Bayar selepas katil dipasang. Pulangkan bila-bila masa.<br>
-                            Penghantaran pantas ke seluruh Malaysia.
+                            <strong class="price-highlight">RM150</strong> (2 fungsi), <strong class="price-highlight">RM250</strong> (3 fungsi manual), <strong class="price-highlight">RM450</strong> (3 fungsi auto, elektrik) sebulan.<br>
+                            Deposit RM0. Minimum 1 bulan.<br>
+                            Bayar selepas katil siap dipasang.
                         </p>
 
                         <div class="hero-cert-badge">
@@ -283,7 +300,7 @@
                             </svg>
                         </div>
                         <h3><em>Pemasangan &amp; Demo</em></h3>
-                        <p>Pasukan kami pasang katil di rumah anda tanpa caj tambahan</p>
+                        <p>Katil sampai siap dipasang. Pemandu kami letak di bilik dan tunjuk cara guna</p>
                     </div>
 
                     <div class="feature-card">
@@ -293,7 +310,7 @@
                             </svg>
                         </div>
                         <h3><em>Plan Fleksibel</em></h3>
-                        <p>Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan, ikut terma sewa bertulis</p>
+                        <p>Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan</p>
                     </div>
 
                     <div class="feature-card">
@@ -340,8 +357,25 @@
                     </h2>
                     <p style="font-size: 1.2rem; color: #475569;">
                         Bermula dari <strong class="price-highlight" style="font-size: 1.3rem;">RM150/bulan</strong>.
-                        Pemasangan. Penghantaran ke seluruh Malaysia.
+                        Katil sampai siap dipasang ke seluruh Malaysia.
                     </p>
+                </div>
+
+                <div style="max-width: 860px; margin: 0 auto 40px;">
+                    <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+                        <table style="width: 100%; border-collapse: collapse; background: white; border: 1px solid #e2e8f0; font-size: 0.95rem; color: #334155;">
+                            <thead>
+                                <tr style="background: #1e4a9e; color: white; text-align: left;"><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Katil</th><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Sewa sebulan</th><th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Apa yang dilaras</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">2 fungsi manual</td><td style="padding: 12px 14px;"><strong>RM150</strong></td><td style="padding: 12px 14px;">Kepala dan kaki</td></tr>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">3 fungsi manual</td><td style="padding: 12px 14px;"><strong>RM250</strong></td><td style="padding: 12px 14px;">Kepala, kaki dan ketinggian katil</td></tr>
+                                <tr style="border-top: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">3 fungsi auto (elektrik)</td><td style="padding: 12px 14px;"><strong>RM450</strong></td><td style="padding: 12px 14px;">Kepala, kaki dan ketinggian katil, dengan alat kawalan</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 14px 0 0;">Caj penghantaran sehala: RM250 di Lembah Klang; RM280 di Semenanjung lain, Kota Kinabalu dan Kuching; RM380 di kawasan lain di Sabah dan Sarawak.</p>
+                    <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 14px 0 0;">Rel sisi, meja makan dan tiang IV datang sekali dengan katil 2 fungsi dan 3 fungsi manual. Tilam dijual berasingan.</p>
                 </div>
 
                 <div class="services-grid-3">
@@ -360,7 +394,7 @@
                             <li><strong>Laras kepala:</strong> Naik/turun untuk makan & bernafas</li>
                             <li><strong>Laras kaki:</strong> Angkat kaki untuk peredaran darah</li>
                             <li><strong>Side rails:</strong> Pagar keselamatan kedua-dua belah</li>
-                            <li><strong>Disediakan:</strong> Pemasangan &amp; demo di rumah (ikut sebut harga)</li>
+                            <li><strong>Disediakan:</strong> Katil siap dipasang &amp; demo di rumah</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20ingin%20sewa%20Katil%20Hospital%202%20Fungsi" class="btn btn-primary btn-block" target="_blank" rel="noopener">Sewa Sekarang</a>
                         <p class="service-note">Penghantaran ke seluruh Malaysia</p>
@@ -381,7 +415,7 @@
                             <li><strong>Laras kepala:</strong> Naik/turun untuk makan & bernafas</li>
                             <li><strong>Laras kaki:</strong> Angkat kaki untuk peredaran darah</li>
                             <li><strong>Laras ketinggian:</strong> Mudahkan penjaga jaga pesakit</li>
-                            <li><strong>Disediakan:</strong> Pemasangan &amp; demo di rumah (ikut sebut harga)</li>
+                            <li><strong>Disediakan:</strong> Katil siap dipasang &amp; demo di rumah</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20ingin%20sewa%20Katil%20Hospital%203%20Fungsi" class="btn btn-primary btn-block" target="_blank" rel="noopener">Sewa Sekarang</a>
                         <p class="service-note">Sesuai untuk pesakit bedridden</p>
@@ -497,7 +531,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7V10z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Pemasangan &amp; Demo</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Pasukan kami pasang katil di rumah anda tanpa caj tambahan.</p>
+                        <p style="color: rgba(255,255,255,0.9);">Pemandu kami letak katil yang siap dipasang di bilik, periksa dan tunjuk cara guna.</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -505,7 +539,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Tiada Kontrak Jangka Panjang</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan, ikut terma sewa bertulis.</p>
+                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan.</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -585,7 +619,7 @@
                             <span style="color: white; font-size: 2rem; font-weight: 700;">4</span>
                         </div>
                         <h3 style="color: #16a34a; font-size: 1.1rem; margin-bottom: 10px;">Siap Dipasang!</h3>
-                        <p style="color: #475569; font-size: 0.9rem; line-height: 1.5;">Kami hantar &amp; pasang di rumah anda</p>
+                        <p style="color: #475569; font-size: 0.9rem; line-height: 1.5;">Kami hantar katil yang siap dipasang ke rumah anda</p>
                     </div>
                 </div>
 
@@ -634,7 +668,7 @@
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Kalau Rosak?</div>
                         <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Tanggung sendiri — tiada siapa nak tolong</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Kami tanggung — ganti atau baiki ikut terma sewa</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Kami tanggung: ganti atau baiki</div>
                     </div>
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Kebersihan</div>
@@ -644,12 +678,12 @@
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Pemasangan</div>
                         <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Pasang sendiri — manual pun takde</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Kami pasang, kami ajar cara guna</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Sampai siap dipasang, kami ajar cara guna</div>
                     </div>
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Dah Tak Perlu?</div>
                         <div style="padding: 10px 14px; text-align: center; color: #dc2626; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center; justify-content: center;">Tersadai di rumah, susah nak jual balik</div>
-                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Pulangkan je — kami datang ambil</div>
+                        <div style="padding: 10px 14px; text-align: center; color: #16a34a; font-size: 0.9rem; font-weight: 600; display: flex; align-items: center; justify-content: center;">Kami datang ambil; caj pengambilan berasingan</div>
                     </div>
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
                         <div style="padding: 10px 14px; font-weight: 600; color: #334155; font-size: 0.9rem; border-right: 2px solid #e2e8f0; display: flex; align-items: center;">Sokongan</div>
@@ -697,7 +731,7 @@
                                 </div>
                                 <div style="padding: 14px; text-align: center; background: #f0fdf4;">
                                     <div style="font-size: 0.75rem; color: #16a34a; font-weight: 600; margin-bottom: 6px;">Sewa Dari Kami</div>
-                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.85rem;">Kami ganti / baiki ikut terma sewa</div>
+                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.85rem;">Kami ganti / baiki</div>
                                 </div>
                             </div>
                         </div>
@@ -723,7 +757,7 @@
                                 </div>
                                 <div style="padding: 14px; text-align: center; background: #f0fdf4;">
                                     <div style="font-size: 0.75rem; color: #16a34a; font-weight: 600; margin-bottom: 6px;">Sewa Dari Kami</div>
-                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.85rem;">Pulangkan — kami ambil</div>
+                                    <div style="color: #16a34a; font-weight: 600; font-size: 0.85rem;">Kami datang ambil; caj pengambilan berasingan</div>
                                 </div>
                             </div>
                         </div>
@@ -746,7 +780,7 @@
                 <!-- Bottom CTA -->
                 <div style="margin-top: 40px; background: linear-gradient(135deg, #1e4a9e 0%, #2563eb 100%); border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 4px 20px rgba(30,74,158,0.3);">
                     <h3 style="color: white; font-size: 1.4rem; margin-bottom: 12px;">Second Hand Murah, Tapi Risiko Mahal</h3>
-                    <p style="color: rgba(255,255,255,0.9); font-size: 1rem; margin-bottom: 24px; max-width: 650px; margin-left: auto; margin-right: auto;">Katil second hand memang nampak jimat — tapi bila crank patah tengah malam, siapa nak tolong? Bila pesakit tak selesa sebab <a href="/blog/tilam-untuk-katil-hospital-sewa/" style="color:inherit;text-decoration:underline;">tilam</a> dah kemek, siapa nak tukar? Sewa dari kami, semua risiko kami yang tanggung. Anda fokus jaga orang tersayang.</p>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1rem; margin-bottom: 24px; max-width: 650px; margin-left: auto; margin-right: auto;">Katil second hand memang nampak jimat — tapi bila crank patah tengah malam, siapa nak tolong? Bila pesakit tak selesa sebab <a href="/blog/tilam-untuk-katil-hospital-sewa/" style="color:inherit;text-decoration:underline;">tilam</a> dah kemek, siapa nak tukar? Kalau tetap mahu beli katil terpakai, baca <a href="/blog/bila-sewa-katil-hospital-tidak-berbaloi/#terpakai" style="color:inherit;text-decoration:underline;">cara periksa katil terpakai</a> dahulu. Sewa dari kami, semua risiko kami yang tanggung. Anda fokus jaga orang tersayang.</p>
                     <a href="https://wa.me/601128799609?text=Saya%20nak%20sewa%20katil%20hospital" class="btn-hero-whatsapp" style="width: auto; height: auto; padding: 14px 40px; font-size: 1.1rem; display: inline-flex;" target="_blank" rel="noopener">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                         Sewa Katil Hospital Sekarang
@@ -761,6 +795,9 @@
                 <header class="section-header" style="color: white; margin-bottom: 50px;">
                     <h2 style="color: white;">Sewa Katil Hospital Near Me</h2>
                     <p style="color: rgba(255,255,255,0.9);">Pilih sewa katil hospital berdekatan dengan tempat anda, lebih mudah untuk penghantaran dan pantas</p>
+                    <p style="color: rgba(255,255,255,0.9); line-height: 1.8; margin-top: 16px;"><strong>Batu Caves:</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor<br>
+                    <strong><a href="/katil-hospital-kota-kinabalu.html" style="color:inherit;text-decoration:underline;">Kota Kinabalu</a>:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah<br>
+                    <strong><a href="/katil-hospital-kuching.html" style="color:inherit;text-decoration:underline;">Kuching</a>:</strong> SL 32, Lot 884, Kitang North Industry, Batu Kitang, Jalan Kuching-Bau, 93250 Kuching, Sarawak</p>
                 </header>
 
                 <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
@@ -841,8 +878,8 @@
                     </div>
                     <h2 style="color: #1e4a9e; font-size: 1.6rem; margin-bottom: 20px;">Penjagaan Paliatif & Akhir Hayat di Rumah</h2>
                     <p style="color: #475569; font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px;">Kami faham ini masa yang sukar. Anda tak perlu buat keputusan besar sekarang.</p>
-                    <p style="color: #475569; font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px;">Kebanyakan keluarga perlukan katil untuk <strong style="color: #1e4a9e;">1–6 bulan</strong> — <a href="/blog/sewa-vs-beli-katil-hospital/" style="color:inherit;text-decoration:underline;">sewa lebih praktikal daripada beli</a>. Contoh: sewa 3 bulan = <strong style="color: #1e4a9e;">RM450</strong> vs beli RM799. Tiada kontrak, tiada penalti. Pulangkan bila-bila masa — kami datang ambil sendiri.</p>
-                    <p style="color: #475569; font-size: 1.05rem; line-height: 1.8; margin-bottom: 36px;">Kami di sini untuk meringankan beban, bukan menambahnya. Hubungi kami, kami bantu pilihkan yang terbaik untuk orang tersayang anda.</p>
+                    <p style="color: #475569; font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px;">Kebanyakan keluarga perlukan katil untuk <strong style="color: #1e4a9e;">1–6 bulan</strong> — <a href="/blog/sewa-vs-beli-katil-hospital/" style="color:inherit;text-decoration:underline;">sewa lebih praktikal daripada beli</a>. Contoh: sewa 3 bulan = <strong style="color: #1e4a9e;">RM450</strong> vs beli RM799. Tiada kontrak jangka panjang. Pulangkan bila-bila masa selepas tempoh minimum 1 bulan.</p>
+                    <p style="color: #475569; font-size: 1.05rem; line-height: 1.8; margin-bottom: 36px;">Kami di sini untuk meringankan beban, bukan menambahnya. Hubungi kami, kami bantu pilihkan yang terbaik untuk orang tersayang anda. Kalau doktor atau jururawat menyarankan sedutan kahak, ada <a href="https://yaya.med/mesin-sedut-kahak" style="color:inherit;text-decoration:underline;">mesin sedut kahak untuk kegunaan di rumah</a>.</p>
                     <a href="https://wa.me/601128799609?text=Saya%20ingin%20tahu%20tentang%20sewa%20katil%20untuk%20penjagaan%20paliatif" class="btn-hero-whatsapp" style="width: auto; height: auto; padding: 14px 40px; font-size: 1rem; display: inline-flex;" target="_blank" rel="noopener">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                         Berbincang Dengan Kami
@@ -865,7 +902,7 @@
                             Berapa harga sewa katil hospital sebulan?
                         </summary>
                         <div style="padding: 0 24px 20px; color: #475569; line-height: 1.7;">
-                            <p>Harga sewa katil hospital bermula dari <strong>RM150 sebulan</strong> untuk katil hospital 2 fungsi (manual). Untuk katil hospital 3 fungsi dan katil elektrik, harga berbeza mengikut model. Hubungi kami untuk sebut harga terkini.</p>
+                            <p>Harga sewa katil hospital bermula dari <strong>RM150 sebulan</strong> untuk katil hospital 2 fungsi (manual). Katil 3 fungsi manual RM250 sebulan dan katil 3 fungsi auto (elektrik) RM450 sebulan.</p>
                         </div>
                     </details>
 
@@ -884,8 +921,8 @@
                             Pemasangan dan penghantaran macam mana?
                         </summary>
                         <div style="padding: 0 24px 20px; color: #475569; line-height: 1.7;">
-                            <p><strong>Pemasangan</strong> - Pasukan kami akan datang pasang katil di rumah anda; sebarang caj dinyatakan dalam sebut harga bertulis. Kami juga akan ajar cara guna dengan betul.</p>
-                            <p><strong>Penghantaran</strong> - Servis penghantaran disediakan ke seluruh Malaysia. Hubungi kami untuk tempahan.</p>
+                            <p><strong>Pemasangan</strong> - Katil sampai siap dipasang. Pemandu kami letak di bilik, periksa katil dan ajar cara guna dengan betul.</p>
+                            <p><strong>Penghantaran</strong> - Hari yang sama di Lembah Klang, 1 hari ke Semenanjung lain, 3 hari ke Sabah dan Sarawak. Kami tetapkan masanya di WhatsApp.</p>
                         </div>
                     </details>
 
@@ -903,7 +940,7 @@
                             Ada katil hospital elektrik?
                         </summary>
                         <div style="padding: 0 24px 20px; color: #475569; line-height: 1.7;">
-                            <p>Ya, kami ada katil hospital elektrik dengan kawalan remote. Tak perlu pusing engkol manual - tekan butang je untuk laras kepala, kaki dan ketinggian. Sangat sesuai untuk warga emas atau penjaga yang tak kuat pusing engkol. Hubungi kami untuk pilihan model dan harga.</p>
+                            <p>Ya, kami ada katil hospital elektrik dengan kawalan remote. Tak perlu pusing engkol manual - tekan butang je untuk laras kepala, kaki dan ketinggian. Sangat sesuai untuk warga emas atau penjaga yang tak kuat pusing engkol. Sewa katil 3 fungsi auto RM450 sebulan.</p>
                         </div>
                     </details>
                 </div>
@@ -955,7 +992,7 @@
                     </a>
                     <p><strong>AA Alive Sdn Bhd (1204108-D)</strong><br>Pembekal katil hospital #1 Malaysia sejak 2016.</p>
                     <p style="font-size: 0.85rem; margin-top: 12px; line-height: 1.6;"><strong>Batu Caves (HQ):</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor</p>
-                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> Lot No 23A, Lorong Bizhub Bandar Sierra, Mile 13.5 Jalan Tuaran, 88430 Kota Kinabalu</p>
+                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah</p>
                 </div>
 
                 <div class="footer-links">

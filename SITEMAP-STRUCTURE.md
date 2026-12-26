@@ -158,7 +158,7 @@
 **Meta Description:** Hubungi OxygenCare Malaysia di 03-XXXX XXXX atau WhatsApp 012-XXX XXXX. Pejabat di Kuala Lumpur, buka Isnin-Sabtu 9am-6pm.
 **H1:** Hubungi Kami
 
-**LocalBusiness Schema:** Yes
+**Store Schema:** Yes, the full company node
 
 ---
 
@@ -175,9 +175,8 @@
 - Specific neighborhoods served
 - Local testimonials
 - Nearby hospitals/clinics we serve
-- Local phone number
-- Google Maps embed
-- LocalBusiness schema with specific address
+- The main phone number, 011-2879 9609
+- Service schema for the area, with the company as provider
 
 ---
 
@@ -232,21 +231,21 @@ Location Pages → Testimonials (local reviews)
 
 ## Schema Markup Requirements
 
-### 1. Organization Schema (All pages)
+### 1. Store Schema (All pages)
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "OxygenCare Malaysia",
-  "url": "https://oxygencare.my",
-  "logo": "https://oxygencare.my/images/logo.png",
-  "telephone": "+60312345678",
-  "email": "info@oxygencare.my",
+  "@type": "Store",
+  "@id": "https://renthospitalbed.my/#organization",
+  "name": "RentHospitalBed.my",
+  "url": "https://renthospitalbed.my/",
+  "telephone": "+601128799609",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "123 Jalan Example",
-    "addressLocality": "Kuala Lumpur",
-    "postalCode": "50000",
+    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+    "addressLocality": "Batu Caves",
+    "addressRegion": "Selangor",
+    "postalCode": "68100",
     "addressCountry": "MY"
   }
 }
@@ -256,8 +255,7 @@ Location Pages → Testimonials (local reviews)
 ### 3. FAQ Schema (FAQ page + relevant pages)
 ### 4. Article Schema (Blog posts)
 ### 5. BreadcrumbList Schema (All pages)
-### 6. LocalBusiness Schema (Location pages)
-### 7. Review/AggregateRating Schema (Testimonials)
+### 6. Service Schema (Location pages)
 
 ---
 

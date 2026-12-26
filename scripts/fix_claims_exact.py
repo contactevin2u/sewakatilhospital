@@ -1,6 +1,12 @@
 """Per-file text for fix_claims_2026_09_19.py. Entries are (old, new); an old
 value starting with "re:" is a regular expression. "*" applies to every file."""
 
+import sys
+
+# Retired. It writes wording the owner has removed (written-confirmation hedges, an order cut-off, delivery
+# hours). The text stays here only as a record.
+sys.exit("fix_claims_exact.py is retired: edit the pages directly and run scripts/audit_claims.py.")
+
 QM = "masa sebenar disahkan secara bertulis"
 
 EXACT: dict[str, list[tuple[str, str]]] = {}

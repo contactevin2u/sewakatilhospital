@@ -8,7 +8,7 @@
     <!-- Primary Meta Tags -->
     <title>Sewa Katil Hospital Kedah | Alor Setar & Kulim</title>
     <meta name="title" content="Sewa Katil Hospital Kedah | Alor Setar & Kulim">
-    <meta name="description" content="Katil hospital di Kedah dari RM150/bulan. Hantar ke Alor Setar, Sungai Petani, Kulim & Langkawi. Tanpa deposit, bayar selepas katil dipasang. Hubungi 011-2879 9609.">
+    <meta name="description" content="Sewa katil hospital di Kedah dari RM150 sebulan, deposit RM0. Hantar ke Alor Setar, Sungai Petani, Kulim dan Langkawi. Bayar selepas katil dipasang.">
     <meta name="keywords" content="sewa katil hospital Kedah, beli katil hospital Kedah, katil hospital Alor Setar, katil hospital Sungai Petani, hospital bed rental Kedah">
     <meta name="robots" content="index, follow">
 
@@ -19,7 +19,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://renthospitalbed.my/katil-hospital-kedah.html">
     <meta property="og:title" content="Sewa Katil Hospital Kedah | Alor Setar & Kulim">
-    <meta property="og:description" content="Katil hospital di Kedah dari RM150/bulan. Hantar ke Alor Setar, Sungai Petani, Kulim & Langkawi. Tanpa deposit, bayar selepas katil dipasang. Hubungi 011-2879 9609.">
+    <meta property="og:description" content="Sewa katil hospital di Kedah dari RM150 sebulan, deposit RM0. Hantar ke Alor Setar, Sungai Petani, Kulim dan Langkawi. Bayar selepas katil dipasang.">
     <meta property="og:image" content="https://renthospitalbed.my/images/Gallery/513826338_122157666812786526_166511184760802911_n.jpg">
 
     <!-- Favicon -->
@@ -37,75 +37,60 @@
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "LocalBusiness",
-                "@id": "https://renthospitalbed.my/katil-hospital-kedah.html#business",
-                "name": "Sewa Katil Hospital Kedah - AA Alive Sdn Bhd",
-                "description": "Perkhidmatan sewa dan beli katil hospital di Kedah. Tanpa deposit, bayar selepas katil dipasang. Penghantaran seawal 24 jam (disahkan bertulis).",
-                "url": "https://renthospitalbed.my/katil-hospital-kedah.html",
+                "@type": "Store",
+                "@id": "https://renthospitalbed.my/#organization",
+                "name": "RentHospitalBed.my",
+                "url": "https://renthospitalbed.my/",
                 "telephone": "+601128799609",
-                "priceRange": "RM150 - RM450/bulan",
-                "image": "https://renthospitalbed.my/images/Gallery/WhatsApp%20Image%202025-07-31%20at%2010.40.48%20AM%20%282%29.webp",
                 "address": {
                     "@type": "PostalAddress",
-                    "addressLocality": "Kedah",
-                    "addressRegion": "Kedah",
+                    "streetAddress": "Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves",
+                    "addressLocality": "Batu Caves",
+                    "addressRegion": "Selangor",
+                    "postalCode": "68100",
                     "addressCountry": "MY"
-                },
-                "geo": {
-                    "@type": "GeoCoordinates",
-                    "latitude": "6.1184",
-                    "longitude": "100.3685"
-                },
-                "areaServed": [
-                    "Alor Setar",
-                    "Sungai Petani",
-                    "Kulim",
-                    "Langkawi",
-                    "Jitra",
-                    "Baling",
-                    "Pendang",
-                    "Yan",
-                    "Gurun"
-                ],
-                "openingHoursSpecification": {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": [
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday",
-                        "Sunday"
-                    ],
-                    "opens": "00:00",
-                    "closes": "23:59"
-                },
-                "sameAs": [
-                    "https://www.facebook.com/sewakatilhospital",
-                    "https://www.instagram.com/sewakatilhospital/"
-                ]
+                }
             },
             {
                 "@type": "Service",
+                "@id": "https://renthospitalbed.my/katil-hospital-kedah.html#service",
                 "serviceType": "Hospital Bed Rental",
                 "name": "Sewa Katil Hospital Kedah",
-                "description": "Perkhidmatan sewa katil hospital di Kedah dari RM150/bulan. Penghantaran seawal 24 jam (disahkan bertulis).",
+                "description": "Sewa katil hospital di Kedah dari RM150 sebulan, deposit RM0. Katil sampai siap dipasang dalam 1 hari, bayar selepas katil dipasang.",
+                "url": "https://renthospitalbed.my/katil-hospital-kedah.html",
                 "provider": {
-                    "@type": "LocalBusiness",
-                    "name": "AA Alive Sdn Bhd"
+                    "@id": "https://renthospitalbed.my/#organization"
                 },
                 "areaServed": {
-                    "@type": "Place",
+                    "@type": "State",
                     "name": "Kedah"
                 },
-                "offers": {
-                    "@type": "Offer",
-                    "price": "150",
-                    "priceCurrency": "MYR",
-                    "priceValidUntil": "2026-12-31",
-                    "availability": "https://schema.org/InStock"
-                }
+                "offers": [
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 2 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 150,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Sewa Katil 3 Fungsi (Manual)",
+                        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 250,
+                            "priceCurrency": "MYR",
+                            "unitCode": "MON",
+                            "unitText": "bulan"
+                        }
+                    }
+                ]
             },
             {
                 "@type": "Product",
@@ -117,27 +102,13 @@
                     "name": "AA Alive"
                 },
                 "offers": {
-                    "@type": "AggregateOffer",
-                    "lowPrice": "150",
-                    "highPrice": "799",
+                    "@type": "Offer",
+                    "price": "799",
                     "priceCurrency": "MYR",
-                    "offerCount": "2",
-                    "offers": [
-                        {
-                            "@type": "Offer",
-                            "name": "Sewa",
-                            "price": "150",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        },
-                        {
-                            "@type": "Offer",
-                            "name": "Beli",
-                            "price": "799",
-                            "priceCurrency": "MYR",
-                            "priceValidUntil": "2026-12-31"
-                        }
-                    ]
+                    "url": "https://renthospitalbed.my/katil-hospital-kedah.html",
+                    "seller": {
+                        "@id": "https://renthospitalbed.my/#organization"
+                    }
                 }
             },
             {
@@ -148,7 +119,7 @@
                         "name": "Berapa lama masa penghantaran katil hospital ke kampung di Kedah?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Untuk kawasan bandar seperti Alor Setar, Sungai Petani dan Kulim, penghantaran biasanya dalam masa 24 jam selepas pengesahan — masa sebenar disahkan secara bertulis. Untuk kawasan kampung dan pedalaman seperti Baling, Sik dan Pendang, kami tetap boleh hantar dalam 24 jam melalui partner logistik tempatan kami di utara — masa sebenar disahkan secara bertulis. Penghantaran ke Langkawi memerlukan 1-2 hari tambahan kerana logistik feri dari Kuala Kedah — masa sebenar disahkan secara bertulis."
+                            "text": "Untuk kawasan bandar seperti Alor Setar, Sungai Petani dan Kulim, katil sampai dalam 1 hari. Begitu juga kawasan kampung dan pedalaman seperti Baling, Sik dan Pendang. Untuk Langkawi, katil dibawa dengan feri dari Kuala Kedah. Kami tetapkan hari dan masanya di WhatsApp."
                         }
                     },
                     {
@@ -172,15 +143,15 @@
                         "name": "Adakah katil ini mudah digunakan oleh penjaga yang bukan jururawat?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Sangat mudah. Katil manual kami menggunakan crank tangan yang boleh diputar oleh sesiapa sahaja tanpa memerlukan tenaga besar. Pasukan kami akan pasang dan tunjuk cara guna semasa penghantaran. Dalam 5 minit, penjaga sudah boleh laras kepala dan kaki katil dengan yakin."
+                            "text": "Sangat mudah. Katil manual kami menggunakan crank tangan yang boleh diputar oleh sesiapa sahaja tanpa memerlukan tenaga besar. Katil sampai siap dipasang dan pasukan kami tunjuk cara guna semasa penghantaran. Dalam 5 minit, penjaga sudah boleh laras kepala dan kaki katil dengan yakin."
                         }
                     },
                     {
                         "@type": "Question",
-                        "name": "Boleh ke buat tempahan segera atau same-day di Kedah?",
+                        "name": "Boleh ke buat tempahan segera di Kedah?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Boleh. Kami faham kadang-kadang keperluan datang secara mendadak, terutamanya bila ada ahli keluarga baru discharge dari hospital. Hubungi kami melalui WhatsApp dan nyatakan lokasi anda di Kedah. Untuk kawasan Alor Setar, Sungai Petani dan Kulim, same-day delivery biasanya boleh diatur — masa sebenar disahkan secara bertulis."
+                            "text": "Boleh. Kami faham kadang-kadang keperluan datang secara mendadak, terutamanya bila ada ahli keluarga baru discharge dari hospital. Hubungi kami melalui WhatsApp dan nyatakan lokasi anda di Kedah. Untuk kawasan Alor Setar, Sungai Petani dan Kulim, katil dihantar dalam 1 hari."
                         }
                     },
                     {
@@ -188,7 +159,7 @@
                         "name": "Macam mana nak sediakan bilik sebelum katil hospital sampai?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Untuk rumah kampung tradisional di Kedah, pastikan ruang sekurang-kurangnya 4x6 kaki di lantai bawah. Alihkan perabot yang tidak perlu dan pastikan laluan dari pintu utama ke bilik tidak terhalang. Katil kami boleh muat melalui pintu standard rumah Melayu. Jika rumah atas tiang, kami boleh bantu angkat naik katil semasa pemasangan."
+                            "text": "Untuk rumah kampung tradisional di Kedah, pastikan ruang sekurang-kurangnya 4x6 kaki di lantai bawah. Alihkan perabot yang tidak perlu dan pastikan laluan dari pintu utama ke bilik tidak terhalang. Katil sampai siap dipasang, jadi ukur lebar pintu dan hantar ukurannya di WhatsApp. Jika rumah atas tiang, kami bantu angkat katil naik semasa penghantaran."
                         }
                     }
                 ]
@@ -277,7 +248,7 @@
                         <h1 id="hero-heading">Sewa & Beli Katil Hospital di Kedah</h1>
                         <p class="hero-subheading" style="font-size: 1.5rem; color: white; margin-bottom: 12px; font-weight: 500;">Sewa Beli Katil Hospital Dari RM150/bulan</p>
                         <p class="hero-subtitle">
-                            Hantar terus ke rumah di Alor Setar, Sungai Petani, Kulim & Langkawi. Pemasangan oleh pasukan kami, tanpa deposit. Dipercayai oleh keluarga di seluruh Kedah sejak 2016.
+                            Hantar terus ke rumah di Alor Setar, Sungai Petani, Kulim & Langkawi. Katil sampai siap dipasang, tanpa deposit. Dipercayai oleh keluarga di seluruh Kedah sejak 2016.
                         </p>
 
                         <!-- Quality Badge -->
@@ -333,7 +304,7 @@
                             </svg>
                         </div>
                         <h3><em>Penghantaran Pantas</em></h3>
-                        <p>Seawal 24 jam ke Kedah — masa sebenar disahkan secara bertulis</p>
+                        <p>Katil sampai ke Kedah dalam 1 hari</p>
                     </div>
 
                     <div class="feature-card">
@@ -355,7 +326,7 @@
                             </svg>
                         </div>
                         <h3><em>Pemasangan &amp; Demo</em></h3>
-                        <p>Pasukan kami pasang &amp; ajar guna di rumah anda — terma dalam sebut harga bertulis</p>
+                        <p>Katil sampai siap dipasang. Pemandu kami letak di bilik dan tunjuk cara guna</p>
                     </div>
 
                     <div class="feature-card">
@@ -379,32 +350,32 @@
                     <p>Kami kerap menghantar katil hospital kepada pesakit yang discharge dari hospital-hospital ini</p>
                 </header>
 
-                <p style="color: #4b5563; line-height: 1.8; margin-bottom: 30px;">Kedah, dengan populasi lebih 2 juta penduduk yang tersebar dari bandar Alor Setar hingga ke kampung-kampung di Baling dan Sik, mempunyai keperluan tinggi untuk katil hospital di rumah. Kami menghantar katil hospital untuk warga emas, pesakit stroke, post-surgery dan terlantar — termasuk ke kawasan sawah padi dan kampung pedalaman. Van penghantaran kami beroperasi dari partner logistik tempatan di utara dan boleh sampai ke Alor Setar, Sungai Petani, Kulim, Jitra serta ke Langkawi melalui feri dalam masa 24-48 jam.</p>
+                <p style="color: #4b5563; line-height: 1.8; margin-bottom: 30px;">Kedah, dengan populasi lebih 2 juta penduduk yang tersebar dari bandar Alor Setar hingga ke kampung-kampung di Baling dan Sik, mempunyai keperluan tinggi untuk katil hospital di rumah. Kami menghantar katil hospital untuk warga emas, pesakit stroke, post-surgery dan terlantar — termasuk ke kawasan sawah padi dan kampung pedalaman. Katil sampai ke Alor Setar, Sungai Petani, Kulim dan Jitra dalam 1 hari. Untuk Langkawi, katil dibawa dengan feri.</p>
 
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;">
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Hospital Sultanah Bahiyah</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Km 6, Jalan Langgar, Alor Setar</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Hospital Sultan Abdul Halim</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Lencongan Timur, Sg Petani</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">KPJ Kedah</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Tunku Ibrahim, Alor Setar</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                     <div style="background: white; padding: 20px; border-radius: 12px; border-left: 4px solid #1e4a9e; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                         <h4 style="color: #1e4a9e; margin: 0 0 8px 0; font-size: 1rem;">Hospital Kulim</h4>
                         <p style="color: #64748b; font-size: 0.85rem; margin: 0;">Jalan Mahang, Kulim</p>
-                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: seawal 24 jam (disahkan bertulis)</p>
+                        <p style="color: #22c55e; font-size: 0.8rem; margin-top: 8px;">Penghantaran: 1 hari</p>
                     </div>
 
                 </div>
@@ -415,7 +386,7 @@
             <div class="container">
                 <header class="section-header">
                     <h2 id="services-heading">Sewa Dulu, Beli Kemudian - Plan Fleksibel Tanpa Risiko</h2>
-                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu. Bila dah yakin, boleh bincang tukar ke beli — ikut sebut harga bertulis.</p>
+                    <p>Tak pasti berapa lama perlukan? Cuba sewa dulu, beli bila dah yakin.</p>
                 </header>
 
                 <div class="services-grid">
@@ -427,13 +398,13 @@
                         </div>
                         <p>Ideal untuk pemulihan pasca-pembedahan, rawatan sementara, atau cuba sebelum beli. <strong>Tiada komitmen jangka panjang.</strong></p>
                         <ul class="service-benefits">
-                            <li><strong>Disediakan:</strong> Setup &amp; pemasangan (ikut sebut harga)</li>
+                            <li><strong>Disediakan:</strong> Katil sampai siap dipasang</li>
                             <li><strong>Disediakan:</strong> Tunjuk ajar cara penggunaan</li>
-                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa (ikut terma)</li>
+                            <li><strong>Sokongan:</strong> Servis &amp; repair semasa sewa</li>
                             <li><strong>100%</strong> Tanpa deposit</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Kedah%20dan%20ingin%20sewa%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Sewa Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
+                        <p class="service-note">Tilam dijual berasingan. Caj penghantaran sehala RM280 di tanah besar Kedah.</p>
                     </article>
 
                     <article class="service-card">
@@ -449,14 +420,13 @@
                             <li><strong>Roda berkunci</strong> untuk mobiliti</li>
                         </ul>
                         <a href="https://wa.me/601128799609?text=Saya%20di%20Kedah%20dan%20ingin%20beli%20katil%20hospital" class="btn btn-primary btn-block" target="_blank" rel="noopener">Beli Sekarang</a>
-                        <p class="service-note">*Harga tidak termasuk tilam dan penghantaran</p>
                     </article>
 
                     <article class="service-card" style="padding: 0; overflow: hidden; position: relative;">
                         <img src="/images/pemasangan-katil-hospital-rumah.webp" alt="Pemasangan katil hospital di rumah" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit; object-position: center 55%;">
                         <div style="position: absolute; bottom: 20px; left: 20px; right: 20px; background: rgba(255,255,255,0.65); backdrop-filter: blur(8px); padding: 16px 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
                             <h4 style="color: var(--primary-blue); margin: 0 0 8px 0; font-size: 1.1rem;">Pemasangan &amp; Demo</h4>
-                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Kami tolong pasang dan ajar cara guna. Sebarang caj dinyatakan dalam sebut harga bertulis.</p>
+                            <p style="color: #475569; font-size: 0.85rem; margin: 0 0 12px 0;">Katil sampai siap dipasang. Pemandu kami periksa katil dan tunjuk cara guna.</p>
                             <a href="tel:+601128799609" style="display: flex; align-items: center; justify-content: center; gap: 8px; color: white; font-weight: 600; font-size: 0.9rem; text-decoration: none; background: linear-gradient(135deg, #0066CC 0%, #004080 50%, #002855 100%); padding: 12px 20px; border-radius: 8px; width: 100%; box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                                 011-2879 9609
@@ -546,7 +516,6 @@
 
                     <button class="carousel-nav carousel-next" onclick="slideProducts(1)" aria-label="Next">&#10095;</button>
                 </div>
-                <p style="text-align: center; color: #64748b; margin-top: 20px; font-size: 0.9rem;">*Harga katil tidak termasuk tilam dan penghantaran</p>
             </div>
         </section>
 
@@ -693,7 +662,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v3h-7V10z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Penghantaran Pantas</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Rangkaian delivery ke seluruh Kedah - Alor Setar, SP, Kulim dalam 24 jam (disahkan bertulis)</p>
+                        <p style="color: rgba(255,255,255,0.9);">Katil sampai ke Alor Setar, SP, Kulim dan seluruh Kedah dalam 1 hari</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -709,7 +678,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Pemasangan &amp; Demo</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Pasukan kami pasang di rumah anda di Kedah tanpa caj tambahan</p>
+                        <p style="color: rgba(255,255,255,0.9);">Katil sampai siap dipasang ke rumah anda di Kedah</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -717,7 +686,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Tiada Kontrak</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan, ikut terma sewa bertulis</p>
+                        <p style="color: rgba(255,255,255,0.9);">Sewa bulanan. Pulangkan selepas tempoh minimum 1 bulan</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -733,7 +702,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Servis Semasa Sewa</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Technician datang ke rumah anda di Kedah untuk servis semasa sewa, mengikut terma sebut harga</p>
+                        <p style="color: rgba(255,255,255,0.9);">Technician datang ke rumah anda di Kedah untuk servis semasa sewa</p>
                     </div>
                 </div>
             </div>
@@ -817,7 +786,7 @@
             <div class="container">
                 <header class="section-header">
                     <h2 style="color: white;">Kawasan Liputan di <span style="color: #4ade80;">Kedah</span></h2>
-                    <p style="color: rgba(255,255,255,0.9);">Penghantaran ke semua kawasan berikut — seawal 24 jam, masa disahkan secara bertulis</p>
+                    <p style="color: rgba(255,255,255,0.9);">Kami hantar ke semua kawasan berikut</p>
                 </header>
 
                 <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.2); margin-bottom: 40px;">
@@ -851,7 +820,7 @@
                 <div style="max-width: 800px; margin: 0 auto; color: #4b5563; line-height: 1.8;">
                     <p>Di Kedah, budaya menjaga ibu bapa dan warga emas di rumah sendiri masih sangat kuat. Berbeza dengan bandar besar, kebanyakan keluarga di sini lebih selesa merawat orang tersayang di rumah berbanding menghantar ke pusat jagaan. Dari kampung-kampung di sekitar Alor Setar hingga ke kawasan sawah padi di Pendang dan Yan, anak-anak yang sudah bekerja tetap pulang untuk menjaga ibu bapa mereka yang uzur. Katil hospital di rumah menjadi keperluan asas untuk memudahkan penjagaan harian ini.</p>
                     <p style="margin-top: 16px;">Komuniti petani dan pesawah padi di Kedah mempunyai gaya hidup yang aktif sepanjang hayat, tetapi usia lanjut membawa cabaran kesihatan tersendiri. Ramai warga emas yang dahulunya bekerja di sawah kini memerlukan bantuan untuk bangun, duduk dan bergerak. Katil hospital dengan fungsi laras kepala dan kaki memberikan keselesaan yang sangat diperlukan, sambil memudahkan penjaga memberi makan, menukar pakaian dan melakukan fisioterapi ringan di rumah.</p>
-                    <p style="margin-top: 16px;">Dengan sewa katil hospital dari RM150 sebulan sahaja, keluarga di Kedah tidak perlu menanggung kos tinggi untuk membeli peralatan baru. Kami memahami nilai tradisi penjagaan di sini — sebab itu kami pastikan penghantaran sampai ke mana sahaja di Kedah, termasuk kawasan kampung yang jauh dari bandar. Pemasangan dan tunjuk ajar penggunaan diberikan supaya sesiapa pun dalam keluarga boleh mengendalikan katil dengan mudah dan selamat.</p>
+                    <p style="margin-top: 16px;">Dengan sewa katil hospital dari RM150 sebulan sahaja, keluarga di Kedah tidak perlu menanggung kos tinggi untuk membeli peralatan baru. Kami memahami nilai tradisi penjagaan di sini — sebab itu kami pastikan penghantaran sampai ke mana sahaja di Kedah, termasuk kawasan kampung yang jauh dari bandar. Tunjuk ajar penggunaan diberikan supaya sesiapa pun dalam keluarga boleh mengendalikan katil dengan mudah dan selamat.</p>
                 </div>
             </div>
         </section>
@@ -870,7 +839,7 @@
                             <h3>Berapa lama masa penghantaran katil hospital ke kampung di Kedah?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Untuk kawasan bandar seperti <strong>Alor Setar, Sungai Petani dan Kulim</strong>, penghantaran biasanya dalam masa 24 jam selepas pengesahan — masa sebenar disahkan secara bertulis. Untuk kawasan kampung dan pedalaman seperti Baling, Sik dan Pendang, kami tetap boleh hantar dalam 24 jam melalui partner logistik tempatan kami di utara — masa sebenar disahkan secara bertulis. Penghantaran ke <strong>Langkawi</strong> memerlukan 1-2 hari tambahan kerana logistik feri dari Kuala Kedah — masa sebenar disahkan secara bertulis.</p>
+                            <p>Untuk kawasan bandar seperti <strong>Alor Setar, Sungai Petani dan Kulim</strong>, katil sampai dalam 1 hari. Begitu juga kawasan kampung dan pedalaman seperti Baling, Sik dan Pendang. Untuk <strong>Langkawi</strong>, katil dibawa dengan feri dari Kuala Kedah. Kami tetapkan hari dan masanya di WhatsApp.</p>
                         </div>
                     </details>
 
@@ -897,16 +866,16 @@
                             <h3>Adakah katil ini mudah digunakan oleh penjaga yang bukan jururawat?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Sangat mudah. Katil manual kami menggunakan <strong>crank tangan</strong> yang boleh diputar oleh sesiapa sahaja tanpa memerlukan tenaga besar. Pasukan kami akan pasang dan tunjuk cara guna semasa penghantaran. Dalam 5 minit, penjaga sudah boleh laras kepala dan kaki katil dengan yakin.</p>
+                            <p>Sangat mudah. Katil manual kami menggunakan <strong>crank tangan</strong> yang boleh diputar oleh sesiapa sahaja tanpa memerlukan tenaga besar. Katil sampai siap dipasang dan pasukan kami tunjuk cara guna semasa penghantaran. Dalam 5 minit, penjaga sudah boleh laras kepala dan kaki katil dengan yakin.</p>
                         </div>
                     </details>
 
                     <details class="faq-item">
                         <summary>
-                            <h3>Boleh ke buat tempahan segera atau same-day di Kedah?</h3>
+                            <h3>Boleh ke buat tempahan segera di Kedah?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Boleh. Kami faham kadang-kadang keperluan datang secara mendadak, terutamanya bila ada ahli keluarga baru discharge dari hospital. Hubungi kami melalui WhatsApp dan nyatakan lokasi anda di Kedah. Untuk kawasan <strong>Alor Setar, Sungai Petani dan Kulim</strong>, same-day delivery biasanya boleh diatur — masa sebenar disahkan secara bertulis.</p>
+                            <p>Boleh. Kami faham kadang-kadang keperluan datang secara mendadak, terutamanya bila ada ahli keluarga baru discharge dari hospital. Hubungi kami melalui WhatsApp dan nyatakan lokasi anda di Kedah. Untuk kawasan <strong>Alor Setar, Sungai Petani dan Kulim</strong>, katil dihantar dalam 1 hari.</p>
                         </div>
                     </details>
 
@@ -915,7 +884,7 @@
                             <h3>Macam mana nak sediakan bilik sebelum katil hospital sampai?</h3>
                         </summary>
                         <div class="faq-answer">
-                            <p>Untuk rumah kampung tradisional di Kedah, pastikan ruang sekurang-kurangnya <strong>4x6 kaki di lantai bawah</strong>. Alihkan perabot yang tidak perlu dan pastikan laluan dari pintu utama ke bilik tidak terhalang. Katil kami boleh muat melalui pintu standard rumah Melayu. Jika rumah atas tiang, kami boleh bantu angkat naik katil semasa pemasangan.</p>
+                            <p>Untuk rumah kampung tradisional di Kedah, pastikan ruang sekurang-kurangnya <strong>4x6 kaki di lantai bawah</strong>. Alihkan perabot yang tidak perlu dan pastikan laluan dari pintu utama ke bilik tidak terhalang. Katil sampai siap dipasang, jadi ukur lebar pintu dan hantar ukurannya di WhatsApp. Jika rumah atas tiang, kami bantu angkat katil naik semasa penghantaran.</p>
                         </div>
                     </details>
                 </div>
@@ -931,8 +900,8 @@
                         Pasukan kami online sekarang - Respons dalam 5 minit
                     </div>
 
-                    <h2 id="cta-heading">Jaga Ibu Bapa di Kedah dengan Lebih Selesa<br><span class="highlight" style="color: #4ade80;">Katil Hospital Sampai Esok.</span></h2>
-                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran <strong>seawal 24 jam</strong> ke rumah anda di Kedah (masa disahkan secara bertulis).</p>
+                    <h2 id="cta-heading">Jaga Ibu Bapa di Kedah dengan Lebih Selesa<br><span class="highlight" style="color: #4ade80;">Katil Hospital Sampai Dalam 1 Hari.</span></h2>
+                    <p class="cta-subtitle">Jangan tunggu. Setiap minit penting. Hubungi kami sekarang untuk penghantaran dalam <strong>1 hari</strong> ke rumah anda di Kedah.</p>
 
                     <div class="hero-buttons" style="justify-content: center;">
                         <a href="https://wa.me/601128799609?text=SEGERA:%20Saya%20di%20Kedah%20perlukan%20katil%20hospital%20sekarang" class="btn-hero-whatsapp" target="_blank" rel="noopener">
@@ -961,7 +930,7 @@
                     </a>
                     <p><strong>AA Alive Sdn Bhd (1204108-D)</strong><br>Pembekal katil hospital #1 Malaysia sejak 2016.</p>
                     <p style="font-size: 0.85rem; margin-top: 12px; line-height: 1.6;"><strong>Batu Caves (HQ):</strong> Lot 1, Jalan Perusahaan 4, Kawasan Industri Batu Caves, 68100 Batu Caves, Selangor</p>
-                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> Lot No 23A, Lorong Bizhub Bandar Sierra, Mile 13.5 Jalan Tuaran, 88430 Kota Kinabalu</p>
+                    <p style="font-size: 0.85rem; margin-top: 8px; line-height: 1.6;"><strong>Sabah:</strong> DBKK No. 32A, Lot 23A, Sierra BizHub, Lorong BizHub, 88450 Kota Kinabalu, Sabah</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/sewakatilhospital" aria-label="Facebook" target="_blank" rel="noopener" style="background: #1877F2;">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>

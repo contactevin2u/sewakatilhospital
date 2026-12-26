@@ -17,6 +17,12 @@ Principles:
 Idempotent: re-running changes nothing. Re-check with scripts/audit_claims.py.
 """
 from __future__ import annotations
+import sys
+
+# Retired. It writes wording the owner has removed (written-confirmation hedges, an order cut-off, delivery
+# hours). The text stays here only as a record.
+sys.exit("fix_claims_2026_09_19.py is retired: edit the pages directly and run scripts/audit_claims.py.")
+
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
