@@ -314,6 +314,34 @@
         }
     </style>
 
+    <!-- Rent and delivery tables -->
+    <style>
+        .rent-facts { background: #fff; padding: 56px 0; }
+        .rent-facts .rf-in { max-width: 860px; margin: 0 auto; }
+        .rent-facts h2 { color: #1e4a9e; font-size: 2rem; line-height: 1.25; margin: 0 0 16px; }
+        .rent-facts h3 { color: #1e293b; font-size: 1.2rem; margin: 32px 0 8px; }
+        .rent-facts p { color: #334155; font-size: 1rem; line-height: 1.7; margin: 14px 0 0; }
+        .rent-facts h3 + p { margin: 0 0 14px; }
+        .rent-facts a { color: #1e4a9e; text-decoration: underline; }
+        .rent-facts table { background: #fff; border: 1px solid #cbd5e1; color: #334155; font-size: 0.95rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+        .rent-facts th, .rent-facts td { padding: 11px 14px; vertical-align: top; font-weight: 400; background: #fff; }
+        .rent-facts thead th { background: #1e4a9e; color: #fff; font-weight: 600; }
+        .rent-facts tbody th { color: #1e293b; font-weight: 600; }
+        .rent-facts td strong { color: #1e293b; }
+        .rent-facts small { display: block; color: #475569; font-size: 0.85rem; font-weight: 400; }
+        @media (max-width: 768px) {
+            .rent-facts { padding: 32px 0 !important; }
+            .rent-facts h2 { font-size: 1.5rem; }
+            .rent-facts table { font-size: 0.9rem; }
+            .rent-facts th, .rent-facts td { padding: 9px 8px; }
+        }
+        @media (max-width: 374px) {
+            .rent-facts table { font-size: 0.78rem; }
+            .rent-facts small { font-size: 0.75rem; }
+            .rent-facts th, .rent-facts td { padding: 8px 4px; }
+        }
+    </style>
+
     <!-- Schema Markup - Organization -->
     <!-- Schema Markup - Organization with E-E-A-T Signals -->
     <script type="application/ld+json">
@@ -645,11 +673,11 @@
                     <!-- Left Column: Text Content -->
                     <div class="hero-left">
                         <h1 id="hero-heading">
-                            Rent & Buy Hospital<br>Bed <span class="text-green">#1 Malaysia</span>
+                            Rent a Hospital Bed from RM150 a Month, <span class="text-green">Buy from RM799</span>
                         </h1>
                         <p class="hero-subheading" style="font-size: 1.5rem; color: white; margin-bottom: 12px; font-weight: 500;">Home patient care made easier</p>
                         <p class="hero-subtitle">
-                            From <strong class="price-highlight">RM150/month</strong> only. No deposit.<br>
+                            Rent is <strong class="price-highlight">RM150</strong>, <strong class="price-highlight">RM250</strong> or <strong class="price-highlight">RM450</strong> a month. No deposit.<br>
                             Same-day delivery in the Klang Valley, 1 day elsewhere in Peninsular Malaysia, 3 days to Sabah and Sarawak. Pay after installation.<br>
                             Serving Malaysian families since 2016.
                         </p>
@@ -734,7 +762,7 @@
                         <p>No deposit. Rent first, buy later from RM150/month</p>
                     </div>
 
-                    <!-- Card 3: 24/7 Support -->
+                    <!-- Card 3: Opening hours -->
                     <div class="feature-card">
                         <div class="feature-icon">
                             <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#0077B5" stroke-width="1.5">
@@ -744,8 +772,8 @@
                                 <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
                             </svg>
                         </div>
-                        <h3><em>24/7 Service</em></h3>
-                        <p>WhatsApp or call us for enquiries and immediate assistance</p>
+                        <h3><em>Open Every Day</em></h3>
+                        <p>WhatsApp or call 011-2879 9609, 8:00am to 10:00pm</p>
                     </div>
 
                     <!-- Card 4: Certified Product -->
@@ -759,6 +787,42 @@
                         <h3><em>MDA-Registered Products</em></h3>
                         <p>Meets hospital equipment standards, safe and reliable</p>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rent, first payment and how to order -->
+        <section class="rent-facts" aria-labelledby="rental-prices">
+            <div class="container">
+                <div class="rf-in">
+                    <h2 id="rental-prices">Hospital Bed Rental Prices in Malaysia</h2>
+                    <table>
+                        <thead>
+                            <tr><th scope="col">Bed</th><th scope="col">Rent a month</th><th scope="col">What it adjusts</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">2 function manual</th><td><strong>RM150</strong></td><td>Head and legs</td></tr>
+                            <tr><th scope="row">3 function manual</th><td><strong>RM250</strong></td><td>Head, legs and bed height</td></tr>
+                            <tr><th scope="row">3 function electric</th><td><strong>RM450</strong></td><td>Head, legs and bed height, by remote control</td></tr>
+                        </tbody>
+                    </table>
+                    <p>The deposit is RM0 and the minimum rental is 1 month. Side rails, a dining table and an IV pole come with both manual beds. Mattresses are sold, not rented: the waterproof PVC mattress is RM399 and the ripple overlay with its air pump is RM199.</p>
+                    <p>A patient who can still get up is fine on the 2 function bed. If you rent a medical bed for someone who is washed and changed in bed, take the 3 function: the whole bed can be raised, so you do not have to bend over.</p>
+
+                    <h3>What you pay in the first month</h3>
+                    <p>The first payment is one month's rent plus one-way delivery. From the second month you pay the monthly rent. When you return the bed we collect it, and collection is charged separately.</p>
+                    <table>
+                        <thead>
+                            <tr><th scope="col">Area, delivery time and fee</th><th scope="col">2 function</th><th scope="col">3 function manual</th><th scope="col">3 function electric</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Klang Valley<small>same day</small><small>delivery RM250</small></th><td><strong>RM400</strong></td><td><strong>RM500</strong></td><td><strong>RM700</strong></td></tr>
+                            <tr><th scope="row">Elsewhere in Peninsular Malaysia<small>1 day</small><small>delivery RM280</small></th><td><strong>RM430</strong></td><td><strong>RM530</strong></td><td><strong>RM730</strong></td></tr>
+                            <tr><th scope="row">Kota Kinabalu and Kuching<small>3 days</small><small>delivery RM280</small></th><td><strong>RM430</strong></td><td><strong>RM530</strong></td><td><strong>RM730</strong></td></tr>
+                            <tr><th scope="row">Elsewhere in Sabah and Sarawak<small>3 days</small><small>delivery RM380</small></th><td><strong>RM530</strong></td><td><strong>RM630</strong></td><td><strong>RM830</strong></td></tr>
+                        </tbody>
+                    </table>
+                    <p><strong>How to order:</strong> <a href="https://wa.me/601128799609?text=I%20want%20to%20rent%20a%20hospital%20bed" target="_blank" rel="noopener">WhatsApp 011-2879 9609</a> with your postcode, the width of the bedroom door and the patient's condition. We suggest a bed and set the delivery slot. The bed arrives assembled, our driver shows you how to use it, and only then do you pay.</p>
                 </div>
             </div>
         </section>
@@ -781,24 +845,6 @@
                     <h2 id="services-heading">Rent First, Buy Later - Flexible Plan With No Risk</h2>
                     <p>Not sure how long you need? Try renting first, then buy when you're sure.</p>
                 </header>
-
-                <div class="table-responsive" style="max-width: 860px; margin: 0 auto 32px; overflow-x: auto; -webkit-overflow-scrolling: touch;">
-                    <table style="width: 100%; border-collapse: collapse; background: white; border: 1px solid #e2e8f0; font-size: 0.95rem;">
-                        <thead>
-                            <tr style="background: #1e4a9e; color: white; text-align: left;">
-                                <th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Bed</th>
-                                <th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">Rent a month</th>
-                                <th scope="col" style="padding: 12px 14px; background: #1e4a9e; color: white;">What it adjusts</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr style="border-bottom: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">2 function manual</td><td style="padding: 12px 14px;"><strong>RM150</strong></td><td style="padding: 12px 14px;">Head and legs</td></tr>
-                            <tr style="border-bottom: 1px solid #e2e8f0;"><td style="padding: 12px 14px;">3 function manual</td><td style="padding: 12px 14px;"><strong>RM250</strong></td><td style="padding: 12px 14px;">Head, legs and bed height</td></tr>
-                            <tr><td style="padding: 12px 14px;">3 function electric</td><td style="padding: 12px 14px;"><strong>RM450</strong></td><td style="padding: 12px 14px;">Head, legs and bed height, by remote control</td></tr>
-                        </tbody>
-                    </table>
-                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.7; margin: 14px 0 0;">The deposit is RM0 and the minimum rental is 1 month. One-way delivery is RM250 in the Klang Valley, RM280 elsewhere in Peninsular Malaysia, Kota Kinabalu and Kuching, and RM380 elsewhere in Sabah and Sarawak. Side rails, a dining table and an IV pole come with both manual beds. Mattresses are sold, not rented; the ripple overlay with its air pump is RM199.</p>
-                </div>
 
                 <div class="services-grid">
                     <article class="service-card service-popular">
@@ -1584,7 +1630,7 @@
                             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
                         </div>
                         <h3 style="color: #4ade80;">Serving Since 2016</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Trusted since 2016 with over 5,000 satisfied customers throughout Malaysia</p>
+                        <p style="color: rgba(255,255,255,0.9);">Over 12,000 deliveries completed across Malaysia from March 2023 to April 2026</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -1607,8 +1653,8 @@
                         <div class="icon-circle" style="background: #e0f2fe;">
                             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                         </div>
-                        <h3 style="color: #4ade80;">24/7 Support</h3>
-                        <p style="color: rgba(255,255,255,0.9);">Technical team ready to help anytime, including public holidays and weekends</p>
+                        <h3 style="color: #4ade80;">Service During the Rental</h3>
+                        <p style="color: rgba(255,255,255,0.9);">Rented bed not working? WhatsApp 011-2879 9609 and we repair or replace it</p>
                     </div>
 
                     <div class="why-us-item" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
@@ -1962,8 +2008,8 @@
                         <div class="stat-label">Rental Deposit</div>
                     </div>
                     <div>
-                        <div class="stat-number">24/7</div>
-                        <div class="stat-label">Technical Support</div>
+                        <div class="stat-number">Daily</div>
+                        <div class="stat-label">Open 8am - 10pm</div>
                     </div>
                 </div>
             </div>
@@ -2520,7 +2566,7 @@
                 <div class="cta-content">
                     <div class="cta-urgency-badge">
                         <span class="pulse-dot"></span>
-                        Our team is online now - Response within 5 minutes
+                        WhatsApp us any day, 8:00am - 10:00pm
                     </div>
 
                     <h2 id="cta-heading">Your Loved One Needs a Hospital Bed?<br><span class="highlight" style="color: #4ade80;">Check Delivery Slots.</span></h2>
@@ -2584,7 +2630,7 @@
                     <p><a href="https://wa.me/601128799609" style="color: #22c55e; font-size: 1.2rem; font-weight: 600;">011-2879 9609</a></p>
                     <p style="margin-top: 8px;"><a href="mailto:contact@evin2u.com" style="color: rgba(255,255,255,0.8);">contact@evin2u.com</a></p>
                     <p style="margin-top: 16px;"><strong>Operating Hours:</strong><br>Every day: 8:00am - 10:00pm</p>
-                    <p style="margin-top: 8px;"><strong>Emergency Hotline:</strong><br>24 Hours</p>
+                    <p style="margin-top: 8px;"><strong>Phone:</strong><br><a href="tel:+601128799609" style="color: rgba(255,255,255,0.8);">011-2879 9609</a></p>
                 </div>
             </div>
 
